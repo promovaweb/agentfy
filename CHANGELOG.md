@@ -3,7 +3,7 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
-## [0.8.3] - 2026-12-24
+## [0.9.0] - 2026-12-24
 
 Primeira versão publicada neste repositório. Os arquivos de cada sistema e o
 `SHA256SUMS` passam a sair aqui, e os problemas e pedidos são recebidos nas
