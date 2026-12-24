@@ -1,0 +1,50 @@
+name: Problema
+description: Algo não funcionou como deveria.
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de enviar, confira se o texto e as imagens não mostram senhas, chaves de acesso ou dados de clientes.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Agentfy
+      description: O resultado de `agentfy --version` ou o número no rodapé da barra lateral.
+      placeholder: "0.8.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Windows com WSL
+    validations:
+      required: true
+  - type: dropdown
+    id: programa
+    attributes:
+      label: Programa de agente
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - OpenCode
+        - Antigravity CLI
+        - Não se aplica
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e o que apareceu. Uma captura da tela ajuda.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Resultado de `agentfy doctor`
+      render: text

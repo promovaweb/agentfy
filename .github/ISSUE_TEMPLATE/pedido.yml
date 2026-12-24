@@ -1,0 +1,16 @@
+name: Pedido
+description: Uma melhoria ou algo que você gostaria que o Agentfy fizesse.
+labels: ["pedido"]
+body:
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: O que você precisa fazer
+      description: Conte a situação. O que você tenta fazer hoje e onde trava?
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina
+      description: Opcional. Se tiver uma ideia de como ficaria, descreva.
