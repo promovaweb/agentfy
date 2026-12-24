@@ -3,6 +3,19 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.11.0] - 2026-12-24
+
+Os membros da equipe com ficha passam a se chamar **agentes**, no lugar de
+"colaboradores", para não confundir com as pessoas que usam o Agentfy.
+
+- **Agentes e programas de IA.** Nas telas e nos guias, "agente" é quem você
+  contrata para a equipe. Claude Code, Codex, OpenCode e Antigravity CLI são os
+  "programas de IA" que fazem o trabalho.
+- **Comando novo.** `agentfy agents` faz o mesmo que `agentfy collaborators`,
+  que continua funcionando.
+- **Atualização direto daqui.** O Agentfy passa a buscar as versões novas nas
+  releases deste repositório, com a mesma conferência de assinatura.
+
 ## [0.10.0] - 2026-12-24
 
 No Windows, o Agentfy passa a funcionar pelo WSL, com o arquivo de Linux. Os

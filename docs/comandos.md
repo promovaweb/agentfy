@@ -146,21 +146,24 @@ agentfy artifacts export <id-do-artefato> --out ./vendas.html
 ## Equipe
 
 São os agentes que você contrata, cada um com a sua função e o seu jeito de
-trabalhar.
+trabalhar. O Claude Code, o Codex e os outros são os programas de IA que eles usam.
 
 ```bash
-agentfy collaborators openings
-agentfy collaborators create --opening writer --name "Marina"
+agentfy agents openings
+agentfy agents create --opening writer --name "Marina"
 agentfy tasks create --space <id> --text "Escreva o post da semana" --collaborator marina --run
 ```
 
 `openings` lista as vagas prontas. O código da primeira coluna vai em `--opening`.
-Depois de contratar, use o nome curto do agente, como `marina`.
+Depois de contratar, use o nome curto do agente, como `marina`. Na tarefa, ele vai em
+`--collaborator`.
+
+`agentfy collaborators` é o nome antigo do mesmo comando e continua funcionando.
 
 Para ele se lembrar de algo nas próximas tarefas:
 
 ```bash
-agentfy collaborators notes add marina --text "Trate o cliente por você"
+agentfy agents notes add marina --text "Trate o cliente por você"
 ```
 
 ## Agenda

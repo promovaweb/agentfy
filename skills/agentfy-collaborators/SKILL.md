@@ -1,21 +1,24 @@
 ---
 name: agentfy-collaborators
 min_agentfy_version: 0.8.2
-description: Orienta a criar ou ajustar fichas de colaboradores virtuais do Agentfy conversando com a pessoa, conferindo com dry-run antes de gravar. Use quando a tarefa pedir para montar ou ajustar um colaborador, exportar ou importar ficha, ou consultar o formato da ficha.
+description: Orienta a criar ou ajustar fichas dos agentes da equipe no Agentfy conversando com a pessoa, conferindo com dry-run antes de gravar. Use quando a tarefa pedir para montar ou ajustar um agente, exportar ou importar ficha, ou consultar o formato da ficha.
 ---
 
-# Configurar colaboradores no Agentfy
+# Configurar agentes da equipe no Agentfy
 
-Esta habilidade orienta a montar ou ajustar a ficha de um colaborador virtual
-por meio de uma conversa curta com a pessoa, sempre validando o arquivo antes
-de gravar.
+Esta habilidade orienta a montar ou ajustar a ficha de um agente da equipe por
+meio de uma conversa curta com a pessoa, sempre validando o arquivo antes de gravar.
+
+Aqui, "agente" é um membro da equipe com ficha própria. O Claude Code, o Codex e os
+outros são programas de IA. Nos comandos, nas tools e no formato do arquivo, o
+agente aparece como `collaborator`.
 
 ## Como conduzir a entrevista
 
 1. Faça perguntas curtas, **uma por vez**, em português simples do dia a dia,
    sem jargão técnico.
 2. Cubra os pontos essenciais nesta ordem:
-   - **Função**: o que esse colaborador faz na prática e em qual área atua.
+   - **Função**: o que esse agente faz na prática e em qual área atua.
    - **Tom e estilo**: como ele fala (formal, neutro ou descontraído), tamanho
      das respostas e formato preferido de entrega.
    - **O que sempre faz**: hábitos obrigatórios em toda entrega.
@@ -24,7 +27,7 @@ de gravar.
      pode fazer.
 3. A alçada pedida na conversa nunca passa do que a pessoa que abriu a tarefa
    pode conceder. Só quem gerencia a equipe (dono ou administrador) pode criar
-   ou alterar colaboradores.
+   ou alterar agentes.
 
 ## Conferir o formato da ficha
 
@@ -50,10 +53,10 @@ agentfy collaborators import --stdin --dry-run --json <<'EOF'
 EOF
 ```
 
-- Ajustar colaborador existente (preserva handle, espaços e pessoas):
+- Ajustar agente existente (preserva handle, espaços e pessoas):
 
 ```bash
-agentfy collaborators import --stdin --dry-run --into <id-do-colaborador> --json <<'EOF'
+agentfy collaborators import --stdin --dry-run --into <id-do-agente> --json <<'EOF'
 { ... }
 EOF
 ```
@@ -74,10 +77,10 @@ agentfy collaborators import --stdin --json <<'EOF'
 EOF
 ```
 
-Ou, para atualizar um colaborador existente:
+Ou, para atualizar um agente existente:
 
 ```bash
-agentfy collaborators import --stdin --into <id-do-colaborador> --json <<'EOF'
+agentfy collaborators import --stdin --into <id-do-agente> --json <<'EOF'
 { ... }
 EOF
 ```

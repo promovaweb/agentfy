@@ -23,9 +23,9 @@
 </p>
 
 O Agentfy é um aplicativo que roda no seu computador ou servidor e transforma
-pedidos em tarefas para agentes de IA, como o Claude Code e o Codex. Você
-escreve o que precisa, acompanha a conversa, responde às perguntas do agente e
-recebe os arquivos e as páginas que ele fez.
+pedidos em tarefas para agentes. Cada agente trabalha com um programa de IA, como
+o Claude Code ou o Codex. Você escreve o que precisa, acompanha a conversa, responde
+às perguntas do agente e recebe os arquivos e as páginas que ele fez.
 
 ![Visão Geral do Agentfy, com um pedido escrito e o espaço escolhido](docs/assets/visao-geral.png)
 
@@ -53,7 +53,7 @@ recebe os arquivos e as páginas que ele fez.
 | Você precisa de | Para quê |
 | --- | --- |
 | [Herdr Core](https://herdr.dev/) (`hc`) 0.1.23 ou mais novo | abrir os terminais onde os agentes trabalham |
-| Um programa de agente, como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Codex](https://github.com/openai/codex), [OpenCode](https://opencode.ai/) ou Antigravity CLI | fazer o trabalho pedido |
+| Um programa de IA, como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Codex](https://github.com/openai/codex), [OpenCode](https://opencode.ai/) ou Antigravity CLI | fazer o trabalho pedido |
 | [Git](https://git-scm.com/downloads) 2.45 ou mais novo, opcional | guardar versões das pastas |
 
 Depois de instalar o Agentfy, rode `agentfy herdr install` para ele instalar o Herdr
