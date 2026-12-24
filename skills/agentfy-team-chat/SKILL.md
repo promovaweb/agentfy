@@ -1,5 +1,6 @@
 ---
 name: agentfy-team-chat
+min_agentfy_version: 0.8.2
 description: Orienta o uso de comentários da tarefa e conversas no Agentfy para manter a equipe informada sobre avanços e entregas.
 ---
 

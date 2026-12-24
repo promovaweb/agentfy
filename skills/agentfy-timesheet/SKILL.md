@@ -1,5 +1,6 @@
 ---
 name: agentfy-timesheet
+min_agentfy_version: 0.8.2
 description: Orienta o registro de início, progresso e conclusão de execuções de tarefas para acompanhamento de tempo no Agentfy.
 ---
 

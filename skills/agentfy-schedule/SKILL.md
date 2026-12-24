@@ -1,5 +1,6 @@
 ---
 name: agentfy-schedule
+min_agentfy_version: 0.8.2
 description: Orienta o agente ao lidar com pedidos de tarefas recorrentes, janelas de execução e conferência de tarefas no Agentfy.
 ---
 

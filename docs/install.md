@@ -1,15 +1,15 @@
 # Instalar e atualizar o Agentfy
 
-Este guia coloca o Agentfy para funcionar em **Linux**, **macOS** ou **Windows**,
-deixa o programa sempre ligado e mostra como atualizar. Os comandos são digitados
-no terminal do seu computador ou servidor.
+Este guia coloca o Agentfy para funcionar em **Linux** ou **macOS**, deixa o
+programa sempre ligado e mostra como atualizar. Os comandos são digitados no
+terminal do seu computador ou servidor. Se o seu computador tem Windows, comece por
+[Windows (pelo WSL)](#windows-pelo-wsl).
 
 ## Onde baixar
 
-Os arquivos de cada versão ficam na página de
-[releases do Agentfy](https://github.com/promovaweb/agentfy-core/releases).
-A versão mais nova é a primeira da lista.
-O número dela, sem o `v`, entra no lugar de `<versão>` nos comandos deste guia.
+Os comandos deste guia baixam sempre a versão mais nova, que é a recomendada. Você só
+escolhe o arquivo do seu computador. Se precisar de outra versão, veja
+[Instalar uma versão específica](versao-especifica.md).
 
 | Seu computador | Arquivo |
 | --- | --- |
@@ -17,8 +17,6 @@ O número dela, sem o `v`, entra no lugar de `<versão>` nos comandos deste guia
 | Linux, processador ARM | `agentfy-linux-arm64` |
 | Mac com chip Apple (M1 ou mais novo) | `agentfy-darwin-arm64` |
 | Mac com processador Intel | `agentfy-darwin-amd64` |
-| Windows, processador Intel ou AMD | `agentfy-windows-amd64.exe` |
-| Windows, processador ARM | `agentfy-windows-arm64.exe` |
 
 Cada versão traz também o `SHA256SUMS`, uma lista de códigos que serve para
 conferir se o arquivo chegou inteiro e sem alteração.
@@ -45,13 +43,11 @@ Sem o Herdr Core, o Agentfy abre as telas e os cadastros, mas não roda agentes.
 ### 1. Baixar o Agentfy no Linux
 
 Rode `uname -m` para saber o processador: `x86_64` usa `agentfy-linux-amd64`;
-`aarch64` usa `agentfy-linux-arm64`. Troque `<versão>` e, se preciso, o nome do
-arquivo:
+`aarch64` usa `agentfy-linux-arm64`. Se preciso, troque o nome do arquivo:
 
 ```bash
-VERSAO="<versão>"
 ARQUIVO="agentfy-linux-amd64"
-BASE="https://github.com/promovaweb/agentfy-core/releases/download/v${VERSAO}"
+BASE="https://github.com/promovaweb/agentfy-core/releases/latest/download"
 
 curl -fLO "${BASE}/${ARQUIVO}"
 curl -fLO "${BASE}/SHA256SUMS"
@@ -152,12 +148,11 @@ Os seus dados continuam no disco. Para apagar tudo, veja
 ### 1. Baixar o Agentfy no macOS
 
 Rode `uname -m`: `arm64` usa `agentfy-darwin-arm64`; `x86_64` usa
-`agentfy-darwin-amd64`. Troque `<versão>` e, se preciso, o nome do arquivo:
+`agentfy-darwin-amd64`. Se preciso, troque o nome do arquivo:
 
 ```bash
-VERSAO="<versão>"
 ARQUIVO="agentfy-darwin-arm64"
-BASE="https://github.com/promovaweb/agentfy-core/releases/download/v${VERSAO}"
+BASE="https://github.com/promovaweb/agentfy-core/releases/latest/download"
 
 curl -fLO "${BASE}/${ARQUIVO}"
 curl -fLO "${BASE}/SHA256SUMS"
@@ -247,94 +242,33 @@ Os seus dados continuam no disco. Para apagar tudo, veja
   novo e rode `agentfy service install` de novo, para o serviço aprender as
   pastas atuais.
 
-## Windows
+## Windows (pelo WSL)
 
-O Herdr Core funciona em Linux, macOS e WSL, o Linux que roda dentro do Windows.
-No Windows sem WSL, o Agentfy abre as telas e os cadastros, mas não roda agentes.
-Para usar agentes, instale o
-[WSL](https://learn.microsoft.com/windows/wsl/install) e siga, dentro dele, a parte
-de [Linux](#linux).
+No Windows, o Agentfy funciona dentro do WSL, um Linux que roda junto com o Windows.
 
-### 1. Baixar o Agentfy no Windows
+1. [Instale o WSL](https://learn.microsoft.com/windows/wsl/install) com uma
+   distribuição Linux, como o Ubuntu.
+2. Abra o terminal dessa distribuição pelo menu Iniciar.
+3. Siga nele a parte de [Linux](#linux), do passo 1 ao fim. O programa de IA também
+   precisa ser instalado dentro do WSL.
 
-Abra o PowerShell. Troque `<versão>` e, num computador com processador ARM, use
-`agentfy-windows-arm64.exe`:
+O que muda em relação a um computador com Linux:
 
-```powershell
-$Versao = "<versão>"
-$Arquivo = "agentfy-windows-amd64.exe"
-$Base = "https://github.com/promovaweb/agentfy-core/releases/download/v$Versao"
+- **Endereço:** abra `http://localhost:4460` no navegador do próprio Windows.
+- **Serviço:** o `agentfy service` precisa do systemd, que algumas instalações do WSL
+  trazem desligado. A Microsoft explica
+  [como ligar](https://learn.microsoft.com/windows/wsl/systemd). Sem ele, rode
+  `agentfy serve`.
+- **Sempre ligado:** o Agentfy só funciona enquanto o WSL estiver aberto. Deixe uma
+  janela do terminal dele aberta, mesmo com o serviço instalado.
+- **Arquivos:** ficam dentro do Linux. Para vê-los no Explorador de Arquivos do
+  Windows, digite `\\wsl.localhost` na barra de endereço, abra a distribuição e entre
+  em `home`. Prefira criar ali também as pastas dos espaços.
+- **Outros aparelhos:** a rede local não alcança o WSL sem configuração extra. O
+  caminho mais simples é instalar o [Tailscale](https://tailscale.com/) dentro dele.
 
-Invoke-WebRequest -Uri "$Base/$Arquivo" -OutFile $Arquivo
-Invoke-WebRequest -Uri "$Base/SHA256SUMS" -OutFile "SHA256SUMS"
-
-$Esperado = (Select-String -Path "SHA256SUMS" -Pattern " $Arquivo$").Line.Split(" ")[0]
-$Atual = (Get-FileHash -Path $Arquivo -Algorithm SHA256).Hash
-if ($Atual -eq $Esperado) { "OK" } else { "O arquivo não confere. Baixe de novo." }
-```
-
-Se a resposta for `OK`, coloque o programa no lugar:
-
-```powershell
-New-Item -ItemType Directory -Force "$env:LOCALAPPDATA\Agentfy" | Out-Null
-Move-Item -Force $Arquivo "$env:LOCALAPPDATA\Agentfy\agentfy.exe"
-& "$env:LOCALAPPDATA\Agentfy\agentfy.exe" --version
-```
-
-Para chamar o programa só por `agentfy`, abra **Editar as variáveis de ambiente
-para sua conta** no menu Iniciar, acrescente `%LOCALAPPDATA%\Agentfy` à variável
-`Path` e abra outro PowerShell.
-
-### 2. Conferir o Herdr Core no Windows
-
-`agentfy herdr install` usa o instalador oficial, que é de Linux e macOS. Rode-o
-dentro do WSL. No Windows sem WSL, pule este passo.
-
-### 3. Abrir pela primeira vez no Windows
-
-```powershell
-agentfy serve
-```
-
-Abra `http://127.0.0.1:4460` no navegador, digite o código de instalação que
-apareceu no PowerShell e crie a sua conta, que será a de dono. A senha tem dez
-caracteres ou mais. Para encerrar, aperte `Ctrl+C`.
-
-### 4. Deixar sempre ligado no Windows
-
-```powershell
-agentfy service install
-```
-
-O comando cria uma tarefa no Agendador de Tarefas do Windows, que liga o Agentfy
-quando você entra na sua conta. Não é preciso abrir o PowerShell como
-administrador.
-
-Para ligar antes de alguém entrar, existe `agentfy service install --system`, com o
-PowerShell aberto como administrador. Nesse modo o Agentfy roda com a conta do
-sistema, e não com a sua: a pasta de dados é outra e o cadastro começa do zero.
-
-### 5. Remover o serviço no Windows
-
-```powershell
-agentfy service remove
-```
-
-Se você instalou com `--system`, acrescente `--system` e use o PowerShell como
-administrador. Os seus dados continuam no disco. Para apagar tudo, veja
-[Onde ficam os arquivos](arquivos.md#apagar-tudo).
-
-### 6. Problemas comuns no Windows
-
-- **Aparece "O Windows protegeu o computador":** confira antes o arquivo com o
-  `SHA256SUMS`, como no passo 1. Depois clique em **Mais informações** e em
-  **Executar assim mesmo**.
-- **Erro de permissão com `--system`:** abra o PowerShell com **Executar como
-  administrador**, ou instale sem `--system`.
-- **A porta 4460 está ocupada:** escolha outra com
-  `agentfy service install --port 4470`.
-- **O Agentfy não abre depois de instalado como serviço:** rode `agentfy serve` no
-  PowerShell para ler a mensagem de erro.
+Até a 0.9.0 havia um arquivo `.exe` para Windows. Ele não recebe mais versões. Instale
+de novo pelo WSL, onde o cadastro começa do zero.
 
 ## Abrir em outros aparelhos
 
@@ -348,7 +282,6 @@ agentfy service install --host 0.0.0.0 --public-url http://<endereço>:4460
 
 No lugar de `<endereço>`, use o IP do computador na rede ou o nome dele no
 [Tailscale](https://tailscale.com/), que liga os seus aparelhos numa rede só sua.
-No Windows, libere a porta 4460 no Firewall apenas para redes privadas.
 
 Cada `service install` grava as opções daquela vez. Se você já usa outra porta,
 repita `--port` no comando.
@@ -393,21 +326,14 @@ como estavam antes da atualização. **O que foi feito depois dela se perde.**
 
 Use este caminho se a atualização automática não funcionar no seu computador.
 
-1. Pare o serviço e faça uma cópia da pasta de dados. No Linux e no macOS:
+1. Pare o serviço e faça uma cópia da pasta de dados:
 
    ```bash
    agentfy service stop
    cp -a ~/.agentfy ~/agentfy-copia-$(date +%F)
    ```
 
-   No Windows:
-
-   ```powershell
-   agentfy service stop
-   Copy-Item -Recurse "$env:USERPROFILE\.agentfy" "$env:USERPROFILE\agentfy-copia"
-   ```
-
-2. Repita o passo 1 do seu sistema com o número da versão nova. O arquivo novo
+2. Repita o passo 1 do seu sistema, que baixa a versão mais nova. O arquivo novo
    entra no lugar do antigo.
 3. Ligue de novo e confira:
 

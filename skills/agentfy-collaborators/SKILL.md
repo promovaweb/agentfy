@@ -1,5 +1,6 @@
 ---
 name: agentfy-collaborators
+min_agentfy_version: 0.8.2
 description: Orienta a criar ou ajustar fichas de colaboradores virtuais do Agentfy conversando com a pessoa, conferindo com dry-run antes de gravar. Use quando a tarefa pedir para montar ou ajustar um colaborador, exportar ou importar ficha, ou consultar o formato da ficha.
 ---
 

@@ -3,6 +3,21 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.10.0] - 2026-12-24
+
+No Windows, o Agentfy passa a funcionar pelo WSL, com o arquivo de Linux. Os
+arquivos `.exe` deixam de ser publicados.
+
+- **Habilidades sempre em dia.** As habilidades dos agentes passam a vir deste
+  repositório e a se atualizar sozinhas. Sem internet, o Agentfy usa a cópia que
+  já vem com ele. Em **Configurações › Habilidades** você vê de onde veio cada
+  uma e pode desligar a atualização.
+- **Instalação pela versão mais nova.** Os comandos do
+  [guia de instalação](docs/install.md) baixam sempre a versão atual. Para
+  escolher outra, há o guia [Instalar uma versão específica](docs/versao-especifica.md).
+- **Guia do Tailscale.** [Abrir pelo Tailscale](docs/tailscale.md) mostra como
+  ter um endereço com HTTPS só para os seus aparelhos.
+
 ## [0.9.0] - 2026-12-24
 
 Primeira versão publicada neste repositório. Os arquivos de cada sistema e o

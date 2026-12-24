@@ -1,5 +1,6 @@
 ---
 name: agentfy-artifacts
+min_agentfy_version: 0.8.2
 description: Orienta a publicar e atualizar artefatos de uma tarefa do Agentfy, que são páginas HTML de arquivo único abertas na tela da tarefa. Use sempre que o resultado for algo para a pessoa ver, e quando o pedido citar artefato, prévia, relatório visual, painel, galeria, documento, tabela ou página, ou quando a tarefa trouxer um pedido de artefato.
 ---
 

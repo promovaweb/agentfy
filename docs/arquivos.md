@@ -5,13 +5,8 @@ pasta de dados e as pastas dos espaços, que você escolheu.
 
 ## O programa
 
-| Sistema | Onde fica |
-| --- | --- |
-| Linux e macOS | `~/.local/bin/agentfy` |
-| Windows | `%LOCALAPPDATA%\Agentfy\agentfy.exe` |
-
-É onde o [guia de instalação](install.md) manda colocar. Se você pôs em outra pasta,
-ele continua lá.
+Fica em `~/.local/bin/agentfy`, onde o [guia de instalação](install.md) manda colocar.
+Se você pôs em outra pasta, ele continua lá.
 
 ## O arquivo do serviço
 
@@ -21,15 +16,13 @@ Só existe depois de `agentfy service install`.
 | --- | --- |
 | Linux | `~/.config/systemd/user/agentfy.service` |
 | macOS | `~/Library/LaunchAgents/com.promovaweb.agentfy.plist` |
-| Windows | tarefa `agentfy`, no Agendador de Tarefas |
 
 Com `--system`, o arquivo fica em `/etc/systemd/system/agentfy.service` no Linux e em
 `/Library/LaunchDaemons/com.promovaweb.agentfy.plist` no macOS.
 
 ## A pasta de dados
 
-Fica em `~/.agentfy/` no Linux e no macOS, e em `%USERPROFILE%\.agentfy` no Windows.
-Pastas que começam com ponto costumam ficar escondidas no gerenciador de arquivos.
+Fica em `~/.agentfy/`, dentro da sua pasta de usuário. Pastas que começam com ponto costumam ficar escondidas no gerenciador de arquivos.
 
 ```text
 ~/.agentfy/
@@ -53,7 +46,7 @@ pasta num disco do próprio computador: em pasta de rede, o banco pode falhar.
 
 ### Usar outra pasta
 
-A variável `AGENTFY_HOME` troca o lugar da pasta de dados. No Linux e no macOS:
+A variável `AGENTFY_HOME` troca o lugar da pasta de dados:
 
 ```bash
 AGENTFY_HOME=/dados/agentfy agentfy serve
@@ -104,16 +97,10 @@ banco e fica no mesmo disco.
 
 1. Encerre o Agentfy. Se ele roda como serviço, use `agentfy service stop`. Se não,
    aperte `Ctrl+C` no terminal dele. Feche também os programas de IA ligados ao Agentfy.
-2. Copie a pasta de dados inteira. No Linux e no macOS:
+2. Copie a pasta de dados inteira:
 
    ```bash
    cp -a ~/.agentfy ~/agentfy-copia
-   ```
-
-   No Windows:
-
-   ```powershell
-   Copy-Item -Recurse "$env:USERPROFILE\.agentfy" "$env:USERPROFILE\agentfy-copia"
    ```
 
 3. Copie também as pastas dos espaços. Elas não estão dentro da pasta de dados.
@@ -127,18 +114,11 @@ guardadas não abrem mais e precisam ser digitadas de novo.
 
 1. Encerre o Agentfy.
 2. Tire a pasta atual do lugar, sem apagá-la. Ela serve de volta se algo der errado.
-3. Ponha a cópia com o nome `.agentfy`. No Linux e no macOS:
+3. Ponha a cópia com o nome `.agentfy`:
 
    ```bash
    mv ~/.agentfy ~/agentfy-antes
    cp -a ~/agentfy-copia ~/.agentfy
-   ```
-
-   No Windows:
-
-   ```powershell
-   Rename-Item "$env:USERPROFILE\.agentfy" "agentfy-antes"
-   Copy-Item -Recurse "$env:USERPROFILE\agentfy-copia" "$env:USERPROFILE\.agentfy"
    ```
 
 4. Ligue o Agentfy e entre com o usuário e a senha que valiam na data da cópia.
@@ -164,18 +144,11 @@ antes, se tiver dúvida.
    ```
 
 3. Se o Agentfy ainda está aberto num terminal, encerre-o com `Ctrl+C`.
-4. Apague a pasta de dados e o programa. No Linux e no macOS:
+4. Apague a pasta de dados e o programa:
 
    ```bash
    rm -r ~/.agentfy
    rm ~/.local/bin/agentfy
-   ```
-
-   No Windows:
-
-   ```powershell
-   Remove-Item -Recurse "$env:USERPROFILE\.agentfy"
-   Remove-Item -Recurse "$env:LOCALAPPDATA\Agentfy"
    ```
 
 As pastas dos espaços continuam onde estão, com os seus arquivos. O Herdr e os programas

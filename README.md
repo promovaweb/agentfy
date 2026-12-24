@@ -57,22 +57,23 @@ recebe os arquivos e as páginas que ele fez.
 | [Git](https://git-scm.com/downloads) 2.45 ou mais novo, opcional | guardar versões das pastas |
 
 Depois de instalar o Agentfy, rode `agentfy herdr install` para ele instalar o Herdr
-Core, que funciona em Linux, macOS e WSL. No Windows sem WSL, o Agentfy abre as
-telas e os cadastros, mas não roda agentes.
+Core. O Agentfy funciona em Linux e macOS. No Windows, ele roda dentro do
+[WSL](docs/install.md#windows-pelo-wsl).
 
 ## Instalação
 
 Baixe o arquivo do seu sistema na
-[página de releases](https://github.com/promovaweb/agentfy-core/releases).
+[versão mais nova](https://github.com/promovaweb/agentfy-core/releases/latest).
 
 | Sistema | Arquivo | Onde colocar |
 | --- | --- | --- |
 | [Linux](docs/install.md#linux) | `agentfy-linux-amd64` ou `agentfy-linux-arm64` | `~/.local/bin/agentfy` |
 | [macOS](docs/install.md#macos) | `agentfy-darwin-arm64` ou `agentfy-darwin-amd64` | `~/.local/bin/agentfy` |
-| [Windows](docs/install.md#windows) | `agentfy-windows-amd64.exe` ou `agentfy-windows-arm64.exe` | `%LOCALAPPDATA%\Agentfy\agentfy.exe` |
+| [Windows, pelo WSL](docs/install.md#windows-pelo-wsl) | os mesmos do Linux | `~/.local/bin/agentfy`, dentro do WSL |
 
 O [guia de instalação](docs/install.md) traz os endereços, a conferência do
-arquivo e os problemas comuns de cada sistema.
+arquivo e os problemas comuns de cada sistema. Para usar uma versão que não seja a
+mais nova, veja [Instalar uma versão específica](docs/versao-especifica.md).
 
 ## Primeiros passos
 
@@ -102,7 +103,8 @@ porta, abrir na rede local ou subir antes do login, veja o
 [guia de instalação](docs/install.md).
 
 O Agentfy não tem HTTPS próprio. Não abra a porta direto na internet: use uma rede
-privada, como o [Tailscale](https://tailscale.com/), ou um proxy com HTTPS.
+privada, como o [Tailscale](https://tailscale.com/), ou um proxy com HTTPS. O
+[guia do Tailscale](docs/tailscale.md) mostra o passo a passo.
 
 ## Atualizar
 

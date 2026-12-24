@@ -1,5 +1,6 @@
 ---
 name: agentfy
+min_agentfy_version: 0.8.2
 description: Porta de entrada do agente no Agentfy. Explica como ler o contexto do espaço e da tarefa e qual skill do sistema consultar em cada etapa.
 ---
 

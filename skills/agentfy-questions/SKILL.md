@@ -1,5 +1,6 @@
 ---
 name: agentfy-questions
+min_agentfy_version: 0.8.2
 description: Orienta como formular perguntas claras quando faltar definição da pessoa e como consultar perguntas abertas no Agentfy.
 ---
 
