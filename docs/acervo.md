@@ -34,10 +34,13 @@ Quem faz estes passos é dono ou administrador da instalação.
 
    ```bash
    agentfy acervo key set --stdin
+   agentfy acervo key test
    ```
 
    A chave é conferida com o Google e fica cifrada. Ela não aparece de novo em
-   nenhuma tela, comando ou registro.
+   nenhuma tela, comando ou registro. `agentfy acervo key test` verifica se a
+   chave guardada continua valendo, com resposta clara para chave recusada, sem
+   permissão ou sem rede.
 4. Ligue o Acervo do espaço e aceite o aviso:
 
    ```bash
@@ -133,27 +136,47 @@ O Google cobra pela leitura dos arquivos no envio e por pergunta. Os valores est
 registra cada pergunta por 90 dias, com quem fez, por onde e o custo estimado:
 
 ```bash
-agentfy acervo questions <space-id>
+agentfy acervo questions <space-id> --limit 50 --q "croissant" --json
+agentfy acervo questions show <question-id> --json
 agentfy acervo set <space-id> --daily-limit 50
 ```
 
-O limite conta as últimas 24 horas e começa em 100 perguntas por espaço. Zero deixa
-sem limite.
+O texto da resposta e as fontes citadas ficam guardados no banco local para
+consulta posterior e nunca vão para os registros do servidor. O limite conta as
+últimas 24 horas e começa em 100 perguntas por espaço. Zero deixa sem limite.
 
 ## Ver e apagar o que está no Google
 
 Quem administra vê a conta inteira, também o que outro programa criou:
 
 ```bash
-agentfy acervo docs <space-id>
+agentfy acervo docs <space-id> --limit 50 --q "contrato" --source upload --state ready --sort size --order desc --json
+agentfy acervo docs --all --limit 50 --json
+agentfy acervo docs <space-id> --csv > acervo.csv
+agentfy acervo docs resend <id-1> <id-2> --json
+agentfy acervo docs delete <id-1> <id-2> --confirm-count 2 --json
 agentfy acervo stores list
-agentfy acervo stores docs <identificador>
+agentfy acervo stores docs <identificador> --limit 50 --q "externo" --json
 ```
 
 A coluna que começa com `fileSearchStores/` é o **Identificador no Google**.
 
+- A lista de documentos de um espaço (`agentfy acervo docs <space-id>`) une tudo
+  o que está no repositório do espaço na cópia local do Google (incluindo itens
+  **De fora**, que outro programa enviou) com os registros locais ainda na fila,
+  enviando ou com falha; `--all` devolve a união de todos os repositórios da conta.
+- `--csv` exporta em fluxo todas as linhas filtradas, sem limite de página, com as
+  colunas fixas e uma coluna para cada chave de metadado personalizado, sem nunca
+  incluir chaves ou segredos.
+- As listas de documentos, repositórios e perguntas paginam, filtram (busca sem
+  diferenciar acento nem maiúscula) e ordenam no servidor, a partir da tabela
+  local e da cópia de leitura atualizada na conferência.
 - `agentfy acervo delete <document-id>` apaga um arquivo no Google. O original fica.
-- `agentfy acervo reconcile <space-id>` acerta a lista com o que existe lá.
+  Para apagar vários de uma vez, `agentfy acervo docs delete` exige `--confirm-count`
+  igual à quantidade informada.
+- `agentfy acervo reconcile <space-id>` acerta a lista com o que existe lá,
+  atualiza a cópia de leitura dos itens de fora e grava data, autor e resumo da
+  última conferência no servidor.
 - `agentfy acervo stores adopt` traz para um espaço um repositório de fora, e `ignore`
   tira da lista o que não interessa.
 - `agentfy acervo stores delete <identificador> --confirm "<nome>"` apaga o
@@ -175,6 +198,24 @@ se o Acervo do espaço está ligado, quantos documentos existem, quanto espaço
 ocupam, quando foi a última conferência e alertas clicáveis quando há arquivos com
 falha ou desatualizados, junto dos botões **Enviar arquivos**, **Conferir com o
 Google** e **Ajuda** (que abre as dúvidas comuns num painel lateral).
+
+### Como cada número é contado
+
+O alto da página e a linha do repositório usam a mesma resposta do servidor, para
+que os totais sempre concordem (`prontos + enviando + com falha = documentos`).
+Quando a cópia local diverge do total informado pelo Google, a tela mantém os
+números do Agentfy e exibe o aviso **Conferido há X; confira com o Google para
+atualizar**.
+
+- **Documentos**: total de itens na visão escolhida (repositório do espaço,
+  repositório de fora ou **Todos os documentos**), unindo os registros do Agentfy
+  com os documentos de fora presentes na cópia local do Google.
+- **Prontos**: documentos já disponíveis para pesquisa no Google, incluindo os que
+  tiveram o arquivo local alterado depois do envio.
+- **Enviando**: documentos que ainda não terminaram de subir para o Google,
+  somando os que estão na fila e os que estão em envio.
+- **Com falha**: documentos cujo envio ou leitura no Google falhou e que exigem
+  nova tentativa ou remoção.
 
 A página é dividida em três abas (`?tab=`):
 

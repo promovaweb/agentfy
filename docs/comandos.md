@@ -350,10 +350,18 @@ Veja o guia completo em
 
 ```bash
 agentfy acervo key set --stdin
+agentfy acervo key test --json
 agentfy acervo enable <space-id>
 agentfy acervo accept-notice <space-id>
 agentfy acervo set <space-id> --keep-knowledge
 agentfy acervo send <space-id> --path contratos/2026.pdf
+agentfy acervo docs <space-id> --limit 50 --q "contrato" --sort size --order desc --json
+agentfy acervo docs --all --limit 50 --json
+agentfy acervo docs <space-id> --csv > acervo.csv
+agentfy acervo docs resend <id-1> <id-2> --json
+agentfy acervo docs delete <id-1> <id-2> --confirm-count 2 --json
+agentfy acervo questions <space-id> --limit 50 --q "prazo" --json
+agentfy acervo questions show <question-id> --json
 agentfy consult --space <space-id> "Qual é o prazo do contrato?"
 ```
 

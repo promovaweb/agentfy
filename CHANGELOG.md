@@ -3,6 +3,30 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.16.0] - 2026-12-25
+
+O gerenciador do Acervo ficou mais completo e mais rápido com muitos arquivos.
+
+### Novidades
+
+- **Tudo o que está no repositório aparece.** A lista junta o que o Agentfy
+  enviou e o que já estava lá, por espaço ou da conta inteira.
+- **Rápido com centenas de arquivos.** Busca, filtros e ordenação respondem na
+  hora, sem consultar o Google a cada clique.
+- **Baixar a lista inteira.** O arquivo traz todos os documentos filtrados, com
+  todos os metadados, não só a página que está na tela.
+- **Marcar todos de verdade.** "Marcar todos" vale para a lista inteira, e
+  apagar vários pede que você digite a quantidade.
+- **Testar a chave** com um clique.
+- **Perguntas guardadas.** O histórico mostra a resposta e as fontes de cada
+  pergunta, mesmo dias depois.
+- **Mais detalhes de cada documento:** quando mudou no Google, quantas vezes o
+  envio foi tentado e qual foi o último erro.
+
+### Correções
+
+- Os números de documentos agora são os mesmos em toda a página.
+
 ## [0.15.0] - 2026-12-25
 
 O Acervo agora tem uma página só dele, para você ver e cuidar de tudo o que

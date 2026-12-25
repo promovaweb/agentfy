@@ -11,7 +11,7 @@ body:
     attributes:
       label: Versão do Agentfy
       description: O resultado de `agentfy --version` ou o número no rodapé da barra lateral.
-      placeholder: "0.15.0"
+      placeholder: "0.16.0"
     validations:
       required: true
   - type: dropdown
