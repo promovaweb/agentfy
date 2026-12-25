@@ -360,6 +360,8 @@ agentfy acervo docs --all --limit 50 --json
 agentfy acervo docs <space-id> --csv > acervo.csv
 agentfy acervo docs resend <id-1> <id-2> --json
 agentfy acervo docs delete <id-1> <id-2> --confirm-count 2 --json
+agentfy acervo batch show <batch-id> --json
+agentfy acervo batch cancel <batch-id>
 agentfy acervo questions <space-id> --limit 50 --q "prazo" --json
 agentfy acervo questions show <question-id> --json
 agentfy consult --space <space-id> "Qual é o prazo do contrato?"

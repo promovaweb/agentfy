@@ -215,8 +215,8 @@ O terceiro grupo do menu reúne o que o trabalho deixou, venha de qual jeito vie
   quando quiser, no alto da página Conhecimento.
 - **Conhecimento** reúne o que a IA precisa saber sobre o seu trabalho, com abas
   para **Itens** (busca dentro do texto com trechos e filtros por etiqueta e
-  coleção), **Perguntar** (funciona com a busca local ou com o **Acervo** ligado no
-  Google) e, no Modo Avançado para quem administra, **Gerenciar o acervo**. Em
+  coleção) e **Perguntar** (funciona com a busca local ou com o **Acervo** ligado no
+  Google). O que está guardado no Google se administra na página **Acervo**. Em
   qualquer conversa, projeto, assistente, automação ou artefato você pode clicar em
   **Guardar como conhecimento**, revisar o rascunho preparado pela IA com barra
   simples de formatação e **Ver como fica** (ou continuar depois em **Para

@@ -3,6 +3,40 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.17.0] - 2026-12-25
+
+Conhecimento e Mídias ganharam a mesma tabela do Acervo, o Acervo ficou mais
+seguro com muitos arquivos e a documentação cresceu.
+
+### Novidades
+
+- **Conhecimento e Mídias para centenas de itens.** Busca, filtros, colunas que
+  você escolhe, detalhes de cada item num painel ao lado, ações em vários de
+  uma vez e "Baixar a lista".
+- **Mídias em grade ou em lista.** A grade tem três tamanhos de miniatura; na
+  Média cabem dezenas na tela.
+- **Apagar ou reenviar muitos documentos do Acervo sem travar.** A ação roda
+  em segundo plano, mostra quantos já foram, pode ser cancelada e continua
+  depois que o Google pede uma pausa.
+- **Mover vários itens de coleção** e **mudar onde uma mídia vale** de uma vez,
+  sem perder os vínculos.
+- **Documentação nova:** primeiros passos, conceitos, tutoriais, casos de uso
+  por área, referência e ajuda. Comece por [docs/README.md](docs/README.md).
+
+### Melhorias
+
+- No Modo Fácil, o Acervo esconde as escolhas técnicas.
+- As dúvidas comuns de Conhecimento e Mídias ficam no botão "Ajuda".
+- Item sem coleção aparece como "Sem coleção".
+
+### Correções
+
+- O menu do celular agora rola até o fim.
+- Documentos que apareciam em dobro ou como "de fora" por engano.
+- Números de tamanho que não batiam na Configuração do Acervo.
+- A lista baixada protege contra células com fórmula.
+- Quem não administra não vê nem apaga documentos de fora.
+
 ## [0.16.0] - 2026-12-25
 
 O gerenciador do Acervo ficou mais completo e mais rápido com muitos arquivos.

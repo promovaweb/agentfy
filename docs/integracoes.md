@@ -63,7 +63,7 @@ Claude Code pode pedir para você aprovar a conexão na primeira vez.
 
 ## 3. Contrate um agente de integração
 
-1. Abra **Equipe** e clique em **Contratar agente**.
+1. Abra **Agentes**, no grupo Equipe do menu, e clique em **Contratar agente**.
 2. Escolha **Catálogo de agentes** e filtre pela área **Integrações**.
 3. Comece pelo **Conector**. Ele mostra o que está ligado e atende a qualquer
    ferramenta. Os outros são especialistas.

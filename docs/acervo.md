@@ -155,6 +155,9 @@ agentfy acervo docs --all --limit 50 --json
 agentfy acervo docs <space-id> --csv > acervo.csv
 agentfy acervo docs resend <id-1> <id-2> --json
 agentfy acervo docs delete <id-1> <id-2> --confirm-count 2 --json
+agentfy acervo batch show <batch-id> --json
+agentfy acervo batch cancel <batch-id>
+agentfy acervo docs --all --refresh --json
 agentfy acervo stores list
 agentfy acervo stores docs <identificador> --limit 50 --q "externo" --json
 ```
@@ -165,15 +168,34 @@ A coluna que começa com `fileSearchStores/` é o **Identificador no Google**.
   o que está no repositório do espaço na cópia local do Google (incluindo itens
   **De fora**, que outro programa enviou) com os registros locais ainda na fila,
   enviando ou com falha; `--all` devolve a união de todos os repositórios da conta.
-- `--csv` exporta em fluxo todas as linhas filtradas, sem limite de página, com as
-  colunas fixas e uma coluna para cada chave de metadado personalizado, sem nunca
-  incluir chaves ou segredos.
+- `--csv` exporta todas as linhas filtradas, sem limite de página, com as colunas
+  fixas e uma coluna para cada chave de metadado personalizado, sem nunca incluir
+  chaves ou segredos. Uma célula que começa com `=`, `+`, `-`, `@`, tabulação ou
+  quebra de linha ganha um `'` na frente, para a planilha não ler o texto como
+  fórmula. Se a exportação parar no meio, a última linha diz **LISTA INCOMPLETA**: exporte
+  de novo.
 - As listas de documentos, repositórios e perguntas paginam, filtram (busca sem
   diferenciar acento nem maiúscula) e ordenam no servidor, a partir da tabela
-  local e da cópia de leitura atualizada na conferência.
+  local e da cópia de leitura. A cópia só muda na conferência, na primeira vez que
+  um repositório é aberto e com `--refresh`, que lê o Google outra vez. Se essa
+  leitura falhar, a lista mostra a cópia anterior, e o campo `copy` do `--json` traz
+  `state: "failed"`, o motivo e a data da última leitura que deu certo.
+- A lista de repositórios é lida do Google no máximo uma vez por minuto. Criar,
+  apagar, adotar ou conferir um repositório faz a lista ser lida de novo.
+- Os documentos de fora, os ignorados, o `--refresh` e o apagar em lote são só para
+  dono e administrador. Um membro vê e apaga, um por vez, o que é dos espaços dele.
 - `agentfy acervo delete <document-id>` apaga um arquivo no Google. O original fica.
   Para apagar vários de uma vez, `agentfy acervo docs delete` exige `--confirm-count`
   igual à quantidade informada.
+- `docs resend` e `docs delete` aceitam até 2.000 documentos por vez, também na web e
+  no MCP. O servidor trabalha no lote em segundo plano: ele continua se a página
+  fechar ou o Agentfy reiniciar, e espera sozinho quando o Google pede para ir mais
+  devagar. `agentfy acervo batch show` mostra quantos foram feitos, quantos falharam
+  e o motivo de cada um; `batch cancel` para o que falta e mantém o que já foi feito.
+  O resultado fica guardado por 7 dias.
+- Pelo MCP por HTTP, um agente vê só os documentos do espaço que informar. A lista da
+  conta inteira, o `refresh` e o apagar por identificador do Google só funcionam no
+  computador do Agentfy.
 - `agentfy acervo reconcile <space-id>` acerta a lista com o que existe lá,
   atualiza a cópia de leitura dos itens de fora e grava data, autor e resumo da
   última conferência no servidor.
@@ -211,7 +233,13 @@ atualizar**.
   repositório de fora ou **Todos os documentos**), unindo os registros do Agentfy
   com os documentos de fora presentes na cópia local do Google.
 - **Prontos**: documentos já disponíveis para pesquisa no Google, incluindo os que
-  tiveram o arquivo local alterado depois do envio.
+  tiveram o arquivo local alterado depois do envio. O filtro **Pronto** segue a mesma
+  regra. **Desatualizado** mostra só os alterados, que entram nas duas contagens.
+- **Itens ignorados**: ficam fora da lista e de todas as contagens, também da contagem do
+  repositório, até você pedir para ver os ignorados.
+- **Quanto ocupa**: o total da conta é a soma de todos os espaços mais o que é de fora,
+  então nunca fica menor que o de um espaço. Se o total da conta chegar menor que
+  o do espaço, a tela mostra só o do espaço.
 - **Enviando**: documentos que ainda não terminaram de subir para o Google,
   somando os que estão na fila e os que estão em envio.
 - **Com falha**: documentos cujo envio ou leitura no Google falhou e que exigem
@@ -225,13 +253,22 @@ A página é dividida em três abas (`?tab=`):
   destacando o nome do espaço, com ações para ver detalhes, adotar, ignorar e
   apagar; com apenas um repositório e nada de fora, a coluna esquerda se oculta e a
   tabela ocupa toda a largura. No centro, a lista densa traz linha de resumo do
-  repositório escolhido com **Identificador no Google** copiável, faixa clicável do
+  repositório escolhido (com **Identificador no Google** copiável no Modo Avançado
+  e sempre disponível no painel de detalhe; oculto na faixa no Modo Fácil), faixa
+  clicável do
   resultado de **Conferir com o Google**, busca pelo nome, filtros em linha por
   origem e estado com contagem, ordenação por coluna, **Mostrar colunas** (incluindo
   cada metadado personalizado), **Baixar a lista** em CSV com todos os metadados,
-  seleção em lote com progresso e confirmações proporcionais para apagar, paginação
-  e envio por arrastar e soltar com fila visível numa bandeja fixa no canto
-  inferior (que segue aberta ao trocar de aba). Clicar numa linha abre o painel da
+  seleção múltipla com confirmações proporcionais para apagar, barra de
+  acompanhamento em segundo plano (mostra feitos, falhas e total, oferece
+  **Cancelar**, avisa quando o Google pede uma pausa com o horário de volta,
+  continua visível se você recarregar a página no meio, limpa a seleção assim que
+  a ação começa e lista cada falha com o motivo no fim), botão **Atualizar** para
+  reler a lista do Google sob demanda (disponível só para quem administra), avisos
+  quando a lista do Google ainda não foi lida ou falhou na última atualização (com
+  data e botão **Tentar de novo**), paginação e envio por arrastar e soltar com
+  fila visível numa bandeja fixa no canto inferior (que segue aberta ao trocar de
+  aba). Clicar numa linha abre o painel da
   direita com todos os metadados nos dois modos (primeiro os dados locais, depois
   os dados no Google e por fim todos os metadados personalizados), cada valor
   copiável e botão **Copiar tudo**, além do link para o documento companheiro quando
@@ -247,7 +284,15 @@ A página é dividida em três abas (`?tab=`):
   confirmação e os três passos de "Onde consigo a chave?"), **Acervo deste espaço**
   (ligar/desligar, aviso de privacidade com aceite, **Manter o Conhecimento deste
   espaço no Acervo**, modelo e limite diário), **Quanto ocupa** (com a nota de que o
-  Google conta perto de três vezes o tamanho original) e **Todos os espaços**. Sem
+  Google conta perto de três vezes o tamanho original) e **Todos os espaços**. No
+  Modo Fácil a chave vale para todos os espaços e a tela não mostra a origem da
+  chave, **Onde guardar esta chave**, **Modelo das respostas** nem **Limite de
+  perguntas em 24 horas**: essas escolhas ficam no Modo Avançado. No painel de um
+  documento, o código que confere o conteúdo se chama
+  **Código de conferência do arquivo**. Quando vários documentos mudam em seguida, a lista da aba aberta
+  recarrega no máximo uma vez por segundo, e só com a página à vista. O aviso que
+  aparece no canto reserva o próprio espaço no fim da página, para a última linha
+  das tabelas continuar à vista. Sem
   chave, exibe uma prévia apagada da tabela indicando que os arquivos aparecerão ali
   assim que a chave for guardada.
 

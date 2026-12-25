@@ -189,7 +189,9 @@ isso a cada pedido.
   é montado por um modelo fixo, sem IA. Com um programa de IA instalado, o botão
   **Melhorar o texto** pede uma versão reescrita, que você aceita ou descarta.
 - **Pular.** "Agora não" tira o convite do espaço. Fica um atalho discreto no alto
-  da página Conhecimento.
+  da página Conhecimento. A faixa do alto da lista também tem **Agora não**: ela
+  se recolhe naquele espaço, o navegador lembra a escolha e o botão **Sobre a
+  empresa**, no cabeçalho, traz a faixa de volta.
 - **Mudar depois.** O item fica fixo no alto da lista de Conhecimento, com a marca
   **A IA sempre lê**. **Editar** abre o mesmo formulário preenchido, e **Editar
   como texto** abre o item no editor comum. Depois de mudado à mão, o formulário
@@ -267,23 +269,42 @@ agentfy knowledge suggest set --space <id> --target-type chat --target-id <chat-
 
 ## Na interface web
 
-- **Menu Conhecimento (`/knowledge`) com abas (`?tab=`)**: largura total com as
-  abas **Itens** e **Perguntar**, além de links **Abrir o Acervo** que levam ao
-  gerenciador dedicado em **`/acervo`** (para dono e administrador). Endereços
-  antigos `/knowledge?tab=manage` redirecionam automaticamente para `/acervo`. A
-  busca do alto usa a busca local (sem exigir acento) e mostra o trecho encontrado
-  abaixo do item.
-- **Lista e marcas**: lista simples com título, resumo em uma linha, etiquetas,
-  origem, data, selo **Tem material original**, marca neutra **Arquivo enviado**
-  (com a ação **Organizar este item** para abrir o editor nas partes padrão) e,
-  quando o Acervo está ligado, estado no Acervo com ícone e palavra e ações por
-  item. Traz filtros por etiqueta e coleção, botões **Novo conhecimento** e
-  **Enviar arquivo**, área de soltar e lateral **Dúvidas comuns** com oito
-  perguntas (incluindo o que é o Acervo, se os arquivos saem da máquina e se há
-  custo no Google).
+- **Menu Conhecimento (`/knowledge`) com abas (`?tab=`)**: largura total com
+  cabeçalho econômico reunindo **Enviar arquivo**, **Novo conhecimento**,
+  **Abrir o Acervo** (para dono e administrador) e o botão **Ajuda** (que abre
+  as oito perguntas de dúvidas comuns em painel lateral, no lugar da antiga
+  coluna fixa). Endereços antigos `/knowledge?tab=manage` redirecionam
+  automaticamente para `/acervo`.
+- **Tabela do gerenciador (aba Itens)**: usa a tabela densa preparada para
+  dezenas ou centenas de itens com paginação e colunas padrão (**Nome** com
+  ícone, **Coleção**, **Etiquetas**, **Tamanho**, **Mudou em** e **Acervo**
+  quando ligado). Com até 12 itens sem busca e sem etiquetas, a tabela mantém
+  visual leve sem ocupar espaço vazio com a coluna de etiquetas. Em **Mostrar
+  colunas** é possível ligar **Quem criou**, **Criado em**, **De onde veio**,
+  **Perguntas e respostas**, **Links** e **Material original**. A busca no alto
+  usa a busca local (sem exigir acento) e mostra o trecho encontrado numa
+  segunda linha da própria linha somente quando há busca ativa.
+- **Filtros, painel de detalhe, lote e CSV**: filtros em linha por **Coleção**,
+  **Etiqueta**, **Origem** e **Acervo**; botão **Baixar a lista** em CSV com
+  todos os metadados; arrastar e soltar arquivos direto sobre a tabela; selo
+  **Tem material original** e marca neutra **Arquivo enviado** (com a ação
+  **Organizar este item**). Um clique na linha abre o painel da direita com o
+  resumo, as ações (**Abrir**, **Editar**, **Enviar ao acervo**, **Não enviar**,
+  **Apagar**) e todos os metadados em chave e valor copiáveis (com **Copiar
+  tudo**). **Abrir** ou duplo clique na linha leva à leitura completa do item.
+  Ao marcar vários itens, a barra de lote oferece **Mover para coleção**,
+  **Enviar ao acervo**, **Não enviar** e **Apagar** (pedindo a contagem digitada
+  quando forem mais de cinco itens), com progresso item a item. Mover é uma
+  operação só no servidor (`POST /api/v1/library/items/move`,
+  `agentfy knowledge move` ou `knowledge_move`): o item muda de coleção com o
+  material original e continua ligado a tudo o que já o usava. O número da aba
+  **Itens** é o total do espaço e não muda com a busca; o rodapé da tabela
+  mostra quantos a busca encontrou ("1 de 300 itens"). Item fora de coleção
+  aparece como **Sem coleção**.
 - **Para revisar**: rascunhos gerados a partir de conversas, projetos,
-  assistentes, automações ou artefatos ficam listados aqui com **Continuar** e
-  **Descartar**, atualizados ao vivo quando a IA termina o preparo.
+  assistentes, automações ou artefatos ficam listados acima da tabela com
+  **Continuar** e **Descartar**, atualizados ao vivo quando a IA termina o
+  preparo.
 - **Para conferir**: bloco discreto com avisos de arquivos sem par (material
   original sem item ou item sem o material citado). Nada é apagado sozinho.
 - **Abrir e editar**: cada item abre em abas (Resumo, Conteúdo, Perguntas e

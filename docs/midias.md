@@ -32,30 +32,46 @@ conferindo o tipo pelo conteúdo do arquivo (não só pela extensão).
 ## Na interface web
 
 No menu lateral, **Mídias** (`/media`) fica no grupo **O que foi produzido**,
-logo após **Arquivos**.
+logo após **Arquivos**. O cabeçalho reúne **Enviar mídia** e o botão **Ajuda**,
+que abre as dúvidas comuns em painel lateral sob demanda.
 
-- **Busca e filtros**: procure por nome, descrição ou etiqueta; filtre por tipo
-  (**Imagens**, **Vídeos**, **Áudios**, **Documentos**) e alterne entre
-  **Deste espaço** e **De todos os espaços**.
-- **Grade de miniaturas e lista**: alterne entre a grade de miniaturas (ideal
-  para reconhecer logos e prints) e a lista com miniatura, nome, descrição,
-  etiquetas, tamanho e origem. A sua escolha fica salva no navegador.
+- **Grade de miniaturas (padrão) e Lista**: a grade de miniaturas continua sendo
+  a visão padrão para reconhecer logos e prints de relance, agora paginada para
+  centenas de itens mostrando o total filtrado (por exemplo, "120 de 340
+  mídias"). O alternador **Grade | Lista** no alto fica salvo no navegador. Na
+  Grade, o seletor **Grande | Média | Pequena** muda o tamanho das miniaturas e
+  também fica salvo. A **Média** é o padrão: cabem dezenas de miniaturas na
+  tela, com o nome em uma linha, e o **Para que serve** aparece ao passar o
+  mouse ou no painel. A **Grande** mostra o cartão completo. Na
+  visão **Lista**, a tabela densa exibe miniatura pequena, nome, **Para que
+  serve**, tipo, tamanho, dimensões, onde vale (**Deste espaço** ou **Todos os
+  espaços**), etiquetas e data de mudança, com **Mostrar colunas** para o
+  restante dos metadados e **Baixar a lista** em CSV.
+- **Busca, filtros e ações em lote nos dois modos**: a mesma busca e os mesmos
+  filtros em linha com contagem (**Tipo**, **Onde vale** e **Etiqueta**) valem
+  na Grade e na Lista. Ao passar o mouse na miniatura (Grade) ou marcar linhas
+  (Lista), a barra de lote oferece **Etiquetar**, **Mover alcance** (entre
+  **Só deste espaço** e **Todos os espaços**, para dono e administrador) e
+  **Apagar** (exigindo digitar a quantidade quando forem mais de cinco mídias),
+  com progresso item a item. **Mover alcance** é uma operação só no servidor: a
+  mídia continua com o mesmo identificador e ligada a tudo o que já a usava. O
+  servidor recusa quando a mídia está em uso em outro espaço ou quando o destino
+  já tem o mesmo arquivo.
 - **Enviar com "Para que serve"**: clique em **Enviar mídia** ou solte vários
   arquivos em qualquer lugar da página. O nome vem do arquivo e você já pode
   escrever **Para que serve** na hora — é essa frase que a IA lê para saber
   quando usar o arquivo. Se o conteúdo já existir, o sistema avisa **"Você já
   tem esta mídia"** e abre a existente.
-- **Detalhes e ações**: ao abrir uma mídia, você vê a prévia grande, edita nome,
-  **Para que serve** e etiquetas (com sugestões das já usadas), consulta tamanho,
-  medidas, origem, quem guardou e **Onde é usada** (com link para cada lugar), e
-  pode **Baixar**, **Copiar caminho**, **Trocar arquivo** ou **Apagar** (se
-  estiver em uso, a confirmação lista todos os lugares antes de apagar).
+- **Detalhes e metadados copiáveis**: ao clicar numa mídia (na Grade ou na
+  Lista), abre o painel da direita com a imagem ou prévia grande, ações
+  (**Baixar**, **Copiar caminho**, **Trocar arquivo**, **Enviar ao acervo**
+  quando aplicável e **Apagar** com lista de onde está em uso), logo abaixo
+  todos os metadados em chave e valor, em blocos que recolhem, com cópia linha
+  a linha e **Copiar tudo**, e depois a edição de nome, **Para que serve** e
+  etiquetas e **Onde é usada** com links clicáveis.
 - **Todos os espaços só para ver**: quando o seletor do topo está em **Todos os
   espaços**, a tela lista e abre as mídias para consulta e download, sem enviar,
-  editar nem apagar.
-- **Dúvidas comuns**: a lateral da tela responde o que guardar em Mídias, se a
-  IA vê a imagem, a diferença para Arquivos e como usar uma mídia em vários
-  espaços.
+  editar, mover alcance nem apagar.
 
 ## Guardar a partir de outro lugar
 
@@ -90,7 +106,8 @@ enviar uma mídia nova sem sair da tela):
 ## Pelo terminal e por MCP
 
 - **CLI**: `agentfy media list|show|add|import|update|replace|remove|link|unlink|links|preview`
-  (todos aceitam `--json`). Veja os detalhes em [Comandos](comandos.md).
+  (todos aceitam `--json`). `agentfy media update <id> --all-spaces` ou
+  `--space <id>` muda onde a mídia vale, sem trocar o identificador. Veja os detalhes em [Comandos](comandos.md).
 - **MCP**: tools `media_list`, `media_show`, `media_add`, `media_import`,
   `media_update`, `media_replace`, `media_remove`, `media_links_show`,
   `media_links_set`, `media_link`, `media_unlink`, `media_links_preview`,

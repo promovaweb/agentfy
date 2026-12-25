@@ -18,7 +18,7 @@ atualizam e removem.
 
 ## Contratar um agente do catálogo
 
-1. Abra **Equipe** e clique em **Contratar agente**.
+1. Abra **Agentes**, no grupo Equipe do menu, e clique em **Contratar agente**.
 2. Escolha **Catálogo de agentes**. A tela mostra os primeiros agentes de cada área, e
    **Ver os 28 de Conteúdo**, por exemplo, abre a área inteira. Você também pode buscar
    por nome, área ou pelo que precisa, com ou sem acento.
@@ -33,7 +33,7 @@ A foto que você vê no catálogo é a que o agente tem na equipe. Se o catálog
 foto, ou se ela não chegar, o Agentfy desenha um rosto próprio para ele. A contratação
 funciona do mesmo jeito.
 
-Membros encontram o mesmo catálogo em **Equipe › Ver catálogo**, só para consulta.
+Membros encontram o mesmo catálogo em **Agentes › Ver catálogo**, só para consulta.
 
 Pelo terminal:
 
