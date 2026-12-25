@@ -201,11 +201,34 @@ O terceiro grupo do menu reúne o que o trabalho deixou, venha de qual jeito vie
 - **Artefatos** são as páginas que os agentes entregam, como relatórios e
   apresentações.
 - **Arquivos** mostra a pasta do espaço.
-- **Aprendizados** reúne o que os trabalhos da semana ensinaram, para você
-  revisar.
-- **Conhecimento do espaço** é a pasta `conhecimento/`, com o material que os
-  agentes devem consultar.
+- **Mídias** reúne logos, prints de tela, imagens, PDFs, vídeos e áudios
+  prontos para reutilizar em qualquer lugar. Você pode enviar direto para lá ou
+  usar **Guardar em Mídias** em um anexo de conversa, anexo de automação,
+  arquivo do espaço ou artefato, e depois escolher essas mídias no Chat, em
+  Projetos, Assistentes, Automações e Agentes vendo a prévia do que a IA recebe.
+- **Aprendizados** (Modo Avançado) reúne o que os trabalhos da semana ensinaram,
+  para você revisar. No Modo Fácil, o grupo mostra **Artefatos**, **Arquivos**,
+  **Mídias** e **Conhecimento**.
+- **Sobre a empresa** é o primeiro conhecimento do espaço. A Visão Geral convida
+  você a contar, em dois minutos, o que a empresa faz, para quem vende e como
+  fala. A IA passa a ler esse texto em todo trabalho do espaço, e você muda
+  quando quiser, no alto da página Conhecimento.
+- **Conhecimento** reúne o que a IA precisa saber sobre o seu trabalho, com abas
+  para **Itens** (busca dentro do texto com trechos e filtros por etiqueta e
+  coleção), **Perguntar** (funciona com a busca local ou com o **Acervo** ligado no
+  Google) e, no Modo Avançado para quem administra, **Gerenciar o acervo**. Em
+  qualquer conversa, projeto, assistente, automação ou artefato você pode clicar em
+  **Guardar como conhecimento**, revisar o rascunho preparado pela IA com barra
+  simples de formatação e **Ver como fica** (ou continuar depois em **Para
+  revisar**) e salvar. Para levar conhecimento, mídias ou arquivos da sua máquina
+  para uma conversa, use o botão único **Anexar** (Conhecimento, Mídias e Do
+  computador), e veja na prévia **O que a IA vai receber** tanto o que você
+  escolheu quanto os itens marcados como **Sugerido pelo Agentfy** (no Modo
+  Avançado, o interruptor **Sugerir conhecimento sozinho** permite ligar ou
+  desligar essa ajuda por espaço e por trabalho).
 
-O guia [Onde ficam os arquivos](arquivos.md) mostra todas as pastas. O
-[guia de comandos](comandos.md) traz o comando de cada jeito, para quem usa o
-terminal.
+O guia [Onde ficam os arquivos](arquivos.md) mostra todas as pastas, o
+[guia de Conhecimento](conhecimento.md) explica como guardar e organizar o que a
+IA consulta, o [guia de Mídias](midias.md) explica como organizar e reutilizar
+suas mídias e o [guia de comandos](comandos.md) traz o comando de cada jeito,
+para quem usa o terminal.

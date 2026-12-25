@@ -60,9 +60,20 @@ O botão **Novo**, no alto do menu, cria qualquer um dos quatro. O guia
   [Ligar outras ferramentas](docs/integracoes.md) mostra o caminho.
 - **Dizer até onde o assistente vai.** Cada verificação de um assistente fica em
   "só avisar" ou "pode agir sozinho".
-- **Guardar o que a IA deve saber.** A biblioteca de conhecimento reúne os
-  materiais que valem para vários espaços, e cada espaço tem a sua pasta
-  `conhecimento/`.
+- **Contar sobre a empresa uma vez.** No primeiro uso de um espaço, o Agentfy
+  pergunta o que a empresa faz, para quem vende e como fala. A IA passa a saber
+  disso em todo trabalho, sem você repetir.
+- **Guardar o que a IA deve saber.** Em [Conhecimento](docs/conhecimento.md) ficam
+  os preços, as regras e os combinados de cada espaço. Em qualquer conversa, o
+  botão "Guardar como conhecimento" resume o que foi dito, você revisa e guarda.
+  Ao começar um trabalho, o Agentfy sugere sozinho o que pode ser útil.
+- **Ter logos e imagens à mão.** Em [Mídias](docs/midias.md) ficam os logos, os
+  prints e as fotos, com uma frase que diz para que serve cada um. O botão
+  "Anexar" traz conhecimento, mídias e arquivos do computador para a conversa.
+- **Perguntar aos seus arquivos.** A aba "Perguntar" procura no que está guardado
+  e mostra de onde veio cada trecho. Com o [Acervo](docs/acervo.md) ligado, a
+  resposta vem escrita. O Acervo usa o Gemini File Search, com uma chave do
+  Google que você cadastra, e ainda não foi testado com uma conta real.
 - **Rever o que foi aprendido.** Toda semana a IA anota o que aprendeu no trabalho.
   Você revisa e decide o que vira conhecimento.
 - **Agendar.** Uma automação roda na hora marcada, uma vez ou com repetição,

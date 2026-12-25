@@ -173,3 +173,21 @@ antes, se tiver dúvida.
 
 As pastas dos espaços continuam onde estão, com os seus arquivos. O Herdr e os programas
 de IA também continuam instalados.
+
+## Onde fica o Conhecimento
+
+- **Do espaço**: `<pasta do espaço>/conhecimento/`.
+- **Da biblioteca**: `~/.agentfy/library/<base>/`.
+
+Cada item é um arquivo `.md`. Quando ele tem conteúdo bruto, há outro arquivo ao
+lado, com o mesmo nome e o final `.raw.md`. Ao copiar ou mover por fora do Agentfy,
+leve os dois. Veja mais em [conhecimento.md](conhecimento.md).
+
+## Onde ficam as Mídias
+
+- **Mídias gerais** (válidas em todos os espaços): `~/.agentfy/midias/` (ou
+  `<AGENTFY_HOME>/midias/`).
+- **Mídias do espaço**: `<pasta do espaço>/midias/`.
+
+Cada arquivo salvo em Mídias fica no disco como fonte de verdade, com o banco
+registrando metadados, `sha256` e vínculos. Veja mais em [midias.md](midias.md).

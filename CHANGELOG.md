@@ -3,6 +3,41 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.14.0] - 2026-12-25
+
+Esta versão cuida do que a IA sabe sobre a sua empresa: você conta uma vez,
+guarda o que importa e pergunta aos seus próprios arquivos.
+
+### Novidades
+
+- **Conte sobre a empresa uma vez.** No primeiro uso de um espaço, o Agentfy faz
+  poucas perguntas: o que a empresa faz, para quem vende, como fala. A IA passa
+  a saber disso em todo trabalho.
+- **Conhecimento.** Um lugar para os preços, as regras e os combinados. Cada item
+  tem resumo, conteúdo, perguntas e respostas e links, e guarda o material
+  original ao lado.
+- **Guardar como conhecimento.** Em qualquer conversa, projeto, assistente,
+  automação ou artefato, um botão resume o que foi dito. Você revisa antes de
+  guardar.
+- **A IA acha sozinha o que precisa.** Ao começar um trabalho, o Agentfy sugere
+  os itens que têm a ver com o pedido.
+- **Mídias.** Uma biblioteca para logos, prints e fotos, com uma frase dizendo
+  para que serve cada um. A IA recebe a imagem e sabe o que ela é.
+- **Um botão só para anexar.** "Anexar" traz conhecimento, mídias e arquivos do
+  computador para a conversa.
+- **Perguntar aos seus arquivos.** A aba "Perguntar" procura no que está
+  guardado e mostra de onde veio cada trecho, sem internet e sem conta nenhuma.
+- **Acervo.** Para respostas escritas, ligue o Acervo: ele usa o Gemini File
+  Search, do Google, com uma chave que você cadastra. A tela avisa o que sai da
+  sua máquina, e um gerenciador mostra tudo o que está guardado lá. Esta parte
+  ainda não foi testada com uma conta real do Google.
+
+### Mudanças
+
+- "Bases" e "kits" agora se chamam **Coleções**.
+- O menu do Modo Fácil ficou mais curto. Terminais, Folha de ponto, Números e
+  Aprendizados aparecem só no Modo Avançado.
+
 ## [0.13.0] - 2026-12-25
 
 Esta versão é para quem não é técnico: mais agentes prontos, telas mais simples

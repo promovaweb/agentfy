@@ -310,6 +310,56 @@ agentfy --version
 instalados, sem alterar nada. Cada linha começa com `ok`, `warn` (aviso) ou `fail`
 (problema a resolver). Envie esse resultado quando pedir ajuda.
 
+## Conhecimento
+
+Guarde uma conversa, encontre um item e escolha o que a IA recebe:
+
+```bash
+agentfy knowledge list --space <id> --query "preços"
+agentfy knowledge draft <chat-id> --from chat --out precos.md
+agentfy knowledge save --draft <rascunho-id> --file precos.md
+agentfy knowledge link chat <chat-id> --item space:<id>/precos.md
+agentfy knowledge preview chat <chat-id>
+agentfy knowledge search --space <id> "cafe especial" --json
+agentfy knowledge index rebuild --space <id> --json
+agentfy knowledge suggest set --space <id> --on --json
+agentfy knowledge about set --space <id> --kind company --name "Padaria da Ana"
+agentfy knowledge about show --space <id> --json
+agentfy knowledge always list --space <id> --json
+```
+
+Veja o guia completo em
+[conhecimento.md](conhecimento.md).
+
+## Mídias
+
+Guarde e ligue logos, prints, imagens, PDFs, vídeos e áudios pelo terminal:
+
+```bash
+agentfy media list --space <id> --q "logo" --json
+agentfy media add ./logo.png --space <id> --description "Logo principal" --tag logo --json
+agentfy media import --source task-attachment --source-id <anexo-id> --space <id> --json
+agentfy media link chat <chat-id> <media-id> --json
+agentfy chat prompt-preview <chat-id> --json
+```
+
+Veja o guia completo em
+[midias.md](midias.md).
+
+## Acervo
+
+```bash
+agentfy acervo key set --stdin
+agentfy acervo enable <space-id>
+agentfy acervo accept-notice <space-id>
+agentfy acervo set <space-id> --keep-knowledge
+agentfy acervo send <space-id> --path contratos/2026.pdf
+agentfy consult --space <space-id> "Qual é o prazo do contrato?"
+```
+
+Os arquivos enviados saem da máquina e ficam no Google. Leia o aviso em
+[acervo.md](acervo.md).
+
 ## Códigos de saída
 
 Todo comando termina com um número, útil para quem escreve scripts. Zero é sucesso.
