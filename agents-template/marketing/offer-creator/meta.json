@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três versões da oferta",
+    "Confere se cabe no custo",
+    "Sem pressão falsa"
+  ],
+  "icon": "gift",
+  "id": "marketing/offer-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "offer-creator",
+  "summary": "Monta três versões da sua oferta, com o que entra, o que fica fora e a condição.",
+  "title": "Criador de ofertas",
+  "tone": "rose",
+  "version": "1.0.0"
+}

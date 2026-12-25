@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Começa sempre em 00:00",
+    "Nomes curtos que ajudam na busca",
+    "Pronto para colar na descrição"
+  ],
+  "icon": "book-open",
+  "id": "video/video-chapter-maker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "video-chapter-maker",
+  "summary": "Organiza vídeos longos em capítulos com marcações de tempo prontas para a descrição.",
+  "title": "Criador de capítulos de vídeo",
+  "tone": "slate",
+  "version": "1.0.0"
+}

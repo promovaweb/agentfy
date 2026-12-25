@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pedidos sem envio",
+    "Estoque acabando",
+    "Preço só com aceite"
+  ],
+  "icon": "gift",
+  "id": "integrations/shopify-store-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "shopify-store-assistant",
+  "summary": "Mostra pedidos, estoque e produtos da sua loja Shopify e avisa do que pede atenção.",
+  "title": "Assistente de loja Shopify",
+  "tone": "green",
+  "version": "1.0.0"
+}

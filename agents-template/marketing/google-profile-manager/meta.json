@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Dados certos no mapa",
+    "Resposta para avaliações",
+    "Lembra dos feriados"
+  ],
+  "icon": "compass",
+  "id": "marketing/google-profile-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "google-profile-manager",
+  "summary": "Deixa sua empresa bem apresentada no mapa do Google, com dados, fotos e respostas.",
+  "title": "Cuidador do perfil no Google",
+  "tone": "green",
+  "version": "1.0.0"
+}

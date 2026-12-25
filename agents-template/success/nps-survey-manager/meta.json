@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Duas perguntas bastam",
+    "Conta aberta e conferida",
+    "Retorno para cada nota"
+  ],
+  "icon": "bar-chart",
+  "id": "success/nps-survey-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "nps-survey-manager",
+  "summary": "Faz a pesquisa de zero a dez, calcula o resultado e diz como responder a cada cliente.",
+  "title": "Gestor de pesquisa de satisfação (NPS)",
+  "tone": "violet",
+  "version": "1.0.0"
+}

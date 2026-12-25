@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pronto para PDF e leitura no celular",
+    "Destaca itens mais rentáveis ou especiais",
+    "Nunca altera nenhum preço sozinho"
+  ],
+  "icon": "table",
+  "id": "design/menu-price-sheet-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "menu-price-sheet-designer",
+  "summary": "Organiza cardápios e tabelas de preços em HTML limpo pronto para PDF, WhatsApp ou impressão.",
+  "title": "Criador de cardápio e tabela de preços",
+  "tone": "green",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma tarefa por tutorial",
+    "Diz que imagem colocar",
+    "Mostra como saber se deu certo"
+  ],
+  "icon": "notebook",
+  "id": "support/tutorial-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "tutorial-writer",
+  "summary": "Ensina uma tarefa do começo ao fim, com um passo por vez e indicação de cada imagem.",
+  "title": "Escritor de tutoriais passo a passo",
+  "tone": "rose",
+  "version": "1.0.0"
+}

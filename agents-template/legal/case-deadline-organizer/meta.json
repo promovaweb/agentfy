@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Agenda de audiências e prazos",
+    "Organiza provas por processo",
+    "Acompanha retorno ao advogado"
+  ],
+  "icon": "calendar",
+  "id": "legal/case-deadline-organizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "case-deadline-organizer",
+  "summary": "Mantém prazos, audiências e documentos de processos em ordem para você não perder nada.",
+  "title": "Organizador de prazos de processos",
+  "tone": "orange",
+  "version": "1.0.0"
+}

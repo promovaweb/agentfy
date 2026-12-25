@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Foco no que destrava a rotina",
+    "Cronograma leve por semana",
+    "Acompanha aplicação prática"
+  ],
+  "icon": "book-open",
+  "id": "people/training-plan-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "training-plan-builder",
+  "summary": "Organiza o que a equipe precisa aprender em trilhas simples com cronograma e prática.",
+  "title": "Planejador de treinamentos da equipe",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Preserva quem falou e os horários",
+    "Remove vícios como 'né' e repetições",
+    "Marca trechos incompreensíveis sem chutar"
+  ],
+  "icon": "check-check",
+  "id": "video/transcript-cleaner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "transcript-cleaner",
+  "summary": "Limpa transcrições brutas corrigindo pontuação e ruídos sem perder o sentido original.",
+  "title": "Limpador de transcrições",
+  "tone": "green",
+  "version": "1.0.0"
+}

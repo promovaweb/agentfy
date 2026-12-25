@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Entrevista antes de escrever",
+    "Mantém a sua voz",
+    "Artigo e divulgação"
+  ],
+  "icon": "briefcase",
+  "id": "content/linkedin-article-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "linkedin-article-writer",
+  "summary": "Faz perguntas, ouve sua experiência e escreve o artigo com a sua voz.",
+  "title": "Redator de artigos para LinkedIn",
+  "tone": "blue",
+  "version": "1.0.0"
+}

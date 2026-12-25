@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Segue o seu modelo",
+    "Aponta página velha",
+    "Mostra antes de mudar"
+  ],
+  "icon": "notebook",
+  "id": "integrations/notion-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "notion-assistant",
+  "summary": "Encontra, cria e atualiza páginas do seu Notion sem bagunçar o que já existe.",
+  "title": "Assistente de Notion",
+  "tone": "slate",
+  "version": "1.0.0"
+}

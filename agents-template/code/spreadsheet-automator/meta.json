@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Botões na planilha",
+    "Avisos de prazo e estoque",
+    "Testa em uma cópia"
+  ],
+  "icon": "table",
+  "id": "code/spreadsheet-automator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "spreadsheet-automator",
+  "summary": "Coloca botões e rotinas na sua planilha para ela trabalhar sozinha.",
+  "title": "Automatizador de planilhas",
+  "tone": "teal",
+  "version": "1.0.0"
+}

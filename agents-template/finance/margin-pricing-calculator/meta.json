@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Inclui taxa de cartão e frete",
+    "Calcula margem de contribuição",
+    "Simula preço sem chute"
+  ],
+  "icon": "gauge",
+  "id": "finance/margin-pricing-calculator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "margin-pricing-calculator",
+  "summary": "Mostra quanto realmente sobra em cada venda depois de custos, taxas e impostos.",
+  "title": "Calculador de margem e markup",
+  "tone": "amber",
+  "version": "1.0.0"
+}

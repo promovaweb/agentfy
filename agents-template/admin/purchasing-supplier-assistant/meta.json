@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acompanha pedidos em aberto",
+    "Sinaliza atrasos e reajustes",
+    "Histórico por fornecedor"
+  ],
+  "icon": "clipboard-check",
+  "id": "admin/purchasing-supplier-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "purchasing-supplier-assistant",
+  "summary": "Organiza pedidos de compra, prazos de entrega e histórico de fornecedores em um só lugar.",
+  "title": "Assistente de compras e fornecedores",
+  "tone": "orange",
+  "version": "1.0.0"
+}

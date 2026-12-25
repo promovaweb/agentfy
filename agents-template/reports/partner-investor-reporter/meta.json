@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Notícia ruim no lugar certo",
+    "Números com origem",
+    "Pedidos claros"
+  ],
+  "icon": "briefcase",
+  "id": "reports/partner-investor-reporter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "partner-investor-reporter",
+  "summary": "Escreve o relatório do período para sócios e investidores, com os números bons e os ruins.",
+  "title": "Relator para sócios e investidores",
+  "tone": "slate",
+  "version": "1.0.0"
+}

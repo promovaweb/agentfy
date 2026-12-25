@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo de uma página",
+    "Compara com o mês anterior",
+    "Linguagem para sócios"
+  ],
+  "icon": "file-text",
+  "id": "finance/monthly-finance-reporter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "monthly-finance-reporter",
+  "summary": "Entrega o fechamento financeiro do mês em linguagem direta, com resultado e comparativo.",
+  "title": "Relator financeiro do mês",
+  "tone": "teal",
+  "version": "1.0.0"
+}

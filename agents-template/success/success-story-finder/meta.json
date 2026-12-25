@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Escolhe a melhor história",
+    "Convite e entrevista",
+    "Autorização por escrito"
+  ],
+  "icon": "quote",
+  "id": "success/success-story-finder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "success-story-finder",
+  "summary": "Descobre quais clientes têm uma boa história e prepara o convite e a entrevista.",
+  "title": "Caçador de casos de sucesso",
+  "tone": "rose",
+  "version": "1.0.0"
+}

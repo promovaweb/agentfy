@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapa de quem decide",
+    "Plano de 60 dias",
+    "Fontes de cada informação"
+  ],
+  "icon": "briefcase",
+  "id": "sales/key-account-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "key-account-planner",
+  "summary": "Monta o plano para conquistar uma empresa grande, com quem falar e em que ordem.",
+  "title": "Planejador de vendas para empresas",
+  "tone": "blue",
+  "version": "1.0.0"
+}

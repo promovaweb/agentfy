@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mensagens curtas e naturais",
+    "Uma pergunta por vez",
+    "Você copia e envia"
+  ],
+  "icon": "message",
+  "id": "sales/whatsapp-seller",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-seller",
+  "summary": "Escreve as mensagens de venda para WhatsApp, da primeira resposta ao fechamento.",
+  "title": "Vendedor por WhatsApp",
+  "tone": "green",
+  "version": "1.0.0"
+}

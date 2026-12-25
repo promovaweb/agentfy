@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma ideia principal por slide",
+    "Apresentação em HTML pronta para projetar",
+    "Contraste alto para sala e tela compartilhada"
+  ],
+  "icon": "folder-kanban",
+  "id": "design/slide-deck-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "slide-deck-designer",
+  "summary": "Diagrama apresentações limpas em HTML ou especifica o visual de cada slide com foco em leitura.",
+  "title": "Designer de slides",
+  "tone": "blue",
+  "version": "1.0.0"
+}

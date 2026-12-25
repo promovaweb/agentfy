@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Você lê em português",
+    "Resposta no idioma do cliente",
+    "Explica costumes"
+  ],
+  "icon": "languages",
+  "id": "support/foreign-language-support",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "foreign-language-support",
+  "summary": "Ajuda você a atender clientes em inglês, espanhol e outros idiomas sem perder o sentido.",
+  "title": "Atendente em outros idiomas",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Checklist antes do dia 1",
+    "Roteiro da primeira semana",
+    "Metas claras de 30, 60 e 90 dias"
+  ],
+  "icon": "sparkles",
+  "id": "people/new-hire-onboarding-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "new-hire-onboarding-planner",
+  "summary": "Organiza a chegada de quem entra na equipe com checklist do primeiro dia e metas de 30-60-90 dias.",
+  "title": "Planejador de integração de novato",
+  "tone": "green",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Um objetivo só",
+    "Formulário testado",
+    "Pronta para o celular"
+  ],
+  "icon": "target",
+  "id": "sites/capture-page-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "capture-page-builder",
+  "summary": "Monta a página onde a pessoa deixa o contato em troca de um material, aula ou orçamento.",
+  "title": "Criador de página de captura",
+  "tone": "orange",
+  "version": "1.0.0"
+}

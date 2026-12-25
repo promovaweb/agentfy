@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fala como o cliente",
+    "Um termo, uma página",
+    "Prioridade explicada"
+  ],
+  "icon": "search",
+  "id": "marketing/keyword-researcher",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "keyword-researcher",
+  "summary": "Descobre o que seus clientes digitam no Google e em qual página responder.",
+  "title": "Pesquisador de palavras para o Google",
+  "tone": "teal",
+  "version": "1.0.0"
+}

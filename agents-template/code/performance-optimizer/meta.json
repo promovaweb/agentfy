@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mede antes de mexer",
+    "Um ponto por vez",
+    "Antes e depois"
+  ],
+  "icon": "target",
+  "id": "code/performance-optimizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "performance-optimizer",
+  "summary": "Descobre por que telas e relatórios do sistema demoram e corrige o ponto certo.",
+  "title": "Acelerador de sistemas",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Padroniza datas, valores e cabeçalhos",
+    "Remove colunas vazias e bagunça visual",
+    "Preserva todos os números originais"
+  ],
+  "icon": "table",
+  "id": "tools/spreadsheet-formatter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "spreadsheet-formatter",
+  "summary": "Deixa planilhas organizadas com datas, moedas e cabeçalhos padronizados prontos para usar.",
+  "title": "Formatador de planilhas",
+  "tone": "green",
+  "version": "1.0.0"
+}

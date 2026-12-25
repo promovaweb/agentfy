@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Visão mês a mês do ano",
+    "Considera sazonalidade",
+    "Compara previsto e realizado"
+  ],
+  "icon": "bar-chart",
+  "id": "finance/annual-budget-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "annual-budget-planner",
+  "summary": "Planeja receitas, despesas e metas dos próximos 12 meses e acompanha o realizado.",
+  "title": "Planejador de orçamento anual",
+  "tone": "blue",
+  "version": "1.0.0"
+}

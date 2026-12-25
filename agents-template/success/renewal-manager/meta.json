@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Calendário de 90 dias",
+    "Balanço do que foi entregue",
+    "Aviso de reajuste cedo"
+  ],
+  "icon": "calendar",
+  "id": "success/renewal-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "renewal-manager",
+  "summary": "Prepara cada renovação com antecedência, do balanço do ano à proposta de continuidade.",
+  "title": "Gestor de renovações",
+  "tone": "blue",
+  "version": "1.0.0"
+}

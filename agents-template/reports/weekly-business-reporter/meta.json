@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma página por semana",
+    "Bom, ruim e pendente",
+    "Mesma ordem sempre"
+  ],
+  "icon": "calendar",
+  "id": "reports/weekly-business-reporter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "weekly-business-reporter",
+  "summary": "Conta em uma página como foi a semana da empresa e o que precisa de você na próxima.",
+  "title": "Relator semanal do negócio",
+  "tone": "teal",
+  "version": "1.0.0"
+}

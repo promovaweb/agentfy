@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três ideias visuais por vídeo",
+    "Texto curto que dá para ler no celular",
+    "Pedido de imagem pronto para gerar"
+  ],
+  "icon": "clapperboard",
+  "id": "video/youtube-thumbnail-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "youtube-thumbnail-planner",
+  "summary": "Planeja capa de YouTube com ideia visual, texto curto e pedido de imagem pronto.",
+  "title": "Planejador de capa para YouTube",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Escopo e rescisão claros",
+    "Marca pontos para advogado",
+    "Linguagem fácil de entender"
+  ],
+  "icon": "file-text",
+  "id": "legal/service-contract-drafter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "service-contract-drafter",
+  "summary": "Prepara o rascunho de contrato de serviço com escopo, prazo e pagamento para o advogado revisar.",
+  "title": "Rascunhador de contrato de serviço",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma ideia central",
+    "Treino para o nervosismo",
+    "Ensaio em três rodadas"
+  ],
+  "icon": "mic",
+  "id": "mentors/public-speaking-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "public-speaking-mentor",
+  "summary": "Ajuda você a falar em público com clareza, do nervosismo ao ensaio final.",
+  "title": "Mentor de oratória",
+  "tone": "amber",
+  "version": "1.0.0"
+}

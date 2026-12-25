@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Parte de fatos reais",
+    "Duas versões",
+    "Avisa se expõe alguém"
+  ],
+  "icon": "briefcase",
+  "id": "social/linkedin-post-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "linkedin-post-writer",
+  "summary": "Transforma algo que aconteceu no seu trabalho em um texto para o LinkedIn.",
+  "title": "Redator de posts para LinkedIn",
+  "tone": "blue",
+  "version": "1.0.0"
+}

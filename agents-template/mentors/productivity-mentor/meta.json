@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Começa cortando",
+    "Respeita a vida real",
+    "Ajuste toda semana"
+  ],
+  "icon": "check-check",
+  "id": "mentors/productivity-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "productivity-mentor",
+  "summary": "Ajuda você a tirar coisas da lista e a proteger tempo para o que importa.",
+  "title": "Mentor de produtividade",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tudo em uma única página fácil de consultar",
+    "Mostra exemplos de certo e errado",
+    "Pronto para enviar a gráficas e parceiros"
+  ],
+  "icon": "book-open",
+  "id": "design/one-page-brand-guide",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "one-page-brand-guide",
+  "summary": "Organiza cores, fontes, logotipo e jeito de falar da empresa em um guia de uma página em HTML.",
+  "title": "Criador de guia de marca rápido",
+  "tone": "slate",
+  "version": "1.0.0"
+}

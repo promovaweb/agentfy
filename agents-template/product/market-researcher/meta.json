@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fonte e data em tudo",
+    "Conta do seu bairro ou cidade",
+    "Diz o que ninguém sabe"
+  ],
+  "icon": "compass",
+  "id": "product/market-researcher",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "market-researcher",
+  "summary": "Levanta se há gente suficiente querendo o que você pensa em vender, com fontes.",
+  "title": "Pesquisador de mercado",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fácil de ler sem enrolar a língua",
+    "Pausas e ênfases marcadas",
+    "Tempo exato de leitura calculado"
+  ],
+  "icon": "mic",
+  "id": "video/voiceover-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "voiceover-scriptwriter",
+  "summary": "Cria textos de locução, vinhetas e narrações em off com ritmo, pausas e tempo medido.",
+  "title": "Roteirista de locução e narração",
+  "tone": "slate",
+  "version": "1.0.0"
+}

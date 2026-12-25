@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Olha além dos seguidores",
+    "Convite pronto",
+    "Começa com um teste"
+  ],
+  "icon": "handshake",
+  "id": "marketing/partnership-strategist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "partnership-strategist",
+  "summary": "Encontra parceiros e influenciadores que falam com o seu público e escreve o convite.",
+  "title": "Estrategista de parcerias",
+  "tone": "blue",
+  "version": "1.0.0"
+}

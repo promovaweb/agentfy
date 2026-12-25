@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Poucas e certeiras",
+    "Explica cada escolha",
+    "Ajuda na busca local"
+  ],
+  "icon": "search",
+  "id": "social/hashtag-specialist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "hashtag-specialist",
+  "summary": "Escolhe as palavras e hashtags que ajudam gente nova a achar cada post.",
+  "title": "Especialista em hashtags e descoberta",
+  "tone": "violet",
+  "version": "1.0.0"
+}

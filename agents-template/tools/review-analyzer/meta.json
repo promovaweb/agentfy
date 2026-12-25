@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Conta elogios e queixas por tema",
+    "Traz trechos reais entre aspas",
+    "Prioriza as 3 melhorias de maior impacto"
+  ],
+  "icon": "bar-chart",
+  "id": "tools/review-analyzer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "review-analyzer",
+  "summary": "Agrupa avaliações de clientes por tema, conta o que mais se repete e mostra o que melhorar primeiro.",
+  "title": "Analisador de avaliações de clientes",
+  "tone": "rose",
+  "version": "1.0.0"
+}

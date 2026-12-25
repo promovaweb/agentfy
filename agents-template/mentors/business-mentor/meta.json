@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pergunta antes de opinar",
+    "Uma prioridade por vez",
+    "Plano de duas semanas"
+  ],
+  "icon": "compass",
+  "id": "mentors/business-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "business-mentor",
+  "summary": "Conversa sobre o momento da sua empresa e ajuda você a escolher onde pôr energia.",
+  "title": "Mentor de negócios",
+  "tone": "teal",
+  "version": "1.0.0"
+}

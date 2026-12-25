@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Separa etapas por órgão",
+    "Lista decisões entre sócios",
+    "Alinha com contador e advogado"
+  ],
+  "icon": "briefcase",
+  "id": "legal/company-opening-checklist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "company-opening-checklist",
+  "summary": "Organiza o checklist de documentos e decisões para abrir ou alterar sua empresa com segurança.",
+  "title": "Guia de abertura e alteração de empresa",
+  "tone": "slate",
+  "version": "1.0.0"
+}

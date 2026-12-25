@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Destaca o quê, quando e onde",
+    "Versão celular para WhatsApp",
+    "Layout limpo pronto para imprimir"
+  ],
+  "icon": "gift",
+  "id": "design/flyer-invite-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "flyer-invite-designer",
+  "summary": "Cria convites digitais e panfletos em HTML ou SVG com data, local e chamada bem legíveis.",
+  "title": "Criador de convite e panfleto",
+  "tone": "rose",
+  "version": "1.0.0"
+}

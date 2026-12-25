@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Raio-X em 4 áreas-chave",
+    "Prioriza o que dá mais retorno",
+    "Plano prático de 30 dias"
+  ],
+  "icon": "gauge",
+  "id": "management/business-health-diagnostician",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "business-health-diagnostician",
+  "summary": "Enxerga sua empresa por inteiro e aponta os três gargalos que mais travam o crescimento.",
+  "title": "Diagnosticador do negócio",
+  "tone": "rose",
+  "version": "1.0.0"
+}

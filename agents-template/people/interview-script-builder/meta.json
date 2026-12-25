@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas de situação real",
+    "Teste prático curto",
+    "Mesmo critério para todos"
+  ],
+  "icon": "mic",
+  "id": "people/interview-script-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "interview-script-builder",
+  "summary": "Cria roteiros de entrevista com perguntas práticas e guia simples para comparar candidatos.",
+  "title": "Criador de roteiro de entrevista",
+  "tone": "violet",
+  "version": "1.0.0"
+}

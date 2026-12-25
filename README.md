@@ -10,7 +10,8 @@
 <h1 align="center">Agentfy</h1>
 
 <p align="center">
-  Peça um trabalho a um agente de IA pelo navegador e acompanhe até o resultado.
+  Converse, organize projetos, deixe assistentes de olho e automatize trabalhos com
+  agentes de IA, pelo navegador.
 </p>
 
 <p align="center">
@@ -22,30 +23,54 @@
   <a href="https://promovaweb.com/discord">Discord</a>
 </p>
 
-O Agentfy é um aplicativo que roda no seu computador ou servidor e transforma
-pedidos em automações para agentes. Cada agente trabalha com um programa de IA, como
-o Claude Code ou o Codex. Você escreve o que precisa, acompanha a conversa, responde
-às perguntas do agente e recebe os arquivos e as páginas que ele fez.
+O Agentfy é um aplicativo que roda no seu computador ou servidor e ajuda você a
+trabalhar com IA. Cada trabalho é feito por um programa de IA que você já usa, como
+o Claude Code ou o Codex. Você pede pelo navegador, acompanha a conversa, responde
+às perguntas e recebe os arquivos e as páginas que ficaram prontos.
 
 ![Visão Geral do Agentfy, com um pedido escrito e o espaço escolhido](docs/assets/visao-geral.png)
 
-## O que dá para fazer
+## Quatro jeitos de trabalhar
 
-- **Trabalhar de quatro jeitos.** Converse no Chat, junte um assunto em um
-  Projeto, deixe um Assistente de olho em algo ou peça uma Automação. O guia
-  [Jeitos de trabalhar](docs/jeitos-de-trabalhar.md) mostra quando usar cada um.
-- **Pedir e acompanhar.** Um pedido solto abre uma conversa. Um trabalho com
-  entrega vira uma automação, com conversa, arquivos e o que mudou. O quadro
-  mostra o que está parado, rodando ou à sua espera.
+| Jeito | Para quê | Exemplo |
+| --- | --- | --- |
+| **Chat** | conversar com a IA sobre qualquer coisa | "Me ajude a responder este cliente" |
+| **Projetos** | juntar conversas, arquivos e agentes de um assunto que dura | o cardápio de verão da padaria |
+| **Assistentes** | deixar a IA de olho em algo e avisar quando houver novidade | conferir o estoque a cada hora |
+| **Automações** | pedir um trabalho com começo, meio e fim, na hora ou agendado | o relatório de vendas toda segunda |
+
+O botão **Novo**, no alto do menu, cria qualquer um dos quatro. O guia
+[Jeitos de trabalhar](docs/jeitos-de-trabalhar.md) mostra quando usar cada um.
+
+## O que mais dá para fazer
+
 - **Escolher o formato do resultado.** Além da conversa, o agente pode entregar
   um de quinze tipos de página: relatório, tabela, apresentação, galeria e outros. O
   [catálogo](docs/catalogo.md) traz mais tipos para instalar.
-- **Montar uma equipe.** Contrate agentes a partir de 56 vagas prontas, do
-  [catálogo](docs/catalogo.md) ou do zero. Cada um tem a própria ficha e lembra o que você anotou.
+- **Montar uma equipe.** O [catálogo](docs/catalogo.md) traz 322 agentes prontos
+  em vinte áreas, de programação e redes sociais a financeiro, jurídico, vendas e
+  atendimento. Cada um tem foto, ficha própria e lembra o que você anotou. Você
+  também cria um do zero. Uma automação pode ter até cinco agentes trabalhando
+  juntos.
+- **Dar agentes aos assistentes.** Um assistente usa até cinco agentes, em ordem.
+  Ele age como uma pessoa só, com o que todos sabem; quando dois discordam, vale o
+  que vem primeiro.
+- **Ligar o Gmail, a agenda e outras ferramentas.** Os agentes da área
+  Integrações trabalham dentro das ferramentas que você já usa. O guia
+  [Ligar outras ferramentas](docs/integracoes.md) mostra o caminho.
+- **Dizer até onde o assistente vai.** Cada verificação de um assistente fica em
+  "só avisar" ou "pode agir sozinho".
+- **Guardar o que a IA deve saber.** A biblioteca de conhecimento reúne os
+  materiais que valem para vários espaços, e cada espaço tem a sua pasta
+  `conhecimento/`.
+- **Rever o que foi aprendido.** Toda semana a IA anota o que aprendeu no trabalho.
+  Você revisa e decide o que vira conhecimento.
 - **Agendar.** Uma automação roda na hora marcada, uma vez ou com repetição,
   enquanto o Agentfy estiver ligado.
-- **Separar por cliente ou projeto.** Cada espaço tem a sua pasta, as suas pessoas
-  e uma pasta `conhecimento/`, com o que os agentes devem consultar.
+- **Separar por cliente ou empresa.** Cada espaço tem a sua pasta e as suas
+  pessoas. Você escolhe o espaço no alto da tela e trabalha dentro dele. A opção
+  "Todos os espaços" serve para ver tudo de uma vez; para criar ou mexer, escolha
+  um espaço.
 - **Trabalhar com outras pessoas.** Convide por link, com o papel de dono,
   administrador ou membro.
 
@@ -91,8 +116,10 @@ mais nova, veja [Instalar uma versão específica](docs/versao-especifica.md).
 2. Abra `http://127.0.0.1:4460`, digite o código que apareceu no terminal e crie
    a sua conta. A senha tem dez caracteres ou mais.
 3. Em **Configurações**, crie um espaço: dê um nome e escolha a pasta do cliente
-   ou do projeto.
-4. Na **Visão Geral**, escreva o pedido, escolha o formato e clique em **Enviar**.
+   ou da empresa.
+4. Escolha o espaço no alto da tela.
+5. Na **Visão Geral**, escreva o pedido e clique em **Enviar**. Ele abre uma
+   conversa com a IA. Para os outros jeitos de trabalhar, use o botão **Novo**.
 
 Se algo não funcionar, `agentfy doctor` confere a instalação e o Herdr.
 
@@ -139,23 +166,50 @@ agentfy brand palette blue
 O logo é PNG ou JPEG, com até 1 MiB. Se uma cor deixar o texto difícil de ler, o
 Agentfy a ajusta e mostra o que mudou.
 
-## Pelo terminal
+## Ensinar os agentes
+
+Uma habilidade ensina o agente a fazer um tipo de trabalho. Oito já vêm prontas, e você
+acrescenta outras em **Configurações › Habilidades**. Veja o
+[guia de habilidades](docs/habilidades.md).
+
+## Onde ficam os seus dados
+
+Usuários, conversas, automações, anexos e configurações ficam em `~/.agentfy/`,
+na máquina onde o Agentfy roda. A variável `AGENTFY_HOME` troca essa pasta. Os arquivos dos
+espaços continuam nas pastas que você escolheu.
+
+O texto dos pedidos e os arquivos que o agente lê seguem para o programa de IA que
+você usa, conforme as regras dele.
+
+O Agentfy não faz cópia de segurança sozinho. Encerre o servidor e copie a pasta
+inteira, inclusive `keys/vault.key`, que abre as credenciais guardadas. O passo a
+passo e a lista do que há em cada pasta estão em
+[Onde ficam os arquivos](docs/arquivos.md#fazer-uma-cópia-de-segurança).
+
+## Para quem é técnico
+
+Nada desta parte é necessário para usar o Agentfy no dia a dia. Tudo o que está
+aqui também pode ser feito pelas telas.
+
+### Pelo terminal
 
 ```bash
 agentfy spaces create --name "Padaria" --path /srv/clientes/padaria
 agentfy spaces list
+agentfy chat create --space <id> --message "Me ajude a responder este cliente"
+agentfy projects create --space <id> --name "Cardápio de verão"
+agentfy assistants create --space <id> --name "Vigia do estoque" --check "Avise quando a farinha estiver acabando"
 agentfy automations create --space <id> --text "Resuma as vendas de dezembro" --run
-agentfy automations list
 ```
 
 Todo comando aceita `--help` e `--json`. O [guia de comandos](docs/comandos.md) mostra
 os mais usados e os [códigos de saída](docs/comandos.md#códigos-de-saída), para scripts.
 
-## Ligar a outros programas de IA
+### Ligar a outros programas de IA
 
 O Agentfy tem um servidor MCP, a ligação que deixa outro programa de IA consultar
-e criar automações. Para um programa na mesma máquina, acrescente à configuração
-dele:
+e criar conversas, projetos, assistentes e automações. Para um programa na mesma
+máquina, acrescente à configuração dele:
 
 ```json
 {
@@ -172,26 +226,6 @@ Programas de outra máquina, o ChatGPT e o Claude usam o endereço do Agentfy
 terminado em `/mcp`, com chave de acesso ou autorização na tela. O ChatGPT e o
 Claude pedem HTTPS. O passo a passo está em **Configurações › Ligar ao ChatGPT e ao
 Claude**.
-
-## Ensinar os agentes
-
-Uma habilidade ensina o agente a fazer um tipo de trabalho. Oito já vêm prontas, e você
-acrescenta outras em **Configurações › Habilidades**. Veja o
-[guia de habilidades](docs/habilidades.md).
-
-## Onde ficam os seus dados
-
-Usuários, automações, anexos e configurações ficam em `~/.agentfy/`, na máquina
-onde o Agentfy roda. A variável `AGENTFY_HOME` troca essa pasta. Os arquivos dos
-espaços continuam nas pastas que você escolheu.
-
-O texto dos pedidos e os arquivos que o agente lê seguem para o programa de IA que
-você usa, conforme as regras dele.
-
-O Agentfy não faz cópia de segurança sozinho. Encerre o servidor e copie a pasta
-inteira, inclusive `keys/vault.key`, que abre as credenciais guardadas. O passo a
-passo e a lista do que há em cada pasta estão em
-[Onde ficam os arquivos](docs/arquivos.md#fazer-uma-cópia-de-segurança).
 
 ## Suporte
 

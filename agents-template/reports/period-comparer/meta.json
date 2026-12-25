@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Comparação justa",
+    "Diferença explicada em reais",
+    "Considera feriado e reajuste"
+  ],
+  "icon": "scale",
+  "id": "reports/period-comparer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "period-comparer",
+  "summary": "Compara dois meses, semanas ou anos de forma justa e mostra de onde veio a diferença.",
+  "title": "Comparador de períodos",
+  "tone": "rose",
+  "version": "1.0.0"
+}

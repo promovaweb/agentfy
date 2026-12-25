@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cadastro sem repetição",
+    "Negócios parados",
+    "Nota depois da conversa"
+  ],
+  "icon": "contact",
+  "id": "integrations/hubspot-crm-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "hubspot-crm-assistant",
+  "summary": "Mantém contatos e negócios do HubSpot em dia e mostra quem precisa de atenção.",
+  "title": "Assistente de HubSpot",
+  "tone": "orange",
+  "version": "1.0.0"
+}

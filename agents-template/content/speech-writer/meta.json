@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "No tempo certo",
+    "Pausas marcadas",
+    "Cartão para levar"
+  ],
+  "icon": "mic",
+  "id": "content/speech-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "speech-writer",
+  "summary": "Escreve o que você vai falar em público, no seu tempo e no seu jeito.",
+  "title": "Escritor de discursos",
+  "tone": "amber",
+  "version": "1.0.0"
+}

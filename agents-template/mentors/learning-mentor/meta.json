@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Plano para a sua rotina",
+    "Perguntas em vez de resumo",
+    "Revisão nos dias certos"
+  ],
+  "icon": "book-open",
+  "id": "mentors/learning-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "learning-mentor",
+  "summary": "Ajuda você a aprender algo novo com um plano possível e perguntas que fixam.",
+  "title": "Mentor de estudos e aprendizado",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aponta o que corrigir primeiro",
+    "Confere leitura no celular e contraste",
+    "Explica o porquê em linguagem simples"
+  ],
+  "icon": "check-check",
+  "id": "design/visual-piece-reviewer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "visual-piece-reviewer",
+  "summary": "Revisa posts, panfletos, capas e banners apontando o que ajustar para melhorar a leitura.",
+  "title": "Revisor visual de peças",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lida em um minuto",
+    "Uma oferta, um botão",
+    "Pronta para o celular"
+  ],
+  "icon": "file-text",
+  "id": "content/short-page-copywriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "short-page-copywriter",
+  "summary": "Escreve a página de uma oferta só: título, três motivos, dúvidas e um botão.",
+  "title": "Copywriter de página curta",
+  "tone": "teal",
+  "version": "1.0.0"
+}

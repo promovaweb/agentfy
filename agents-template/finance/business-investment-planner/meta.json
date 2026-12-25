@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Calcula prazo de retorno",
+    "Compara à vista e parcelado",
+    "Protege a reserva de caixa"
+  ],
+  "icon": "target",
+  "id": "finance/business-investment-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "business-investment-planner",
+  "summary": "Ajuda a decidir se vale investir agora, calculando retorno e impacto no caixa.",
+  "title": "Planejador de investimentos do negócio",
+  "tone": "violet",
+  "version": "1.0.0"
+}

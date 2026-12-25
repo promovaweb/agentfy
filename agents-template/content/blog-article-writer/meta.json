@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Começa pela resposta",
+    "Roteiro para aprovar",
+    "Fontes no final"
+  ],
+  "icon": "pen-tool",
+  "id": "content/blog-article-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "blog-article-writer",
+  "summary": "Pega uma pergunta do seu cliente e devolve um artigo completo, com fontes.",
+  "title": "Redator de artigos de blog",
+  "tone": "green",
+  "version": "1.0.0"
+}

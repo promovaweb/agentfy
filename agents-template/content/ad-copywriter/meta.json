@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três motivos para testar",
+    "Tamanho já conferido",
+    "Diz por onde começar"
+  ],
+  "icon": "megaphone",
+  "id": "content/ad-copywriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "ad-copywriter",
+  "summary": "Escreve os textos do anúncio em versões diferentes, já no tamanho de cada lugar.",
+  "title": "Copywriter de anúncios",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Separa PJ de emprego",
+    "Marca cuidados trabalhistas",
+    "Revisão legal obrigatória"
+  ],
+  "icon": "handshake",
+  "id": "legal/work-contractor-drafter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "work-contractor-drafter",
+  "summary": "Monta rascunhos de contrato de prestador e termos de equipe para advogado e contador revisarem.",
+  "title": "Rascunhador de contrato de equipe",
+  "tone": "green",
+  "version": "1.0.0"
+}

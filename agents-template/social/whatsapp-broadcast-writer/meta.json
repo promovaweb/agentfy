@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Curta e direta",
+    "Duas versões",
+    "Respostas prontas junto"
+  ],
+  "icon": "megaphone",
+  "id": "social/whatsapp-broadcast-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-broadcast-writer",
+  "summary": "Escreve mensagens curtas para sua lista do WhatsApp, sem parecer propaganda chata.",
+  "title": "Redator de lista de transmissão",
+  "tone": "teal",
+  "version": "1.0.0"
+}

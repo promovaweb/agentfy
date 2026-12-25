@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Sistema sob medida",
+    "Uma parte útil por vez",
+    "Cada pessoa vê o que pode"
+  ],
+  "icon": "workflow",
+  "id": "code/web-app-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "web-app-programmer",
+  "summary": "Cria o sistema que a sua equipe usa pelo navegador, com login, cadastros e telas próprias.",
+  "title": "Programador de sistemas na internet",
+  "tone": "violet",
+  "version": "1.0.0"
+}

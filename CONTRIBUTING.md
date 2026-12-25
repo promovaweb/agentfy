@@ -62,19 +62,26 @@ o gera depois de aceitar a mudança.
 
 ## Enviar ou atualizar um agente
 
-Cada agente é uma pasta com dois arquivos:
+Cada agente é uma pasta com três arquivos:
 
 ```text
 agents-template/
 └── content/                      a área
     └── revisor-de-cardapio/      o nome da pasta do agente
         ├── meta.json             o que aparece no catálogo
-        └── agent.json            a ficha
+        ├── agent.json            a ficha
+        └── avatar.svg            a foto de rosto em pixel art (até 8 KB)
 ```
 
-As áreas são `content` (conteúdo), `marketing`, `support` (atendimento), `sales`
-(vendas), `sites`, `reports` (relatórios) e `admin` (administrativo). No nome da pasta
-do agente, use só letras minúsculas sem acento, números e hífens.
+As 20 áreas aceitas são: `content` (Conteúdo), `marketing` (Marketing),
+`support` (Atendimento), `sales` (Vendas), `sites` (Sites), `reports`
+(Relatórios), `admin` (Administrativo), `code` (Programação), `social` (Redes
+sociais), `video` (Vídeo e áudio), `design` (Imagens e design), `finance`
+(Financeiro e contabilidade), `legal` (Jurídico), `people` (Pessoas e RH),
+`product` (Produto), `success` (Sucesso do cliente), `management` (Gestão e
+negócios), `mentors` (Mentores), `tools` (Formatadores e analisadores) e
+`integrations` (Integrações). No nome da pasta do agente, use só letras
+minúsculas sem acento, números e hífens.
 
 ### O cartão do catálogo: meta.json
 
@@ -207,6 +214,25 @@ endereços.
 Peça só o acesso de que o trabalho precisa. Um revisor de textos, por exemplo, não
 precisa rodar comandos nem mandar mensagens para fora.
 
+### A foto: avatar.svg
+
+Cada agente traz uma foto de rosto em pixel art (`avatar.svg`), pensada para
+aparecer recortada em círculo na equipe e no catálogo.
+
+Para gerar a foto padrão de um agente novo a partir do `id` dele, rode:
+
+```bash
+bun run agent:avatars --only content/revisor-de-cardapio
+```
+
+Você também pode enviar o seu próprio `avatar.svg`, desde que siga as mesmas
+regras de segurança:
+
+- até **8 KB** (8.192 bytes);
+- apenas elementos `<svg>`, `<rect>` e `<title>`, com `xmlns="http://www.w3.org/2000/svg"` e `viewBox` quadrado (como `0 0 20 20`);
+- sem `<script>`, sem `<style>`, sem links (`<a>`, `href`, `xlink:href`), sem fontes, sem imagens embutidas (`<image>`, `data:`), sem atributos `on*` e sem diretivas XML (`<!DOCTYPE`, `<!ENTITY`);
+- rosto centralizado para ficar bem enquadrado no recorte circular, com fundo colorido.
+
 ### Atualizar um agente
 
 1. Mude os arquivos na pasta que já existe, sem trocar o nome dela.
@@ -330,7 +356,8 @@ O GitHub roda a mesma conferência em cada *pull request*, e o resultado aparece
 página dele. Ela verifica:
 
 - se a pasta tem só os arquivos previstos, dentro do tamanho: até 256 KB por arquivo de
-  agente, até 512 KB por arquivo de tipo de artefato e 1 MB na pasta toda;
+  agente (`meta.json` e `agent.json`), até 8 KB para `avatar.svg` (apenas `svg`, `rect` e
+  `title`), até 512 KB por arquivo de tipo de artefato e 1 MB na pasta toda;
 - se os campos obrigatórios estão preenchidos, com valores aceitos, e se a versão tem
   três números;
 - se a área e o nome batem com a pasta;

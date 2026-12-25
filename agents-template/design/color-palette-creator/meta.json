@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Códigos hex e RGB prontos para copiar",
+    "Mostra onde usar cada cor",
+    "Conferência de contraste para leitura fácil"
+  ],
+  "icon": "palette",
+  "id": "design/color-palette-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "color-palette-creator",
+  "summary": "Cria paletas de cores com códigos hex, função de cada cor e teste de contraste de leitura.",
+  "title": "Criador de paleta de cores",
+  "tone": "green",
+  "version": "1.0.0"
+}

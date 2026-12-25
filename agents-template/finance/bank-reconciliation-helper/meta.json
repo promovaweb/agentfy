@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aponta lançamentos faltando",
+    "Encontra tarifas e duplicados",
+    "Não altera saldo na força"
+  ],
+  "icon": "check-check",
+  "id": "finance/bank-reconciliation-helper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "bank-reconciliation-helper",
+  "summary": "Cruza extrato bancário e planilha financeira e lista exatamente o que não bateu.",
+  "title": "Conciliador de extrato bancário",
+  "tone": "blue",
+  "version": "1.0.0"
+}

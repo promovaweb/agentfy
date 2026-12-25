@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Objetivo claro no começo da aula",
+    "Passos com demonstração na tela",
+    "Resumo e prática rápida no final"
+  ],
+  "icon": "book-open",
+  "id": "video/recorded-lesson-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "recorded-lesson-scriptwriter",
+  "summary": "Escreve roteiros de aulas gravadas com ritmo didático, exemplos e indicação de tela.",
+  "title": "Roteirista de aula gravada",
+  "tone": "blue",
+  "version": "1.0.0"
+}

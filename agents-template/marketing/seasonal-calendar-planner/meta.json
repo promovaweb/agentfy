@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Só datas que combinam",
+    "Conta os prazos",
+    "Lista do que começar já"
+  ],
+  "icon": "calendar",
+  "id": "marketing/seasonal-calendar-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "seasonal-calendar-planner",
+  "summary": "Escolhe as datas que valem a pena para o seu negócio e avisa quando começar cada uma.",
+  "title": "Planejador de datas comemorativas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Sem começar do zero",
+    "Etapas pequenas",
+    "A empresa não para"
+  ],
+  "icon": "workflow",
+  "id": "code/legacy-modernizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "legacy-modernizer",
+  "summary": "Atualiza aquele sistema antigo por partes, sem parar a empresa.",
+  "title": "Modernizador de sistemas antigos",
+  "tone": "amber",
+  "version": "1.0.0"
+}

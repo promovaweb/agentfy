@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tudo em uma página",
+    "Explica sem enrolar",
+    "Próximo passo incluído"
+  ],
+  "icon": "bar-chart",
+  "id": "social/social-monthly-reporter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "social-monthly-reporter",
+  "summary": "Junta os números das suas redes em uma página e diz o que repetir no próximo mês.",
+  "title": "Relator mensal das redes",
+  "tone": "blue",
+  "version": "1.0.0"
+}

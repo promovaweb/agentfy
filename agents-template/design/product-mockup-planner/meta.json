@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três cenários reais de uso",
+    "Pedido de imagem pronto para gerar",
+    "Moldura HTML para telas e materiais digitais"
+  ],
+  "icon": "sparkles",
+  "id": "design/product-mockup-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "product-mockup-planner",
+  "summary": "Planeja cenários realistas de apresentação de produto com pedido de imagem e composição em HTML.",
+  "title": "Criador de cenários de produto",
+  "tone": "amber",
+  "version": "1.0.0"
+}

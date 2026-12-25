@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mesma régua para todas",
+    "Mostra a dúvida",
+    "Diz o que largar"
+  ],
+  "icon": "scale",
+  "id": "product/idea-prioritizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "idea-prioritizer",
+  "summary": "Coloca suas ideias em ordem e explica por que uma vem antes da outra.",
+  "title": "Priorizador de ideias",
+  "tone": "amber",
+  "version": "1.0.0"
+}

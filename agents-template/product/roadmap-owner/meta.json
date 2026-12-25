@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Agora, depois, mais tarde",
+    "Todo pedido tem resposta",
+    "Memória das escolhas"
+  ],
+  "icon": "folder-kanban",
+  "id": "product/roadmap-owner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "roadmap-owner",
+  "summary": "Mantém claro o que vem agora, o que vem depois e o que mudou no plano do produto.",
+  "title": "Guardião do plano do produto",
+  "tone": "slate",
+  "version": "1.0.0"
+}

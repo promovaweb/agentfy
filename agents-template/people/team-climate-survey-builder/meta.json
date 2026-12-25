@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Questionário rápido e anônimo",
+    "Agrupa respostas por tema",
+    "Plano de ação realista"
+  ],
+  "icon": "bar-chart",
+  "id": "people/team-climate-survey-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "team-climate-survey-builder",
+  "summary": "Cria pesquisas curtas de clima da equipe e transforma respostas em melhorias práticas.",
+  "title": "Criador de pesquisa de clima",
+  "tone": "rose",
+  "version": "1.0.0"
+}

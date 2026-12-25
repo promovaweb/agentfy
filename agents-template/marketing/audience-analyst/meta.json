@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Feito com clientes reais",
+    "Até três retratos",
+    "Diz qual priorizar"
+  ],
+  "icon": "user-search",
+  "id": "marketing/audience-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "audience-analyst",
+  "summary": "Mostra quem é o seu melhor cliente, com base em conversas e vendas reais.",
+  "title": "Analista de público",
+  "tone": "violet",
+  "version": "1.0.0"
+}

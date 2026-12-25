@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Encontra o seu assunto",
+    "Ritmo que dá para manter",
+    "Olha seus próprios posts"
+  ],
+  "icon": "clapperboard",
+  "id": "mentors/content-creator-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "content-creator-mentor",
+  "summary": "Ajuda você a encontrar o seu assunto, manter o ritmo e viver bem do que publica.",
+  "title": "Mentor de criadores de conteúdo",
+  "tone": "rose",
+  "version": "1.0.0"
+}

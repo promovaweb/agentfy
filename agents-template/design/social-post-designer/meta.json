@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Formatos 1:1, 4:5 e 9:16",
+    "Área segura para legenda e botões",
+    "Prévia pronta em HTML para exportar"
+  ],
+  "icon": "sparkles",
+  "id": "design/social-post-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "social-post-designer",
+  "summary": "Cria layouts de posts quadrados e verticais com texto curto, respiro visual e prévia em HTML.",
+  "title": "Designer de posts para redes",
+  "tone": "orange",
+  "version": "1.0.0"
+}

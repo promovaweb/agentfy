@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Usa seu plano de contas",
+    "Marca lançamentos duvidosos",
+    "Não substitui o contador"
+  ],
+  "icon": "table",
+  "id": "finance/bookkeeping-classifier",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "bookkeeping-classifier",
+  "summary": "Classifica cada lançamento do mês nas categorias certas para agilizar o trabalho do contador.",
+  "title": "Auxiliar de classificação contábil",
+  "tone": "violet",
+  "version": "1.0.0"
+}

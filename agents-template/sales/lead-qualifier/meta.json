@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Ordem de quem ligar primeiro",
+    "Motivo em cada nota",
+    "Perguntas que faltam"
+  ],
+  "icon": "target",
+  "id": "sales/lead-qualifier",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "lead-qualifier",
+  "summary": "Separa os contatos que estão prontos para comprar dos que ainda precisam de tempo.",
+  "title": "Qualificador de contatos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

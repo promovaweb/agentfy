@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista de retornos do dia",
+    "Um motivo para cada contato",
+    "Hora certa de parar"
+  ],
+  "icon": "calendar",
+  "id": "sales/follow-up-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "follow-up-planner",
+  "summary": "Organiza as datas de retorno de cada proposta enviada, para nenhuma ficar esquecida.",
+  "title": "Planejador de acompanhamento de propostas",
+  "tone": "teal",
+  "version": "1.0.0"
+}

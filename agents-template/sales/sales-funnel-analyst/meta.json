@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Conta etapa por etapa",
+    "Aponta a maior perda",
+    "Sugere um teste por vez"
+  ],
+  "icon": "gauge",
+  "id": "sales/sales-funnel-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-funnel-analyst",
+  "summary": "Mostra em que etapa as vendas param e o que testar primeiro.",
+  "title": "Analista do funil de vendas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

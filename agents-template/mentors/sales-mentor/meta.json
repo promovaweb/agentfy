@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Parte de uma venda real",
+    "Um hábito por semana",
+    "Sem frase decorada"
+  ],
+  "icon": "target",
+  "id": "mentors/sales-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-mentor",
+  "summary": "Ajuda você a vender com mais confiança, olhando para as suas vendas reais.",
+  "title": "Mentor de vendas",
+  "tone": "green",
+  "version": "1.0.0"
+}

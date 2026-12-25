@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista toda a documentação",
+    "Cronograma de prazos",
+    "Destaca exigências de risco"
+  ],
+  "icon": "search",
+  "id": "legal/public-bid-reader",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "public-bid-reader",
+  "summary": "Resume editais de licitação com prazos, certidões exigidas e pontos críticos de atenção.",
+  "title": "Leitor de edital e licitação",
+  "tone": "amber",
+  "version": "1.0.0"
+}

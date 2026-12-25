@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Site do zero",
+    "Bom no celular",
+    "Você vê antes de publicar"
+  ],
+  "icon": "code",
+  "id": "code/website-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "website-programmer",
+  "summary": "Constrói seu site do zero, página por página, pronto para celular e computador.",
+  "title": "Programador de sites novos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Recompensa que cabe no bolso",
+    "Regras em dez linhas",
+    "Mensagens prontas"
+  ],
+  "icon": "users",
+  "id": "marketing/referral-program-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "referral-program-planner",
+  "summary": "Monta as regras, a recompensa e as mensagens para seus clientes indicarem amigos.",
+  "title": "Criador de programa de indicação",
+  "tone": "orange",
+  "version": "1.0.0"
+}

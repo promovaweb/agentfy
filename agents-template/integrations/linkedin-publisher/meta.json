@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perfil ou página",
+    "Revisão do começo",
+    "Publica com aprovação"
+  ],
+  "icon": "newspaper",
+  "id": "integrations/linkedin-publisher",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "linkedin-publisher",
+  "summary": "Revisa, mostra a prévia e publica no seu LinkedIn depois da sua aprovação.",
+  "title": "Publicador de LinkedIn",
+  "tone": "blue",
+  "version": "1.0.0"
+}

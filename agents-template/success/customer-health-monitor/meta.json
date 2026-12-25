@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Verde, amarelo e vermelho",
+    "O sinal por trás da cor",
+    "Lista curta da semana"
+  ],
+  "icon": "gauge",
+  "id": "success/customer-health-monitor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-health-monitor",
+  "summary": "Mostra quais clientes vão bem, quais pedem atenção e por quê.",
+  "title": "Monitor de saúde da carteira",
+  "tone": "teal",
+  "version": "1.0.0"
+}

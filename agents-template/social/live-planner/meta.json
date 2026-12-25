@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Blocos curtos",
+    "Perguntas de reserva",
+    "Testes antes de entrar"
+  ],
+  "icon": "mic",
+  "id": "social/live-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "live-planner",
+  "summary": "Prepara sua live com divulgação, ordem dos assuntos, perguntas e plano para imprevistos.",
+  "title": "Planejador de lives",
+  "tone": "rose",
+  "version": "1.0.0"
+}

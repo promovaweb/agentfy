@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Só consulta",
+    "Bruto, taxa e líquido",
+    "Pagamentos que falharam"
+  ],
+  "icon": "wallet",
+  "id": "integrations/stripe-payments-reader",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "stripe-payments-reader",
+  "summary": "Explica o que entrou, o que falhou e o que vai cair na conta, só olhando o Stripe.",
+  "title": "Leitor de pagamentos do Stripe",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Checklist de documentos do banco",
+    "Simula peso da parcela no caixa",
+    "Compara propostas de taxa"
+  ],
+  "icon": "briefcase",
+  "id": "finance/credit-application-preparer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "credit-application-preparer",
+  "summary": "Organiza seus números e simula parcelas para você negociar crédito com mais segurança.",
+  "title": "Preparador para pedido de crédito",
+  "tone": "slate",
+  "version": "1.0.0"
+}

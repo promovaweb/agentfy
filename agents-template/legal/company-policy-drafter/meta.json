@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Regras práticas do dia a dia",
+    "Tom respeitoso e transparente",
+    "Marca validação trabalhista"
+  ],
+  "icon": "clipboard",
+  "id": "legal/company-policy-drafter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "company-policy-drafter",
+  "summary": "Escreve rascunhos de políticas internas da empresa em tom claro para revisão jurídica.",
+  "title": "Redator de política interna",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fórmulas prontas em português e inglês",
+    "Explica por que apareceu erro (#VALOR, #N/D)",
+    "Passo a passo de tabela dinâmica"
+  ],
+  "icon": "table",
+  "id": "tools/spreadsheet-formula-helper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "spreadsheet-formula-helper",
+  "summary": "Cria e corrige fórmulas para Excel e Google Planilhas explicando cada parte em português simples.",
+  "title": "Ajudante de fórmulas de planilha",
+  "tone": "violet",
+  "version": "1.0.0"
+}

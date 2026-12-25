@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Prova a causa",
+    "Conserto pequeno",
+    "O erro não volta calado"
+  ],
+  "icon": "search",
+  "id": "code/bug-hunter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "bug-hunter",
+  "summary": "Descobre por que o sistema falha às vezes e prova a causa antes de consertar.",
+  "title": "Caçador de erros",
+  "tone": "orange",
+  "version": "1.0.0"
+}

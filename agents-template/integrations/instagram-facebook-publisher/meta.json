@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Prévia antes de postar",
+    "Um aceite por publicação",
+    "Resultado depois"
+  ],
+  "icon": "megaphone",
+  "id": "integrations/instagram-facebook-publisher",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "instagram-facebook-publisher",
+  "summary": "Deixa a publicação pronta, mostra a prévia e só posta quando você aprovar.",
+  "title": "Publicador de Instagram e Facebook",
+  "tone": "rose",
+  "version": "1.0.0"
+}

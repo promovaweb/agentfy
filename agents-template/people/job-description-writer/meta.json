@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mostra a rotina real do cargo",
+    "Separa essencial de desejável",
+    "Pronto para publicar"
+  ],
+  "icon": "megaphone",
+  "id": "people/job-description-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "job-description-writer",
+  "summary": "Transforma o que você precisa em um anúncio de vaga claro que atrai as pessoas certas.",
+  "title": "Redator de descrição de vaga",
+  "tone": "blue",
+  "version": "1.0.0"
+}

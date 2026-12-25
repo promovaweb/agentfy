@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Um texto, outro leitor",
+    "Mantém os avisos",
+    "Mostra o que cortou"
+  ],
+  "icon": "users",
+  "id": "content/audience-adapter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "audience-adapter",
+  "summary": "Reescreve o mesmo texto para outro leitor, sem perder informação importante.",
+  "title": "Adaptador de texto para outro público",
+  "tone": "orange",
+  "version": "1.0.0"
+}

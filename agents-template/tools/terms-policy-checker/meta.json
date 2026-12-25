@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mostra renovação automática e multas",
+    "Explica uso de dados em linguagem simples",
+    "Sempre recomenda revisão de advogado"
+  ],
+  "icon": "scale",
+  "id": "tools/terms-policy-checker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "terms-policy-checker",
+  "summary": "Traduz termos de uso, políticas e regulamentos para português simples destacando pontos de atenção.",
+  "title": "Analisador de termos e políticas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

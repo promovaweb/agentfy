@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Nomes sem acento, espaço ou bagunça",
+    "Mostra tabela de antes e depois primeiro",
+    "Nunca apaga nem move arquivo sem aval"
+  ],
+  "icon": "folder-kanban",
+  "id": "tools/file-renamer-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "file-renamer-planner",
+  "summary": "Padroniza nomes de lotes de fotos e arquivos mostrando a tabela de antes e depois para você aprovar.",
+  "title": "Padronizador de nomes de arquivos",
+  "tone": "slate",
+  "version": "1.0.0"
+}

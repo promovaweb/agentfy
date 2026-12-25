@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Troque de equipe sem susto",
+    "Lista de contas e acessos",
+    "Testado passo a passo"
+  ],
+  "icon": "book-open",
+  "id": "code/project-handover-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "project-handover-writer",
+  "summary": "Prepara a pasta que permite a outro programador assumir o sistema sem adivinhar.",
+  "title": "Preparador de passagem de projeto",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Você escreve, ele comenta",
+    "Mantém o seu jeito",
+    "Exercício de dez minutos"
+  ],
+  "icon": "pen-tool",
+  "id": "mentors/writing-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "writing-mentor",
+  "summary": "Ensina você a escrever melhor com o seu próprio texto, sem escrever por você.",
+  "title": "Mentor de escrita",
+  "tone": "violet",
+  "version": "1.0.0"
+}

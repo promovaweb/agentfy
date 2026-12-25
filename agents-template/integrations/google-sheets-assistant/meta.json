@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mostra o antes e o depois",
+    "Preserva fórmulas",
+    "Resumo dos números"
+  ],
+  "icon": "table",
+  "id": "integrations/google-sheets-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "google-sheets-assistant",
+  "summary": "Lê, confere e atualiza suas planilhas do Google, mostrando antes o que vai mudar.",
+  "title": "Assistente de Google Planilhas",
+  "tone": "green",
+  "version": "1.0.0"
+}

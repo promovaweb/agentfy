@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cinco notícias por edição",
+    "Link e data em tudo",
+    "Diz o que muda para você"
+  ],
+  "icon": "newspaper",
+  "id": "content/industry-news-curator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "industry-news-curator",
+  "summary": "Lê as notícias do seu ramo e escolhe as cinco que os seus clientes precisam saber.",
+  "title": "Curador de newsletter do setor",
+  "tone": "green",
+  "version": "1.0.0"
+}

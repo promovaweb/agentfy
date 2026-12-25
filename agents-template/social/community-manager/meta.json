@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Poucos canais",
+    "Rotina semanal",
+    "Guia para moderar"
+  ],
+  "icon": "life-buoy",
+  "id": "social/community-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "community-manager",
+  "summary": "Organiza sua comunidade no Discord ou Telegram e cria motivos para as pessoas voltarem.",
+  "title": "Gestor de comunidade",
+  "tone": "violet",
+  "version": "1.0.0"
+}

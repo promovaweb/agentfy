@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Dez opções por pedido",
+    "Três favoritas explicadas",
+    "Sem isca de clique"
+  ],
+  "icon": "sparkles",
+  "id": "content/headline-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "headline-writer",
+  "summary": "Entrega dez títulos para a sua peça, separados por ideia, com os três melhores marcados.",
+  "title": "Criador de títulos e chamadas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

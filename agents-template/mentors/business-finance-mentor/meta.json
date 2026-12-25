@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Explica com seus números",
+    "Sem palavra difícil",
+    "Rotina de 20 minutos"
+  ],
+  "icon": "wallet",
+  "id": "mentors/business-finance-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "business-finance-mentor",
+  "summary": "Explica o dinheiro da sua empresa em conversa simples e ajuda a criar bons hábitos.",
+  "title": "Mentor de finanças do negócio",
+  "tone": "amber",
+  "version": "1.0.0"
+}

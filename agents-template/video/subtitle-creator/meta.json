@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Entrega arquivo SRT ou VTT",
+    "Duas linhas curtas por bloco",
+    "Ritmo confortável de leitura"
+  ],
+  "icon": "message",
+  "id": "video/subtitle-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "subtitle-creator",
+  "summary": "Monta arquivos de legenda SRT e VTT com quebras de linha fáceis de ler.",
+  "title": "Criador de legendas sincronizadas",
+  "tone": "teal",
+  "version": "1.0.0"
+}

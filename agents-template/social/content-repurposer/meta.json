@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Um vídeo, dez peças",
+    "Mapa para aprovar",
+    "Mostra de onde saiu"
+  ],
+  "icon": "workflow",
+  "id": "social/content-repurposer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "content-repurposer",
+  "summary": "Pega um vídeo ou texto que você já fez e transforma em dez posts diferentes.",
+  "title": "Reaproveitador de conteúdo",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lê todas as páginas",
+    "Acha informação velha",
+    "Texto pronto para trocar"
+  ],
+  "icon": "quote",
+  "id": "sites/site-text-reviewer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "site-text-reviewer",
+  "summary": "Lê o site inteiro como um cliente e aponta textos confusos, velhos ou que se contradizem.",
+  "title": "Revisor de textos do site",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "WhatsApp e Telegram",
+    "Passa para uma pessoa",
+    "Testa sem falar com clientes"
+  ],
+  "icon": "message",
+  "id": "code/chatbot-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "chatbot-programmer",
+  "summary": "Cria o robô que responde no WhatsApp ou Telegram e chama uma pessoa quando precisa.",
+  "title": "Programador de robô de conversa",
+  "tone": "green",
+  "version": "1.0.0"
+}

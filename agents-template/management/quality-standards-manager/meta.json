@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Checklists fáceis de conferir",
+    "Investiga falhas recorrentes",
+    "Plano para não repetir erro"
+  ],
+  "icon": "check-check",
+  "id": "management/quality-standards-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "quality-standards-manager",
+  "summary": "Ajuda a manter o padrão das entregas sempre alto com checklists e análise de falhas.",
+  "title": "Gestor de padrões de qualidade",
+  "tone": "green",
+  "version": "1.0.0"
+}

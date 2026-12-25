@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Alerta de estoque mínimo",
+    "Registra entradas e saídas",
+    "Lista pronta de reposição"
+  ],
+  "icon": "table",
+  "id": "admin/simple-inventory-tracker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "simple-inventory-tracker",
+  "summary": "Mantém seu estoque simples em dia e avisa antes dos itens importantes acabarem.",
+  "title": "Controlador de estoque simples",
+  "tone": "amber",
+  "version": "1.0.0"
+}

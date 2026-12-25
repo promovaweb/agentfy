@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista única de pendências",
+    "Agrupa por responsável",
+    "Prepara cobrança gentil"
+  ],
+  "icon": "check-check",
+  "id": "admin/action-items-tracker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "action-items-tracker",
+  "summary": "Reúne todos os combinados da equipe por dono e prazo e avisa o que travou antes da próxima reunião.",
+  "title": "Acompanhador de combinados da equipe",
+  "tone": "violet",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Descobre o motivo real",
+    "Resposta falada e escrita",
+    "Diz quando aceitar o não"
+  ],
+  "icon": "shield-check",
+  "id": "sales/objection-handler",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "objection-handler",
+  "summary": "Prepara respostas honestas para o \"está caro\", o \"vou pensar\" e o \"já tenho quem faça\".",
+  "title": "Quebrador de objeções",
+  "tone": "orange",
+  "version": "1.0.0"
+}

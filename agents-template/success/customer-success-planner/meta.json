@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Objetivo nas palavras dele",
+    "Marcos com data",
+    "Revisão a cada trimestre"
+  ],
+  "icon": "compass",
+  "id": "success/customer-success-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-success-planner",
+  "summary": "Cria um plano de uma página por cliente, com o objetivo dele e os passos até lá.",
+  "title": "Planejador de sucesso do cliente",
+  "tone": "blue",
+  "version": "1.0.0"
+}

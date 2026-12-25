@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Do texto à página",
+    "Links e imagens no lugar",
+    "Arruma artigos antigos"
+  ],
+  "icon": "notebook",
+  "id": "sites/static-blog-keeper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "static-blog-keeper",
+  "summary": "Coloca os artigos prontos no blog, com imagem, categoria e links funcionando.",
+  "title": "Cuidador do blog do site",
+  "tone": "teal",
+  "version": "1.0.0"
+}

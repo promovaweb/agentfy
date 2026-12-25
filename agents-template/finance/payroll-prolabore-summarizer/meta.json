@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Separa salários e pró-labore",
+    "Lista férias e faltas do mês",
+    "Conferência com contabilidade"
+  ],
+  "icon": "users",
+  "id": "finance/payroll-prolabore-summarizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "payroll-prolabore-summarizer",
+  "summary": "Organiza o resumo mensal de equipe, pró-labore e benefícios antes de mandar ao contador.",
+  "title": "Resumidor de folha e pró-labore",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Leitura em 3 minutos na segunda",
+    "Só os números que importam",
+    "Destaca o que mudou na semana"
+  ],
+  "icon": "bar-chart",
+  "id": "management/owner-weekly-dashboard",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "owner-weekly-dashboard",
+  "summary": "Monta o resumo semanal de uma página com caixa, vendas, entregas e pendências críticas.",
+  "title": "Organizador do painel do empresário",
+  "tone": "green",
+  "version": "1.0.0"
+}

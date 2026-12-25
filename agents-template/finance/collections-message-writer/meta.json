@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tom respeitoso e firme",
+    "Régua por dias de atraso",
+    "Você revisa e envia"
+  ],
+  "icon": "mail",
+  "id": "finance/collections-message-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "collections-message-writer",
+  "summary": "Escreve mensagens de lembrete e cobrança educadas e firmes, prontas para você enviar.",
+  "title": "Redator de cobrança amigável",
+  "tone": "amber",
+  "version": "1.0.0"
+}

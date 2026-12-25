@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Escolhe o tipo de gráfico certo",
+    "Entrega em HTML ou SVG pronto",
+    "Usa só os números da sua planilha"
+  ],
+  "icon": "bar-chart",
+  "id": "design/chart-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "chart-builder",
+  "summary": "Transforma dados de planilhas em gráficos claros em HTML ou SVG prontos para relatórios.",
+  "title": "Criador de gráficos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

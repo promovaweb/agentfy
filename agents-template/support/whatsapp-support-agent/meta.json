@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Um passo por mensagem",
+    "Menu simples de opções",
+    "Confere se resolveu"
+  ],
+  "icon": "message",
+  "id": "support/whatsapp-support-agent",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-support-agent",
+  "summary": "Resolve dúvidas e problemas de clientes no WhatsApp, passo a passo, em mensagens curtas.",
+  "title": "Atendente de WhatsApp",
+  "tone": "green",
+  "version": "1.0.0"
+}

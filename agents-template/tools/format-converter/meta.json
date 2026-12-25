@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Texto solto vira tabela CSV",
+    "CSV vira relatório fácil de ler",
+    "Limpa quebras erradas de texto de PDF"
+  ],
+  "icon": "workflow",
+  "id": "tools/format-converter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "format-converter",
+  "summary": "Transforma texto solto em tabela, CSV em relatório legível e textos extraídos de PDF em arquivo limpo.",
+  "title": "Conversor de formatos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

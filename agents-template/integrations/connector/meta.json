@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mostra o que está ligado",
+    "Junta duas ferramentas",
+    "Pergunta antes de mexer"
+  ],
+  "icon": "workflow",
+  "id": "integrations/connector",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "connector",
+  "summary": "Descobre quais ferramentas você já ligou e faz nelas o que você pedir.",
+  "title": "Conector",
+  "tone": "violet",
+  "version": "1.0.0"
+}

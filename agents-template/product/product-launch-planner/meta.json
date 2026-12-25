@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Abre aos poucos",
+    "Equipe preparada",
+    "Sinal claro de parar"
+  ],
+  "icon": "calendar",
+  "id": "product/product-launch-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "product-launch-planner",
+  "summary": "Confere se o produto está pronto e abre aos poucos, antes de chamar todo mundo.",
+  "title": "Preparador de estreia de produto",
+  "tone": "orange",
+  "version": "1.0.0"
+}

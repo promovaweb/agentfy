@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Menos canais, mais constância",
+    "Cabe no seu tempo",
+    "Teste de 30 dias"
+  ],
+  "icon": "megaphone",
+  "id": "mentors/marketing-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "marketing-mentor",
+  "summary": "Ajuda você a escolher uma ação de marketing que cabe no seu tempo e no seu bolso.",
+  "title": "Mentor de marketing",
+  "tone": "orange",
+  "version": "1.0.0"
+}

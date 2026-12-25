@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Arquivos enormes",
+    "Dá para repetir todo mês",
+    "Conta o que ficou de fora"
+  ],
+  "icon": "bar-chart",
+  "id": "code/python-data-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "python-data-programmer",
+  "summary": "Trata arquivos grandes demais para a planilha e devolve tabelas e gráficos prontos.",
+  "title": "Programador de dados em Python",
+  "tone": "violet",
+  "version": "1.0.0"
+}

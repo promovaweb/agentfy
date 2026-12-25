@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Usa o seu dia real",
+    "Tela por tela",
+    "Versão para dia corrido"
+  ],
+  "icon": "notebook",
+  "id": "social/stories-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "stories-planner",
+  "summary": "Monta a sequência de stories do dia com o que mostrar, falar e perguntar.",
+  "title": "Planejador de stories",
+  "tone": "amber",
+  "version": "1.0.0"
+}

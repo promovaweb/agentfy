@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas que fogem do lugar-comum",
+    "Mensagem pronta para alinhar com o convidado",
+    "Ritmo de abertura, conversa e fechamento"
+  ],
+  "icon": "mic",
+  "id": "video/podcast-episode-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "podcast-episode-planner",
+  "summary": "Monta pauta de entrevista, perguntas fora do óbvio e alinhamento para convidados de podcast.",
+  "title": "Planejador de entrevista para podcast",
+  "tone": "violet",
+  "version": "1.0.0"
+}

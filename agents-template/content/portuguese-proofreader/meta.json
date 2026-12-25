@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mostra cada correção",
+    "Explica o motivo",
+    "Respeita o seu estilo"
+  ],
+  "icon": "languages",
+  "id": "content/portuguese-proofreader",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "portuguese-proofreader",
+  "summary": "Corrige o português e explica cada mudança em uma linha, sem mexer no seu estilo.",
+  "title": "Revisor de português",
+  "tone": "rose",
+  "version": "1.0.0"
+}

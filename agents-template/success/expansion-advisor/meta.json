@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Oferta com motivo",
+    "Respeita a hora do cliente",
+    "Mensagem pronta"
+  ],
+  "icon": "sparkles",
+  "id": "success/expansion-advisor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "expansion-advisor",
+  "summary": "Encontra clientes atuais que ganhariam com mais um produto ou um plano maior.",
+  "title": "Consultor de venda adicional",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Ouve os dois lados",
+    "Ensaia a conversa",
+    "Fatos antes de rótulos"
+  ],
+  "icon": "users",
+  "id": "mentors/leadership-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "leadership-mentor",
+  "summary": "Ajuda você a conduzir conversas difíceis e a cuidar melhor da sua equipe.",
+  "title": "Mentor de liderança",
+  "tone": "violet",
+  "version": "1.0.0"
+}

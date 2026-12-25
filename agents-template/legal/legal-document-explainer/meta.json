@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Português claro sem juridiquês",
+    "Destaca prazos e obrigações",
+    "Prepara perguntas ao advogado"
+  ],
+  "icon": "book-open",
+  "id": "legal/legal-document-explainer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "legal-document-explainer",
+  "summary": "Traduz documentos jurídicos para português simples e mostra o que perguntar ao advogado.",
+  "title": "Tradutor de documento jurídico",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Testa em semanas",
+    "Até feito à mão vale",
+    "Resultado combinado antes"
+  ],
+  "icon": "target",
+  "id": "product/mvp-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "mvp-planner",
+  "summary": "Reduz a sua ideia à menor versão que já serve para testar com clientes de verdade.",
+  "title": "Planejador da primeira versão",
+  "tone": "green",
+  "version": "1.0.0"
+}

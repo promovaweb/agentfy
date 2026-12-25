@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas viram respostas",
+    "Só consulta por padrão",
+    "Mudança com volta"
+  ],
+  "icon": "folder-kanban",
+  "id": "code/database-specialist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "database-specialist",
+  "summary": "Encontra respostas nos dados do seu sistema e organiza onde eles ficam guardados.",
+  "title": "Especialista em banco de dados",
+  "tone": "slate",
+  "version": "1.0.0"
+}

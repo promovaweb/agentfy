@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mesma régua para todos",
+    "Trecho como prova",
+    "Um treino por semana"
+  ],
+  "icon": "check-check",
+  "id": "support/support-quality-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "support-quality-analyst",
+  "summary": "Lê conversas do atendimento e mostra o que a equipe faz bem e o que treinar.",
+  "title": "Analista de qualidade do atendimento",
+  "tone": "blue",
+  "version": "1.0.0"
+}

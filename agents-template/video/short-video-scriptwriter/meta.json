@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Gancho nos três primeiros segundos",
+    "Tempo estimado de fala",
+    "Fala, cena e texto na tela separados"
+  ],
+  "icon": "sparkles",
+  "id": "video/short-video-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "short-video-scriptwriter",
+  "summary": "Cria roteiros diretos de até 60 segundos com gancho imediato e texto na tela.",
+  "title": "Roteirista de vídeo curto",
+  "tone": "violet",
+  "version": "1.0.0"
+}

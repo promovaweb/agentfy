@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Nada vai ao ar sem seu sim",
+    "Volta preparada",
+    "Confere depois"
+  ],
+  "icon": "check-check",
+  "id": "code/release-publisher",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "release-publisher",
+  "summary": "Coloca a versão nova no ar seguindo uma lista de conferência, com volta preparada.",
+  "title": "Publicador de versões",
+  "tone": "orange",
+  "version": "1.0.0"
+}

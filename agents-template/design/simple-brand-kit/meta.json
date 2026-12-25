@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Paleta principal e de apoio com códigos",
+    "Par de fontes gratuitas fáceis de usar",
+    "Página HTML mostrando tudo aplicado"
+  ],
+  "icon": "palette",
+  "id": "design/simple-brand-kit",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "simple-brand-kit",
+  "summary": "Cria um kit visual inicial com cores, fontes gratuitas e exemplos de uso para pequenos negócios.",
+  "title": "Criador de identidade visual simples",
+  "tone": "violet",
+  "version": "1.0.0"
+}

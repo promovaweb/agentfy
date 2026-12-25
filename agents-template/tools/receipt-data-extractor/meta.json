@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tabela com data, fornecedor e valor",
+    "Indica de qual arquivo veio cada item",
+    "Marca o que estiver ilegível sem chutar"
+  ],
+  "icon": "wallet",
+  "id": "tools/receipt-data-extractor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "receipt-data-extractor",
+  "summary": "Extrai data, fornecedor e valor de notas e recibos em uma tabela pronta para o financeiro ou contador.",
+  "title": "Extrator de dados de notas e recibos",
+  "tone": "green",
+  "version": "1.0.0"
+}

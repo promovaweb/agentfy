@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas de um toque",
+    "Mostra o que fazer depois",
+    "Cinco ideias por pedido"
+  ],
+  "icon": "clipboard-check",
+  "id": "social/poll-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "poll-creator",
+  "summary": "Cria enquetes e perguntas fáceis de responder e mostra como usar cada resposta.",
+  "title": "Criador de enquetes e caixas de pergunta",
+  "tone": "green",
+  "version": "1.0.0"
+}

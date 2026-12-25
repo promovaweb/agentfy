@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "No máximo 3 prioridades reais",
+    "Indicadores simples de medir",
+    "Revisão semanal enxuta"
+  ],
+  "icon": "target",
+  "id": "management/quarterly-goals-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "quarterly-goals-planner",
+  "summary": "Transforma seus planos em metas trimestrais claras com acompanhamento semana a semana.",
+  "title": "Planejador de metas do trimestre",
+  "tone": "teal",
+  "version": "1.0.0"
+}

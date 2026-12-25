@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Novidades com link",
+    "Separa o que é urgente",
+    "Olha os concorrentes"
+  ],
+  "icon": "compass",
+  "id": "social/mention-monitor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "mention-monitor",
+  "summary": "Fica de olho no que falam da sua marca e no que os concorrentes publicam.",
+  "title": "Monitor de menções e concorrentes",
+  "tone": "slate",
+  "version": "1.0.0"
+}

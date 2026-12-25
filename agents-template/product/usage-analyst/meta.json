@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Quem volta e quem some",
+    "Onde as pessoas param",
+    "Poucos números úteis"
+  ],
+  "icon": "gauge",
+  "id": "product/usage-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "usage-analyst",
+  "summary": "Mostra o que as pessoas usam, onde param e se voltam ao seu produto.",
+  "title": "Analista de uso do produto",
+  "tone": "green",
+  "version": "1.0.0"
+}

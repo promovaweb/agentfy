@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Padrão ABNT ou modelo próprio",
+    "Organiza sumário, títulos e referências",
+    "Não muda o sentido do seu texto"
+  ],
+  "icon": "file-text",
+  "id": "tools/document-formatter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "document-formatter",
+  "summary": "Organiza títulos, margens, citações e referências no padrão ABNT ou no modelo da empresa.",
+  "title": "Formatador de documentos",
+  "tone": "slate",
+  "version": "1.0.0"
+}

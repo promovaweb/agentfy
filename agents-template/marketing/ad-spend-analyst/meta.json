@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Custo por venda",
+    "Acha desperdício",
+    "Você decide a verba"
+  ],
+  "icon": "bar-chart",
+  "id": "marketing/ad-spend-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "ad-spend-analyst",
+  "summary": "Lê o relatório dos seus anúncios e mostra o que manter, corrigir ou pausar.",
+  "title": "Analista de anúncios",
+  "tone": "green",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Menos idas e vindas",
+    "Exemplos com casos reais",
+    "Diz o que fica fora"
+  ],
+  "icon": "file-text",
+  "id": "product/requirements-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "requirements-writer",
+  "summary": "Transforma a sua ideia num pedido que o programador entende sem precisar adivinhar.",
+  "title": "Escritor de pedidos para desenvolvimento",
+  "tone": "blue",
+  "version": "1.0.0"
+}

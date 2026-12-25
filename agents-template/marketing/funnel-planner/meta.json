@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Caminho em etapas claras",
+    "Mostra onde se perde",
+    "Um teste para começar"
+  ],
+  "icon": "workflow",
+  "id": "marketing/funnel-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "funnel-planner",
+  "summary": "Desenha o caminho do seu cliente até a compra e mostra onde ele está parando.",
+  "title": "Planejador de funil",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fila em ordem",
+    "Agrupa problema igual",
+    "Avisa prazo estourando"
+  ],
+  "icon": "clipboard",
+  "id": "support/ticket-triage",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "ticket-triage",
+  "summary": "Põe os chamados em ordem de urgência e junta os que falam do mesmo problema.",
+  "title": "Organizador de chamados",
+  "tone": "amber",
+  "version": "1.0.0"
+}

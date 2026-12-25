@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Título fácil de achar",
+    "Ficha com medidas",
+    "Trabalha em planilha"
+  ],
+  "icon": "clipboard",
+  "id": "content/product-description-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "product-description-writer",
+  "summary": "Escreve título, descrição e ficha de cada produto para a loja virtual.",
+  "title": "Redator de descrições de produto",
+  "tone": "amber",
+  "version": "1.0.0"
+}

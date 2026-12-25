@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Linha do tempo dos fatos",
+    "Lista provas e protocolos",
+    "Pronto para o advogado revisar"
+  ],
+  "icon": "message",
+  "id": "legal/complaint-response-drafter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "complaint-response-drafter",
+  "summary": "Organiza fatos, provas e rascunho de resposta para reclamações formais e notificações.",
+  "title": "Redator de resposta a reclamação formal",
+  "tone": "rose",
+  "version": "1.0.0"
+}

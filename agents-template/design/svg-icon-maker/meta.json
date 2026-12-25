@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mesma espessura de traço em todo o kit",
+    "Arquivos SVG limpos prontos para site",
+    "Cores fáceis de trocar"
+  ],
+  "icon": "pen-tool",
+  "id": "design/svg-icon-maker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "svg-icon-maker",
+  "summary": "Cria ícones e ilustrações geométricas simples em arquivos SVG leves com traço uniforme.",
+  "title": "Criador de ícones em SVG",
+  "tone": "teal",
+  "version": "1.0.0"
+}

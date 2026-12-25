@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Abertura de 20 segundos",
+    "Tempo de cada parte",
+    "Plano para imprevistos"
+  ],
+  "icon": "mic",
+  "id": "sales/call-demo-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "call-demo-scriptwriter",
+  "summary": "Cria o roteiro da ligação ou da demonstração, com tempo, perguntas e fechamento.",
+  "title": "Roteirista de ligação e demonstração",
+  "tone": "violet",
+  "version": "1.0.0"
+}

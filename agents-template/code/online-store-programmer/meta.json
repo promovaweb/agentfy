@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Do produto ao pedido",
+    "Testa a compra inteira",
+    "Sem cobrança de verdade"
+  ],
+  "icon": "wallet",
+  "id": "code/online-store-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "online-store-programmer",
+  "summary": "Monta ou ajusta sua loja virtual, do cadastro do produto ao pedido concluído.",
+  "title": "Programador de loja virtual",
+  "tone": "green",
+  "version": "1.0.0"
+}

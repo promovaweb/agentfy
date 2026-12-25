@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Encontra pontos únicos de falha",
+    "Classifica por gravidade",
+    "Plano B prático para cada caso"
+  ],
+  "icon": "shield-check",
+  "id": "management/business-risk-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "business-risk-analyst",
+  "summary": "Identifica pontos frágeis do negócio e monta planos B simples antes que um imprevisto aconteça.",
+  "title": "Analisador de vulnerabilidades do negócio",
+  "tone": "amber",
+  "version": "1.0.0"
+}

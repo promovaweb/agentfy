@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tarefas do dia a dia",
+    "Roteiro para quem nunca fez",
+    "Do que viu ao que mudar"
+  ],
+  "icon": "user-search",
+  "id": "product/usability-test-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "usability-test-planner",
+  "summary": "Prepara o teste para você ver pessoas usando o produto e descobrir onde elas travam.",
+  "title": "Preparador de teste com usuários",
+  "tone": "amber",
+  "version": "1.0.0"
+}

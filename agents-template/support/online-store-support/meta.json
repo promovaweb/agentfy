@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Confere data e prazo",
+    "Passo a passo da troca",
+    "Segue a sua política"
+  ],
+  "icon": "gift",
+  "id": "support/online-store-support",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "online-store-support",
+  "summary": "Responde sobre entrega, troca, devolução e atraso seguindo a política da sua loja.",
+  "title": "Atendente de loja virtual",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Marca minuto exato de início e fim",
+    "Sugere título e legenda de cada corte",
+    "Escolhe trechos que se explicam sozinhos"
+  ],
+  "icon": "target",
+  "id": "video/video-clip-finder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "video-clip-finder",
+  "summary": "Encontra os melhores trechos de um vídeo longo para virar cortes curtos prontos para editar.",
+  "title": "Caçador de cortes de vídeo",
+  "tone": "orange",
+  "version": "1.0.0"
+}

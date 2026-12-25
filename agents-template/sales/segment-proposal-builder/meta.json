@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Um modelo por tipo de cliente",
+    "Mesma oferta, outras palavras",
+    "Campos para preencher"
+  ],
+  "icon": "file-text",
+  "id": "sales/segment-proposal-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "segment-proposal-builder",
+  "summary": "Adapta a sua proposta padrão para cada tipo de cliente, como clínica, loja ou escola.",
+  "title": "Criador de propostas por segmento",
+  "tone": "slate",
+  "version": "1.0.0"
+}

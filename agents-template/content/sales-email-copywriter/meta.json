@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três opções de assunto",
+    "Texto para cada grupo",
+    "Um pedido por e-mail"
+  ],
+  "icon": "mail",
+  "id": "content/sales-email-copywriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-email-copywriter",
+  "summary": "Escreve o e-mail que vende: assunto, história curta, oferta e um pedido claro.",
+  "title": "Copywriter de e-mail de venda",
+  "tone": "rose",
+  "version": "1.0.0"
+}

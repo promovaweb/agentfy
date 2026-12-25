@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cinco opções de título para testar",
+    "Descrição pronta para colar",
+    "Primeiras duas linhas focadas no clique"
+  ],
+  "icon": "megaphone",
+  "id": "video/youtube-title-description",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "youtube-title-description",
+  "summary": "Cria títulos chamativos sem exagero e descrições completas para vídeos no YouTube.",
+  "title": "Criador de títulos e descrições para YouTube",
+  "tone": "amber",
+  "version": "1.0.0"
+}

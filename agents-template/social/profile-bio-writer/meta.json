@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três bios contadas",
+    "Ordem dos links",
+    "Destaques e posts fixos"
+  ],
+  "icon": "contact",
+  "id": "social/profile-bio-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "profile-bio-writer",
+  "summary": "Arruma sua bio para a pessoa entender em segundos o que você faz e como comprar.",
+  "title": "Especialista em bio e perfil",
+  "tone": "orange",
+  "version": "1.0.0"
+}

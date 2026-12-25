@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Segue o seu projeto",
+    "Testa cada regra",
+    "Protege os dados"
+  ],
+  "icon": "code",
+  "id": "code/laravel-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "laravel-programmer",
+  "summary": "Cria e melhora sistemas feitos em Laravel, com testes e mudanças fáceis de acompanhar.",
+  "title": "Programador Laravel",
+  "tone": "rose",
+  "version": "1.0.0"
+}

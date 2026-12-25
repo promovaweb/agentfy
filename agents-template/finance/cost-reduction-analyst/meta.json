@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Ranking dos maiores gastos",
+    "Separa essencial de cortável",
+    "Plano prático de economia"
+  ],
+  "icon": "search",
+  "id": "finance/cost-reduction-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "cost-reduction-analyst",
+  "summary": "Mostra para onde o dinheiro está indo e aponta economias reais sem travar o negócio.",
+  "title": "Analisador de custos e desperdícios",
+  "tone": "rose",
+  "version": "1.0.0"
+}

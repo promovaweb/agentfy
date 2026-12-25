@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Baseado em fatos reais",
+    "Roteiro de conversa respeitoso",
+    "Plano claro de próximos passos"
+  ],
+  "icon": "target",
+  "id": "people/performance-review-helper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "performance-review-helper",
+  "summary": "Ajuda a preparar conversas de feedback justas, com fatos concretos e plano de evolução.",
+  "title": "Ajudante de avaliação de desempenho",
+  "tone": "amber",
+  "version": "1.0.0"
+}

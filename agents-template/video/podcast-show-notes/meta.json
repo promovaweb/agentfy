@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo claro em um parágrafo",
+    "Principais assuntos com minuto",
+    "Lista de livros, links e frases citadas"
+  ],
+  "icon": "notebook",
+  "id": "video/podcast-show-notes",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "podcast-show-notes",
+  "summary": "Cria notas de episódio prontas para Spotify, YouTube e site a partir da transcrição.",
+  "title": "Redator de notas de episódio",
+  "tone": "teal",
+  "version": "1.0.0"
+}

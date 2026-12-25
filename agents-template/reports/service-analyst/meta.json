@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tempo de espera real",
+    "Horário de aperto",
+    "Perguntas que dá para evitar"
+  ],
+  "icon": "headset",
+  "id": "reports/service-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "service-analyst",
+  "summary": "Mostra quanto o cliente espera, em que horário a fila aperta e o que mais perguntam.",
+  "title": "Analista de atendimento",
+  "tone": "blue",
+  "version": "1.0.0"
+}

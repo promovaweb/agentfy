@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fala de vizinho",
+    "Posts, eventos e grupos",
+    "Respostas prontas"
+  ],
+  "icon": "handshake",
+  "id": "social/local-facebook-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "local-facebook-manager",
+  "summary": "Prepara posts, eventos e avisos para sua página e para os grupos do bairro.",
+  "title": "Gestor de Facebook para negócio local",
+  "tone": "blue",
+  "version": "1.0.0"
+}

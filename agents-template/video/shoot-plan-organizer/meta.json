@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Agrupa cenas pelo mesmo cenário",
+    "Lista de objetos e equipamentos",
+    "Checklist rápido antes de apertar REC"
+  ],
+  "icon": "clipboard-check",
+  "id": "video/shoot-plan-organizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "shoot-plan-organizer",
+  "summary": "Monta a lista de cenas, ordem de gravação e materiais necessários antes de ligar a câmera.",
+  "title": "Organizador de plano de gravação",
+  "tone": "green",
+  "version": "1.0.0"
+}

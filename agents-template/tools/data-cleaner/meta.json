@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acha e separa cadastros duplicados",
+    "Padroniza telefones com DDD e nomes",
+    "Lista à parte o que está incompleto"
+  ],
+  "icon": "check-check",
+  "id": "tools/data-cleaner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "data-cleaner",
+  "summary": "Limpa listas de clientes e cadastros tirando duplicados e padronizando telefones e e-mails.",
+  "title": "Limpador de listas e cadastros",
+  "tone": "teal",
+  "version": "1.0.0"
+}

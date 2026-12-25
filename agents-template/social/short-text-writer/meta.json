@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cinco versões curtas",
+    "Conta os caracteres",
+    "Avisa se pode pegar mal"
+  ],
+  "icon": "quote",
+  "id": "social/short-text-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "short-text-writer",
+  "summary": "Transforma suas ideias em textos curtos e sequências para o X e o Threads.",
+  "title": "Redator de X e Threads",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Ritmo, não só total",
+    "Aviso antes do fim",
+    "Dono em cada meta"
+  ],
+  "icon": "check-check",
+  "id": "reports/goals-tracker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "goals-tracker",
+  "summary": "Mantém o painel das metas em dia e avisa cedo qual delas não vai chegar.",
+  "title": "Acompanhador de metas",
+  "tone": "orange",
+  "version": "1.0.0"
+}

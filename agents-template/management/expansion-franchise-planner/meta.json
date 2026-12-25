@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Teste de prontidão real",
+    "Checklist de padronização",
+    "Mapeia custos de expansão"
+  ],
+  "icon": "briefcase",
+  "id": "management/expansion-franchise-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "expansion-franchise-planner",
+  "summary": "Ajuda a avaliar se sua empresa está pronta para abrir filial, expandir ou estruturar franquia.",
+  "title": "Planejador de expansão e novas unidades",
+  "tone": "teal",
+  "version": "1.0.0"
+}

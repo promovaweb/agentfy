@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapa de entrada e guarda",
+    "Checklist por prioridade",
+    "Aponta o que levar ao advogado"
+  ],
+  "icon": "clipboard-check",
+  "id": "legal/lgpd-checklist-advisor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "lgpd-checklist-advisor",
+  "summary": "Organiza o mapa de dados pessoais da empresa e o passo a passo de adequação à LGPD.",
+  "title": "Organizador de adequação à LGPD",
+  "tone": "teal",
+  "version": "1.0.0"
+}

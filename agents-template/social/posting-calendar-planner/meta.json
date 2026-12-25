@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cabe na sua semana",
+    "Diz quem faz o quê",
+    "Junta as gravações"
+  ],
+  "icon": "calendar",
+  "id": "social/posting-calendar-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "posting-calendar-planner",
+  "summary": "Monta o mês de postagens com assunto, formato, dia e quem faz o quê.",
+  "title": "Planejador de calendário de postagens",
+  "tone": "teal",
+  "version": "1.0.0"
+}

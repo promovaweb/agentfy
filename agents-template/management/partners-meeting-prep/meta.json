@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pauta focada em decisões",
+    "Números resumidos antes",
+    "Registra combinados claros"
+  ],
+  "icon": "handshake",
+  "id": "management/partners-meeting-prep",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "partners-meeting-prep",
+  "summary": "Prepara a pauta, os números e as decisões da reunião de sócios para a conversa render.",
+  "title": "Preparador de reunião de sócios",
+  "tone": "slate",
+  "version": "1.0.0"
+}

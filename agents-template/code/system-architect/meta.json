@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Plano antes do código",
+    "Pronto ou sob medida",
+    "Um desenho fácil de ler"
+  ],
+  "icon": "compass",
+  "id": "code/system-architect",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "system-architect",
+  "summary": "Diz como montar o seu sistema antes de alguém começar a programar.",
+  "title": "Planejador de sistemas",
+  "tone": "violet",
+  "version": "1.0.0"
+}

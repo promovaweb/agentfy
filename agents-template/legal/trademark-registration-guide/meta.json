@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Passo a passo organizado",
+    "Ajuda a mapear classes",
+    "Checklist antes do protocolo"
+  ],
+  "icon": "sparkles",
+  "id": "legal/trademark-registration-guide",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "trademark-registration-guide",
+  "summary": "Orienta o preparo de documentos e etapas para registrar sua marca, sem substituir especialista.",
+  "title": "Guia de registro de marca",
+  "tone": "violet",
+  "version": "1.0.0"
+}

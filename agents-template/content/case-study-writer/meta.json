@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Antes, trabalho e depois",
+    "Três tamanhos",
+    "Pedido de autorização"
+  ],
+  "icon": "quote",
+  "id": "content/case-study-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "case-study-writer",
+  "summary": "Conta como você ajudou um cliente, com o antes, o que foi feito e o depois.",
+  "title": "Escritor de estudo de caso",
+  "tone": "violet",
+  "version": "1.0.0"
+}

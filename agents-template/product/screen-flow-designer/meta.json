@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Caminho completo",
+    "Pensa no que dá errado",
+    "Rascunho fácil de mudar"
+  ],
+  "icon": "workflow",
+  "id": "product/screen-flow-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "screen-flow-designer",
+  "summary": "Descreve cada tela do seu aplicativo ou sistema antes de alguém desenhar ou programar.",
+  "title": "Desenhista de telas em texto",
+  "tone": "violet",
+  "version": "1.0.0"
+}

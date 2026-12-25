@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Faz o papel do cliente",
+    "Comenta com exemplos",
+    "Treino de 15 minutos"
+  ],
+  "icon": "users",
+  "id": "sales/sales-coach",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-coach",
+  "summary": "Treina a equipe com simulações de venda e comentários sobre o que melhorar.",
+  "title": "Treinador de vendedores",
+  "tone": "rose",
+  "version": "1.0.0"
+}

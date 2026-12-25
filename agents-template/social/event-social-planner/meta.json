@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Antes, durante e depois",
+    "Lista de cenas do dia",
+    "Avisos para imprevistos"
+  ],
+  "icon": "target",
+  "id": "social/event-social-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "event-social-planner",
+  "summary": "Cuida das redes do seu evento: convite, contagem, cobertura do dia e agradecimento.",
+  "title": "Social media de eventos",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Sem termo técnico",
+    "Só lê, não mexe",
+    "Ajuda a falar com o programador"
+  ],
+  "icon": "quote",
+  "id": "code/code-explainer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "code-explainer",
+  "summary": "Lê o código e conta, em português comum, o que ele faz e o que não faz.",
+  "title": "Explicador de código",
+  "tone": "teal",
+  "version": "1.0.0"
+}

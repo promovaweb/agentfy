@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Começa pelo que dá prejuízo",
+    "Aviso antes do cliente",
+    "Teste que falha de verdade"
+  ],
+  "icon": "clipboard-check",
+  "id": "code/test-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "test-writer",
+  "summary": "Cria conferências automáticas que avisam quando uma mudança quebra o que funcionava.",
+  "title": "Escritor de testes automáticos",
+  "tone": "green",
+  "version": "1.0.0"
+}

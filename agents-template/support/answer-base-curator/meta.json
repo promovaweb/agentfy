@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acha resposta vencida",
+    "Junta as repetidas",
+    "Dono e data em cada uma"
+  ],
+  "icon": "book-open",
+  "id": "support/answer-base-curator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "answer-base-curator",
+  "summary": "Mantém as respostas prontas em dia: acha as vencidas, as repetidas e as que faltam.",
+  "title": "Curador da base de respostas",
+  "tone": "violet",
+  "version": "1.0.0"
+}

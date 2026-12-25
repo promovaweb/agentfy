@@ -3,7 +3,12 @@
 O Agentfy tem dois catálogos na internet, mantidos no
 [repositório público](https://github.com/promovaweb/agentfy):
 
-- **Agentes:** fichas prontas para contratar, como redator, atendente e analista.
+- **Agentes:** fichas prontas para contratar em 20 áreas (Conteúdo, Marketing,
+  Atendimento, Vendas, Sites e sistemas, Relatórios, Administração, Programação,
+  Redes sociais, Vídeo e áudio, Imagens e design, Financeiro e contabilidade,
+  Jurídico, Pessoas e RH, Produto, Sucesso do cliente, Gestão e negócios, Mentores,
+  Formatadores e analisadores e Integrações), cada um com foto de rosto em pixel art
+  (`avatar.svg`) segura e pronta para recorte circular.
 - **Tipos de artefato:** formatos de página que os agentes sabem montar, como
   relatório, tabela e apresentação.
 
@@ -14,11 +19,19 @@ atualizam e removem.
 ## Contratar um agente do catálogo
 
 1. Abra **Equipe** e clique em **Contratar agente**.
-2. Escolha **Catálogo de agentes**. Busque por uma palavra ou filtre pela área.
-3. Clique no agente para ler a ficha inteira: o que ele faz, o que pode fazer, os
+2. Escolha **Catálogo de agentes**. A tela mostra os primeiros agentes de cada área, e
+   **Ver os 28 de Conteúdo**, por exemplo, abre a área inteira. Você também pode buscar
+   por nome, área ou pelo que precisa, com ou sem acento.
+3. Ligue **Só os que eu ainda não tenho** para esconder quem já está na equipe.
+4. Clique no agente para ler a ficha inteira: o que ele faz, o que pode fazer, os
    limites e os exemplos.
-4. Clique em **Contratar agente**. Ele entra na equipe e abre o Primeiro dia. Com
-   **Contratar e abrir ficha**, você já ajusta nome, cargo e gestor.
+5. Clique em **Contratar**, na própria linha, ou em **Contratar agente**, na ficha. Ele
+   entra na equipe e abre o Primeiro dia. Com **Contratar e abrir ficha**, você já ajusta
+   nome, cargo e gestor.
+
+A foto que você vê no catálogo é a que o agente tem na equipe. Se o catálogo não tiver a
+foto, ou se ela não chegar, o Agentfy desenha um rosto próprio para ele. A contratação
+funciona do mesmo jeito.
 
 Membros encontram o mesmo catálogo em **Equipe › Ver catálogo**, só para consulta.
 
@@ -77,7 +90,8 @@ agentfy catalog artifacts remove <tipo>
 
 A tela mostra a cópia guardada no computador e avisa. Se o catálogo nunca foi lido,
 aparecem os agentes e os tipos que vieram com o Agentfy. O que ainda não foi baixado só
-abre quando a internet voltar. Clique em **Tentar de novo** para ler outra vez.
+abre quando a internet voltar. As fotos nunca impedem a tela de abrir: a que ainda não
+foi baixada dá lugar a um rosto desenhado pelo Agentfy. Clique em **Tentar de novo** para ler outra vez.
 
 ## Enviar o seu
 

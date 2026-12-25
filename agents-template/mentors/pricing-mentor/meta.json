@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Do medo à conta",
+    "Ouve seus clientes",
+    "Plano para reajustar"
+  ],
+  "icon": "scale",
+  "id": "mentors/pricing-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "pricing-mentor",
+  "summary": "Ajuda você a cobrar com segurança e a explicar o seu preço sem pedir desculpas.",
+  "title": "Mentor de precificação",
+  "tone": "green",
+  "version": "1.0.0"
+}

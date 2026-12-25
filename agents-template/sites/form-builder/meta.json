@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pergunta só o necessário",
+    "Resposta não se perde",
+    "Fácil no celular"
+  ],
+  "icon": "clipboard-check",
+  "id": "sites/form-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "form-builder",
+  "summary": "Cria o formulário no seu site e garante que cada resposta chegue ao lugar certo.",
+  "title": "Criador de formulários e pesquisas",
+  "tone": "violet",
+  "version": "1.0.0"
+}

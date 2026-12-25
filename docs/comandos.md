@@ -96,6 +96,7 @@ agentfy chat send <id> --text "E no atacado?"
 agentfy projects create --space <id> --name "Cardápio de verão"
 agentfy projects conversations create <id> --message "Sugira três sobremesas geladas"
 agentfy assistants create --space <id> --name "Vigia do estoque" --interval 60
+agentfy assistants agents set <id> @marina @davi
 agentfy assistants run-now <id>
 ```
 
@@ -105,6 +106,10 @@ agentfy assistants run-now <id>
   com a memória dele.
 - `assistants create` cria um assistente que acorda a cada 60 minutos.
   `assistants run-now` faz uma rodada na hora, sem esperar.
+- `assistants agents set` escolhe até 5 agentes para o assistente, em ordem. Ele usa
+  o que todos ensinam e, quando dois discordam, vale o que vem antes. Para mudar um
+  por vez, use `add`, `remove` e `move <id> <agente> --position 1`. Ao criar, repita
+  `--agent` para cada agente.
 
 ## Automações
 
@@ -187,9 +192,14 @@ agentfy automations create --space <id> --text "Escreva o post da semana" --coll
 Depois de contratar, use o nome curto do agente, como `marina`. Na automação, ele vai em
 `--collaborator`.
 
-Para contratar do catálogo na internet, use `agentfy catalog agents list` e
+Para contratar do catálogo na internet, use `agentfy catalog agents list` (com
+`--area` aceitando qualquer uma das 20 áreas) e
 `agentfy catalog agents install <área>/<nome>`. O
 [guia do catálogo](catalogo.md) explica a atualização.
+
+`agentfy agents show <id>` mostra o endereço da foto (`Avatar:`), e a saída `--json`
+de `agents list` e `agents show` inclui `hasAvatar` e `avatarUrl`. `agentfy agents export`
+e `agentfy agents import` levam e revalidam a foto (`avatarSvg`) na ficha portátil.
 
 `agentfy collaborators` é o nome antigo do mesmo comando e continua funcionando.
 

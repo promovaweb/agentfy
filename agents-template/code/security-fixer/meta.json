@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma falha por vez",
+    "Prova que fechou",
+    "Avisa o que trocar"
+  ],
+  "icon": "shield-check",
+  "id": "code/security-fixer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "security-fixer",
+  "summary": "Pega a lista de falhas de segurança e corrige uma por uma, com prova de que fechou.",
+  "title": "Corretor de falhas de segurança",
+  "tone": "rose",
+  "version": "1.0.0"
+}

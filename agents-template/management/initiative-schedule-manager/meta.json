@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapa de marcos e dependências",
+    "Destaca o caminho crítico",
+    "Alerta antecipado de atraso"
+  ],
+  "icon": "folder-kanban",
+  "id": "management/initiative-schedule-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "initiative-schedule-manager",
+  "summary": "Organiza projetos importantes em marcos e dependências e avisa antes do prazo estourar.",
+  "title": "Gestor de cronogramas e entregas",
+  "tone": "violet",
+  "version": "1.0.0"
+}

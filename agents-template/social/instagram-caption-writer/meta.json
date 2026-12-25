@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três versões por foto",
+    "Copia o seu jeito",
+    "Texto alternativo incluído"
+  ],
+  "icon": "pen-tool",
+  "id": "social/instagram-caption-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "instagram-caption-writer",
+  "summary": "Você manda a foto ou conta a cena, ele devolve três legendas com jeito de gente.",
+  "title": "Redator de legendas de Instagram",
+  "tone": "violet",
+  "version": "1.0.0"
+}

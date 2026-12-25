@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Plano dos 30 primeiros dias",
+    "Tarefas dos dois lados",
+    "Mensagem de cada etapa"
+  ],
+  "icon": "handshake",
+  "id": "success/customer-onboarding",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-onboarding",
+  "summary": "Conduz o cliente novo da assinatura ao primeiro resultado, com datas e responsáveis.",
+  "title": "Guia de boas-vindas de clientes",
+  "tone": "green",
+  "version": "1.0.0"
+}

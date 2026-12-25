@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Grupos simples",
+    "Três sequências iniciais",
+    "Um teste por vez"
+  ],
+  "icon": "mail",
+  "id": "marketing/email-strategist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "email-strategist",
+  "summary": "Organiza sua lista em grupos e diz qual e-mail cada um deve receber e quando.",
+  "title": "Estrategista de e-mail marketing",
+  "tone": "blue",
+  "version": "1.0.0"
+}

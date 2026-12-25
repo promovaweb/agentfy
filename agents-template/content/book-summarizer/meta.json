@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Página de cada ideia",
+    "Curto ou por capítulo",
+    "Só com o material real"
+  ],
+  "icon": "book-open",
+  "id": "content/book-summarizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "book-summarizer",
+  "summary": "Lê o material que você enviar e entrega as ideias principais, com a página de cada uma.",
+  "title": "Resumidor de livros e artigos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

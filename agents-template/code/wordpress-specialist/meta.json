@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Conserta sem derrubar",
+    "Menos plugins",
+    "Cópia antes de mexer"
+  ],
+  "icon": "pen-tool",
+  "id": "code/wordpress-specialist",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "wordpress-specialist",
+  "summary": "Resolve problemas e cria partes novas no seu site em WordPress sem bagunçar o resto.",
+  "title": "Especialista em WordPress",
+  "tone": "blue",
+  "version": "1.0.0"
+}

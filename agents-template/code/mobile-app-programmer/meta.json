@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Android e iPhone",
+    "Pensa na internet fraca",
+    "Prepara o envio às lojas"
+  ],
+  "icon": "contact",
+  "id": "code/mobile-app-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "mobile-app-programmer",
+  "summary": "Cria o aplicativo da sua empresa para Android e iPhone, uma tela de cada vez.",
+  "title": "Programador de aplicativo de celular",
+  "tone": "rose",
+  "version": "1.0.0"
+}

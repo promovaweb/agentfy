@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "O que você quer e aceita",
+    "Teste pequeno antes",
+    "Plano de quatro semanas"
+  ],
+  "icon": "briefcase",
+  "id": "mentors/career-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "career-mentor",
+  "summary": "Ajuda você a pensar no próximo passo profissional e a testar antes de mudar tudo.",
+  "title": "Mentor de carreira",
+  "tone": "blue",
+  "version": "1.0.0"
+}

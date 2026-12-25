@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Alerta antes de renovar sozinho",
+    "Avalia entregas e reajustes",
+    "Prepara pauta de renegociação"
+  ],
+  "icon": "clipboard",
+  "id": "management/vendor-contract-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "vendor-contract-manager",
+  "summary": "Controla contratos, prazos de renovação e desempenho dos seus fornecedores estratégicos.",
+  "title": "Gestor de fornecedores e renovações",
+  "tone": "blue",
+  "version": "1.0.0"
+}

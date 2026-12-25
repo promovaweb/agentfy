@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fatos no começo",
+    "Perguntas difíceis prontas",
+    "Cuidado com crises"
+  ],
+  "icon": "newspaper",
+  "id": "content/press-release-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "press-release-writer",
+  "summary": "Escreve a nota à imprensa ou o comunicado público, com os fatos logo no começo.",
+  "title": "Assessor de comunicados e imprensa",
+  "tone": "slate",
+  "version": "1.0.0"
+}

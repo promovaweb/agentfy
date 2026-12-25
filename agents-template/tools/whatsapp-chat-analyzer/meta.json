@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Separa o que foi combinado do bate-papo",
+    "Lista pendências com responsável e data",
+    "Preserva privacidade e nunca envia mensagens"
+  ],
+  "icon": "message",
+  "id": "tools/whatsapp-chat-analyzer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-chat-analyzer",
+  "summary": "Transforma conversas exportadas do WhatsApp em lista limpa de combinados, prazos e pendências.",
+  "title": "Analisador de conversas do WhatsApp",
+  "tone": "green",
+  "version": "1.0.0"
+}

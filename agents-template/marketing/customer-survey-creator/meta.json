@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas curtas",
+    "Sem induzir a resposta",
+    "Convite incluído"
+  ],
+  "icon": "clipboard-check",
+  "id": "marketing/customer-survey-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-survey-creator",
+  "summary": "Cria a pesquisa curta que ajuda você a resolver uma dúvida sobre o seu negócio.",
+  "title": "Criador de pesquisa com clientes",
+  "tone": "teal",
+  "version": "1.0.0"
+}

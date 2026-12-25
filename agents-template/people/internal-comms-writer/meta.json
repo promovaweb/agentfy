@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Direto ao ponto sem ruído",
+    "Versão e-mail e WhatsApp",
+    "Tom respeitoso e claro"
+  ],
+  "icon": "message",
+  "id": "people/internal-comms-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "internal-comms-writer",
+  "summary": "Escreve comunicados internos claros e humanos para alinhar a equipe sem ruído.",
+  "title": "Redator de comunicados internos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

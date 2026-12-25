@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Meta mínima mensal e diária",
+    "Simula mudança de custo fixo",
+    "Fácil de entender"
+  ],
+  "icon": "scale",
+  "id": "finance/breakeven-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "breakeven-analyst",
+  "summary": "Descobre o mínimo que você precisa faturar no mês para pagar todas as contas.",
+  "title": "Calculador de ponto de equilíbrio",
+  "tone": "green",
+  "version": "1.0.0"
+}

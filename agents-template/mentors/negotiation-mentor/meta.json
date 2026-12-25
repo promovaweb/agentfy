@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Limite definido antes",
+    "Olha o lado de lá",
+    "Ensaio com respostas duras"
+  ],
+  "icon": "handshake",
+  "id": "mentors/negotiation-mentor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "negotiation-mentor",
+  "summary": "Prepara você para negociar com fornecedor, cliente, sócio ou proprietário do imóvel.",
+  "title": "Mentor de negociação",
+  "tone": "blue",
+  "version": "1.0.0"
+}

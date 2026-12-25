@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Estrutura formal de abertura e encerramento",
+    "Registra quórum, votações e deliberações",
+    "Espaço pronto para assinaturas"
+  ],
+  "icon": "clipboard",
+  "id": "tools/formal-minutes-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "formal-minutes-writer",
+  "summary": "Escreve atas formais de assembleia, diretoria ou condomínio com pauta, votações e assinaturas.",
+  "title": "Redator de atas formais",
+  "tone": "violet",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Níveis claros por função",
+    "Critérios objetivos de avanço",
+    "Feito para equipe pequena"
+  ],
+  "icon": "users",
+  "id": "people/simple-career-plan-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "simple-career-plan-builder",
+  "summary": "Organiza cargos, níveis e critérios claros de evolução para reter boas pessoas sem burocracia.",
+  "title": "Organizador de plano de cargos simples",
+  "tone": "slate",
+  "version": "1.0.0"
+}

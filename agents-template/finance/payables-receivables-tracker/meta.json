@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Separa por vencimento e atraso",
+    "Controla parcelas e baixas",
+    "Resume totais por período"
+  ],
+  "icon": "calendar",
+  "id": "finance/payables-receivables-tracker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "payables-receivables-tracker",
+  "summary": "Acompanha parcelas, vencimentos e atrasos por cliente e fornecedor em tabela clara.",
+  "title": "Gestor de contas a pagar e receber",
+  "tone": "teal",
+  "version": "1.0.0"
+}

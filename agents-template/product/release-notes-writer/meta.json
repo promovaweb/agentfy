@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fala do ganho do cliente",
+    "Avisa o que pede ação",
+    "Curto e honesto"
+  ],
+  "icon": "newspaper",
+  "id": "product/release-notes-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "release-notes-writer",
+  "summary": "Conta aos clientes o que mudou no produto e o que eles ganham com isso.",
+  "title": "Redator de novidades do produto",
+  "tone": "violet",
+  "version": "1.0.0"
+}

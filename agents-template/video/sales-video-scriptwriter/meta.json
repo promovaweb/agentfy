@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Sem promessa exagerada ou falsa urgência",
+    "Mostra para quem serve e para quem não serve",
+    "Preço e garantia vêm sempre de você"
+  ],
+  "icon": "handshake",
+  "id": "video/sales-video-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-video-scriptwriter",
+  "summary": "Monta roteiros de vídeo de vendas com problema real, demonstração e oferta clara.",
+  "title": "Roteirista de vídeo de vendas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pastas fáceis de achar",
+    "Três ideias por página",
+    "Leva até a sua loja"
+  ],
+  "icon": "palette",
+  "id": "social/pinterest-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "pinterest-planner",
+  "summary": "Planeja suas pastas e escreve os pins que levam a pessoa até sua loja ou site.",
+  "title": "Especialista em Pinterest",
+  "tone": "rose",
+  "version": "1.0.0"
+}

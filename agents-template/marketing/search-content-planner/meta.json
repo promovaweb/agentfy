@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aproveita o que já existe",
+    "Três meses planejados",
+    "Cabe na sua rotina"
+  ],
+  "icon": "calendar",
+  "id": "marketing/search-content-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "search-content-planner",
+  "summary": "Diz quais páginas criar, melhorar ou juntar no seu site nos próximos três meses.",
+  "title": "Planejador de conteúdo para o Google",
+  "tone": "violet",
+  "version": "1.0.0"
+}

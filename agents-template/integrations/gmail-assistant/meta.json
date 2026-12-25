@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo da caixa",
+    "Rascunhos prontos",
+    "Envio só com seu aceite"
+  ],
+  "icon": "mail",
+  "id": "integrations/gmail-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "gmail-assistant",
+  "summary": "Separa o que é importante no seu Gmail e deixa as respostas em rascunho.",
+  "title": "Assistente de Gmail",
+  "tone": "rose",
+  "version": "1.0.0"
+}

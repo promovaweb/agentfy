@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aponta links quebrados e páginas 404",
+    "Confere títulos, botões e imagens",
+    "Pode rodar revisão periódica do site"
+  ],
+  "icon": "shield-check",
+  "id": "tools/site-link-checker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "site-link-checker",
+  "summary": "Encontra links quebrados, páginas com erro e textos faltando no seu site com lista de correção.",
+  "title": "Verificador de links e páginas",
+  "tone": "rose",
+  "version": "1.0.0"
+}

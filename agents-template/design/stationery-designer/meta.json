@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cartão frente e verso (9x5 cm)",
+    "Assinatura de e-mail limpa em HTML",
+    "Orientações de margem e corte para gráfica"
+  ],
+  "icon": "contact",
+  "id": "design/stationery-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "stationery-designer",
+  "summary": "Cria cartão de visita, assinatura de e-mail e papel timbrado em HTML ou SVG com guia de impressão.",
+  "title": "Criador de cartão e papelaria",
+  "tone": "blue",
+  "version": "1.0.0"
+}

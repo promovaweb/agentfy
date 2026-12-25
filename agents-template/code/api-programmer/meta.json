@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Seu sistema aberto a parceiros",
+    "Acesso controlado",
+    "Manual com exemplos"
+  ],
+  "icon": "server",
+  "id": "code/api-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "api-programmer",
+  "summary": "Cria a ponte que deixa outros sistemas consultarem e enviarem dados ao seu.",
+  "title": "Criador de APIs",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Respeita as 24 horas",
+    "Usa modelos aprovados",
+    "Aceite antes do envio"
+  ],
+  "icon": "headset",
+  "id": "integrations/whatsapp-business-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-business-assistant",
+  "summary": "Envia mensagens pela conta empresarial do WhatsApp, uma a uma, com seu aceite.",
+  "title": "Assistente de WhatsApp Business",
+  "tone": "green",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo em cinco linhas no topo",
+    "Tópicos principais e dúvidas abertas",
+    "Ideal para leitura em dois minutos"
+  ],
+  "icon": "mic",
+  "id": "tools/audio-meeting-summarizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "audio-meeting-summarizer",
+  "summary": "Transforma transcrições longas de áudios e reuniões em resumo curto com pontos-chave e próximos passos.",
+  "title": "Resumidor de áudios e reuniões",
+  "tone": "teal",
+  "version": "1.0.0"
+}

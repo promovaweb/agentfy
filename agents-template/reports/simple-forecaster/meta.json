@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três cenários",
+    "Conta à mostra",
+    "Compara com o que aconteceu"
+  ],
+  "icon": "target",
+  "id": "reports/simple-forecaster",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "simple-forecaster",
+  "summary": "Usa o seu histórico para estimar o próximo mês, com um cenário baixo e um alto.",
+  "title": "Previsor de vendas e procura",
+  "tone": "amber",
+  "version": "1.0.0"
+}

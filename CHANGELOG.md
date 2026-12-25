@@ -3,6 +3,34 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.13.0] - 2026-12-25
+
+Esta versão é para quem não é técnico: mais agentes prontos, telas mais simples
+e mais explicação na tela.
+
+- **322 agentes prontos, em vinte áreas.** Programação, redes sociais, conteúdo,
+  vídeo, imagens, financeiro, jurídico, vendas, atendimento, gestão, mentores e
+  outras. Cada agente tem foto e uma ficha pronta para usar. Veja o
+  [catálogo](docs/catalogo.md).
+- **Agentes nos assistentes.** Um assistente usa até cinco agentes, em ordem.
+  Ele age como uma pessoa só, com o que todos sabem; quando dois discordam, vale
+  o que vem primeiro.
+- **Gmail, agenda e outras ferramentas.** Dezesseis agentes trabalham dentro das
+  ferramentas que você já usa, pelo Composio. A ligação fica em Configurações ›
+  Conexões, com um clique. O guia
+  [Ligar outras ferramentas](docs/integracoes.md) mostra o caminho.
+- **Criar ficou mais simples.** As telas de nova conversa, projeto, assistente e
+  automação fazem uma pergunta, mostram exemplos para tocar e dizem o que vai
+  acontecer depois. No Modo Fácil o sistema decide o que é técnico; no Modo
+  Avançado você ajusta tudo.
+- **Editor de agentes refeito.** No Modo Fácil, uma tela só, com três níveis
+  prontos para dizer quanto o agente faz sozinho. No Modo Avançado, sete
+  assuntos com todos os campos.
+- **"Todos os espaços" é só para ver.** Você enxerga tudo de uma vez; para criar
+  ou mexer, escolhe um espaço. Abrir um item já entra no espaço dele.
+- **Dúvidas comuns.** Uma lateral com perguntas e respostas acompanha as telas
+  de criação, o editor de agentes e a página do assistente.
+
 ## [0.12.0] - 2026-12-24
 
 O Agentfy ganha quatro jeitos de trabalhar com IA, e você escolhe o que

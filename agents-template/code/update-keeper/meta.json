@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Urgente em primeiro lugar",
+    "Uma por vez",
+    "Pode ficar de olho"
+  ],
+  "icon": "calendar",
+  "id": "code/update-keeper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "update-keeper",
+  "summary": "Acompanha o que está desatualizado no seu sistema e atualiza aos poucos, com teste.",
+  "title": "Cuidador de atualizações",
+  "tone": "green",
+  "version": "1.0.0"
+}

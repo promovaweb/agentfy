@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapeia o que só você faz",
+    "Transição em etapas seguras",
+    "Mantém controle sem sufocar"
+  ],
+  "icon": "users",
+  "id": "management/delegation-succession-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "delegation-succession-planner",
+  "summary": "Ajuda a tirar a operação das suas costas com planos seguros de delegação e acompanhamento.",
+  "title": "Planejador de delegação e autonomia",
+  "tone": "violet",
+  "version": "1.0.0"
+}

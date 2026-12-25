@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Funciona em três ferramentas",
+    "Mostra o que atrasou",
+    "Tarefa clara, com dono"
+  ],
+  "icon": "clipboard-check",
+  "id": "integrations/task-board-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "task-board-assistant",
+  "summary": "Cria, organiza e cobra tarefas no quadro que sua equipe já usa.",
+  "title": "Assistente de Trello, ClickUp e Asana",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acolhe em duas linhas",
+    "Pede só o necessário",
+    "Encaminha com resumo"
+  ],
+  "icon": "contact",
+  "id": "support/first-contact-agent",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "first-contact-agent",
+  "summary": "Recebe o cliente, entende o pedido e passa tudo pronto para quem resolve.",
+  "title": "Atendente de primeiro contato",
+  "tone": "teal",
+  "version": "1.0.0"
+}

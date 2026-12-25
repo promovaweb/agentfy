@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tabela comparativa limpa",
+    "Foco nos critérios da vaga",
+    "Retornos respeitosos prontos"
+  ],
+  "icon": "user-search",
+  "id": "people/candidate-screening-helper",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "candidate-screening-helper",
+  "summary": "Organiza os candidatos por critérios objetivos da vaga e prepara retornos educados.",
+  "title": "Triador de candidatos por etapa",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Explora três caminhos de conceito",
+    "Briefing completo pronto para designer",
+    "Rascunho simples em SVG quando pedido"
+  ],
+  "icon": "pen-tool",
+  "id": "design/logo-brief-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "logo-brief-creator",
+  "summary": "Cria ideias, briefing detalhado para designer e rascunhos geométricos simples de logotipo em SVG.",
+  "title": "Planejador de logotipo",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Motivo claro para participar",
+    "Calendário de quatro semanas",
+    "Clientes que ajudam clientes"
+  ],
+  "icon": "users",
+  "id": "success/customer-community-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-community-builder",
+  "summary": "Planeja um grupo em que seus clientes se ajudam, com regras, temas e encontros.",
+  "title": "Criador de comunidade de clientes",
+  "tone": "teal",
+  "version": "1.0.0"
+}

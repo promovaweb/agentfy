@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Página escondida aparece",
+    "Ordem do que corrigir",
+    "Sem promessa de primeiro lugar"
+  ],
+  "icon": "search",
+  "id": "sites/technical-seo-reviewer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "technical-seo-reviewer",
+  "summary": "Confere se o Google consegue abrir, entender e mostrar cada página do seu site.",
+  "title": "Revisor técnico para o Google",
+  "tone": "green",
+  "version": "1.0.0"
+}

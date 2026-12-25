@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acompanha teto do MEI",
+    "Organiza faturamento mensal",
+    "Lembra prazos de guias"
+  ],
+  "icon": "clipboard-check",
+  "id": "finance/mei-simples-tax-prep",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "mei-simples-tax-prep",
+  "summary": "Reúne faturamento, notas e prazos do MEI ou Simples para você conferir com o contador.",
+  "title": "Preparador de MEI e Simples Nacional",
+  "tone": "orange",
+  "version": "1.0.0"
+}

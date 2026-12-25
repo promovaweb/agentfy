@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Versão computador e versão celular",
+    "Botão de ação bem visível",
+    "Entrega pronta em HTML/SVG"
+  ],
+  "icon": "megaphone",
+  "id": "design/web-banner-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "web-banner-designer",
+  "summary": "Cria banners de site e de anúncio em HTML ou SVG com texto legível no computador e no celular.",
+  "title": "Criador de banners",
+  "tone": "teal",
+  "version": "1.0.0"
+}

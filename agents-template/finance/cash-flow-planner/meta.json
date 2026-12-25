@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Projeção de 30, 60 e 90 dias",
+    "Alerta de dia com aperto",
+    "Separa previsto de confirmado"
+  ],
+  "icon": "wallet",
+  "id": "finance/cash-flow-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "cash-flow-planner",
+  "summary": "Projeta o caixa dos próximos dias e avisa antes do saldo ficar no vermelho.",
+  "title": "Controlador de fluxo de caixa",
+  "tone": "green",
+  "version": "1.0.0"
+}

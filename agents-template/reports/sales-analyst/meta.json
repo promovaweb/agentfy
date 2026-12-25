@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "O que sustenta a venda",
+    "O que está caindo",
+    "Conta que fecha"
+  ],
+  "icon": "bar-chart",
+  "id": "reports/sales-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "sales-analyst",
+  "summary": "Mostra o que mais vende, para quem, em que dia e o que está perdendo força.",
+  "title": "Analista de vendas",
+  "tone": "green",
+  "version": "1.0.0"
+}

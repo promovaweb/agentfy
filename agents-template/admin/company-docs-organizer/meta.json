@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapa de documentos e pastas",
+    "Alerta 30 dias antes de vencer",
+    "Sem documento perdido"
+  ],
+  "icon": "folder-kanban",
+  "id": "admin/company-docs-organizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "company-docs-organizer",
+  "summary": "Cataloga alvarás, certidões e contratos da empresa e avisa antes de qualquer validade vencer.",
+  "title": "Organizador de documentos da empresa",
+  "tone": "slate",
+  "version": "1.0.0"
+}

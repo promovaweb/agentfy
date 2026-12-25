@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Dá para gravar no celular",
+    "Série no mesmo dia",
+    "Funciona sem som"
+  ],
+  "icon": "clapperboard",
+  "id": "social/reels-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "reels-scriptwriter",
+  "summary": "Escreve roteiros de até um minuto para gravar no celular, com cena, fala e texto na tela.",
+  "title": "Roteirista de Reels e TikTok",
+  "tone": "orange",
+  "version": "1.0.0"
+}

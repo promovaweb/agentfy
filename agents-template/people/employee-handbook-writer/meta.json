@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tudo sobre o dia a dia",
+    "Linguagem acolhedora e clara",
+    "Marca conferência trabalhista"
+  ],
+  "icon": "notebook",
+  "id": "people/employee-handbook-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "employee-handbook-writer",
+  "summary": "Cria o manual do colaborador em linguagem acolhedora para quem entra e para toda a equipe.",
+  "title": "Redator de manual do colaborador",
+  "tone": "teal",
+  "version": "1.0.0"
+}

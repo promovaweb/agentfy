@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Meta e resultado juntos",
+    "Fala do que não deu certo",
+    "Próximo período combinado"
+  ],
+  "icon": "clipboard",
+  "id": "success/results-review-builder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "results-review-builder",
+  "summary": "Monta a apresentação de resultados para o cliente ver o que mudou com o seu trabalho.",
+  "title": "Preparador de reunião de resultados",
+  "tone": "slate",
+  "version": "1.0.0"
+}

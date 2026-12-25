@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo por canal",
+    "O que espera resposta",
+    "Recado só com aceite"
+  ],
+  "icon": "message",
+  "id": "integrations/slack-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "slack-assistant",
+  "summary": "Resume os canais do Slack, mostra o que espera por você e prepara recados.",
+  "title": "Assistente de Slack",
+  "tone": "violet",
+  "version": "1.0.0"
+}

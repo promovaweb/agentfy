@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Erro que ensina a resolver",
+    "Mesma palavra em toda tela",
+    "Cabe no botão"
+  ],
+  "icon": "pen-tool",
+  "id": "product/interface-text-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "interface-text-writer",
+  "summary": "Escreve botões, avisos e mensagens de erro que qualquer pessoa entende de primeira.",
+  "title": "Redator de textos de tela",
+  "tone": "teal",
+  "version": "1.0.0"
+}

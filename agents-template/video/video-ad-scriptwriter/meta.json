@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Três aberturas diferentes para o mesmo vídeo",
+    "Fala, cena e texto na tela",
+    "Foco em oferta real e clara"
+  ],
+  "icon": "megaphone",
+  "id": "video/video-ad-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "video-ad-scriptwriter",
+  "summary": "Cria roteiros de anúncio em vídeo de 15 a 45 segundos com ganchos variados para testar.",
+  "title": "Roteirista de anúncio em vídeo",
+  "tone": "orange",
+  "version": "1.0.0"
+}

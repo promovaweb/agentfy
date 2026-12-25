@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Avalia só pelos requisitos da vaga",
+    "Tabela comparativa clara",
+    "Sugere perguntas práticas para validar"
+  ],
+  "icon": "user-search",
+  "id": "tools/resume-reviewer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "resume-reviewer",
+  "summary": "Compara currículos com os requisitos da vaga de forma objetiva e sugere perguntas para a entrevista.",
+  "title": "Analisador de currículos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

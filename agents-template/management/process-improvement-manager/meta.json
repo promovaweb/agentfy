@@ -1,0 +1,17 @@
+{
+  "area": "management",
+  "author": "Promovaweb",
+  "highlights": [
+    "Encontra etapas desnecessárias",
+    "Reduz retrabalho e espera",
+    "Mostra antes e depois claro"
+  ],
+  "icon": "workflow",
+  "id": "management/process-improvement-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "process-improvement-manager",
+  "summary": "Encontra onde a rotina trava ou gera retrabalho e desenha um jeito mais simples de fazer.",
+  "title": "Otimizador de processos",
+  "tone": "orange",
+  "version": "1.0.0"
+}

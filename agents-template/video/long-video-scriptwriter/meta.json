@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Abertura que prende nos 30 segundos iniciais",
+    "Blocos com exemplos e transições",
+    "Indicações simples do que mostrar na tela"
+  ],
+  "icon": "file-text",
+  "id": "video/long-video-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "long-video-scriptwriter",
+  "summary": "Transforma uma ideia ou pauta em roteiro completo de vídeo longo pronto para gravar.",
+  "title": "Roteirista de vídeo longo",
+  "tone": "blue",
+  "version": "1.0.0"
+}

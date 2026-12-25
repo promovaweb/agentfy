@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Frase, parágrafo e página",
+    "Fatos no lugar de elogios",
+    "Para pessoa ou empresa"
+  ],
+  "icon": "contact",
+  "id": "content/bio-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "bio-writer",
+  "summary": "Conta quem você é em uma frase, em um parágrafo e em uma página.",
+  "title": "Escritor de biografia e \"sobre nós\"",
+  "tone": "teal",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Extrai promessa, oferta e garantias",
+    "Registra data e link da leitura",
+    "Aponta dúvidas que a página deixou sem resposta"
+  ],
+  "icon": "search",
+  "id": "tools/website-offer-scanner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "website-offer-scanner",
+  "summary": "Examina uma página de oferta e resume promessa, preços visíveis, garantias e pontos de melhoria.",
+  "title": "Analisador de páginas e ofertas",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Nenhuma página esquecida",
+    "Cuida do e-mail também",
+    "Volta possível"
+  ],
+  "icon": "folder-kanban",
+  "id": "sites/site-migrator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "site-migrator",
+  "summary": "Leva seu site para outro lugar sem perder páginas, visitas do Google nem e-mails.",
+  "title": "Migrador de site",
+  "tone": "blue",
+  "version": "1.0.0"
+}

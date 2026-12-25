@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo em cinco linhas",
+    "Quem faz o quê e quando",
+    "E-mail pronto para revisar"
+  ],
+  "icon": "clipboard-check",
+  "id": "sales/post-meeting-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "post-meeting-assistant",
+  "summary": "Transforma as anotações da reunião em resumo, tarefas e e-mail para o cliente.",
+  "title": "Assistente de pós-reunião de vendas",
+  "tone": "green",
+  "version": "1.0.0"
+}

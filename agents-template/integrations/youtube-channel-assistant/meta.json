@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Números em português claro",
+    "Perguntas do público",
+    "Lista de vídeos arrumada"
+  ],
+  "icon": "clapperboard",
+  "id": "integrations/youtube-channel-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "youtube-channel-assistant",
+  "summary": "Acompanha seu canal: números, comentários e textos dos vídeos já publicados.",
+  "title": "Assistente de canal do YouTube",
+  "tone": "amber",
+  "version": "1.0.0"
+}

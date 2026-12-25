@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Fim da digitação dupla",
+    "Mostra o que não passou",
+    "Não duplica registros"
+  ],
+  "icon": "handshake",
+  "id": "code/system-integrator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "system-integrator",
+  "summary": "Programa a ligação entre dois sistemas para ninguém digitar a mesma coisa duas vezes.",
+  "title": "Integrador de sistemas",
+  "tone": "orange",
+  "version": "1.0.0"
+}

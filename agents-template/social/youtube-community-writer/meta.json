@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Enquetes que dão conversa",
+    "Ouve os comentários",
+    "Ideias do próprio público"
+  ],
+  "icon": "clapperboard",
+  "id": "social/youtube-community-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "youtube-community-writer",
+  "summary": "Mantém seu canal ativo entre um vídeo e outro com enquetes, avisos e conversas.",
+  "title": "Redator da comunidade do YouTube",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "legal",
+  "author": "Promovaweb",
+  "highlights": [
+    "Versão unilateral ou mútua",
+    "Define o que é sigiloso",
+    "Aponta cláusulas para revisão"
+  ],
+  "icon": "shield-check",
+  "id": "legal/nda-drafter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "nda-drafter",
+  "summary": "Prepara o rascunho de acordo de confidencialidade (sigilo) para revisão do advogado.",
+  "title": "Rascunhador de acordo de sigilo",
+  "tone": "violet",
+  "version": "1.0.0"
+}

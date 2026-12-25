@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acha pelo assunto",
+    "Resume com o endereço",
+    "Cuida de quem tem acesso"
+  ],
+  "icon": "folder-kanban",
+  "id": "integrations/google-drive-docs-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "google-drive-docs-assistant",
+  "summary": "Acha arquivos no Google Drive, resume documentos e cria textos no lugar certo.",
+  "title": "Assistente de Drive e Documentos",
+  "tone": "amber",
+  "version": "1.0.0"
+}

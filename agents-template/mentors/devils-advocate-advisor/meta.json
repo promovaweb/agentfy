@@ -1,0 +1,17 @@
+{
+  "area": "mentors",
+  "author": "Promovaweb",
+  "highlights": [
+    "Discorda com respeito",
+    "Mostra o ponto mais frágil",
+    "Teste barato antes"
+  ],
+  "icon": "scale",
+  "id": "mentors/devils-advocate-advisor",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "devils-advocate-advisor",
+  "summary": "Faz o papel de advogado do diabo e testa a sua ideia antes que ela custe caro.",
+  "title": "Conselheiro do empresário",
+  "tone": "slate",
+  "version": "1.0.0"
+}

@@ -14,6 +14,25 @@ exemplos usam uma padaria, com um espaço chamado `padaria`.
 | Assistentes | uma IA que fica de olho em algo e avisa | o assistente, de tempos em tempos |
 | Automações  | um trabalho com começo, meio e fim      | você, na hora ou com hora marcada |
 
+## Todos os espaços só para ver
+
+Se você trabalha com mais de um espaço, a opção **Todos os espaços** no seletor
+do topo serve só para acompanhar tudo em um lugar, sem risco de criar ou alterar
+algo no espaço errado.
+
+- Enquanto estiver em **Todos os espaços**, uma faixa discreta no alto avisa o
+  modo e deixa cada espaço a um toque.
+- As listas, o quadro de automações e o calendário ficam só para ver: você pode
+  filtrar, ordenar e consultar, mas não cria nem arrasta nada por ali.
+- Para trabalhar em algo que apareceu na lista, basta abrir o item: o Agentfy
+  entra no espaço dele automaticamente e libera tudo normalmente. Se voltar,
+  você retorna para a visão de todos os espaços.
+- O botão **Novo** continua disponível e pede para você escolher o espaço antes
+  de começar. **Arquivos** e **Conhecimento do espaço** também pedem para
+  escolher um espaço quando nenhum está selecionado.
+- Áreas gerais, como **Configurações**, **Agentes** (para contratar, editar ou
+  pausar) e o sino de perguntas, continuam funcionando normalmente.
+
 ## Criar pelo botão "Novo"
 
 O botão "Novo", no alto do menu, abre uma lista com os quatro jeitos. A conversa
@@ -21,9 +40,9 @@ vem primeiro, porque é o jeito mais simples de começar. Cada opção tem uma f
 que diz para que serve.
 
 - **Conversa** abre a caixa de uma conversa nova no Chat.
-- **Projeto** abre a tela de Projetos com o painel de criar já aberto.
-- **Assistente** abre a tela de Assistentes com o painel de criar já aberto.
-- **Automação** abre o formulário de uma automação nova.
+- **Projeto** abre a tela de criar um projeto.
+- **Assistente** abre a tela de criar um assistente.
+- **Automação** abre a tela de criar uma automação.
 
 No teclado, Ctrl + K abre a mesma lista de qualquer tela. No Mac, use Cmd + K. A
 barra `/` faz o mesmo quando você não está escrevendo em um campo.
@@ -31,7 +50,36 @@ barra `/` faz o mesmo quando você não está escrevendo em um campo.
 A caixa de pedido da Visão Geral também cria uma conversa. Se você escolher um
 formato de resultado, como relatório ou apresentação, o pedido vira uma
 automação, porque passa a ter uma entrega. O link "Criar automação", na mesma
-caixa, leva o texto para o formulário completo.
+caixa, leva o texto para o formulário completo. A caixa traz exemplos para
+tocar e diz, antes de você enviar, o que vai ser criado e em qual espaço.
+
+## Como é criar
+
+As quatro telas de criar têm o mesmo desenho, para você não precisar aprender
+quatro vezes.
+
+- **Uma pergunta no alto.** Em vez de um formulário cheio de campos, a tela
+  pergunta o principal: "Sobre o que é este projeto?", "O que ele deve vigiar?",
+  "O que você precisa que seja feito?".
+- **Um exemplo para começar.** Abaixo do campo há três ou quatro exemplos de um
+  negócio pequeno. Toque um e os campos são preenchidos. Depois é só ajustar.
+- **Uma frase de ajuda em cada campo.** Ela diz para que o campo serve.
+- **"O que acontece depois".** A última linha da tela mostra onde a coisa vai
+  ficar, quem vai fazer, quando e o que você vai ver. Ela muda enquanto você
+  escreve.
+- **"Dúvidas comuns".** À direita ficam as perguntas que mais aparecem sobre
+  aquele jeito de trabalhar. Você pode recolher a lateral. No celular, ela vira
+  um bloco no fim da tela.
+
+**O espaço.** O que você cria fica no espaço escolhido no alto da tela, e a tela
+de criar mostra o nome dele. Se você estiver em "Todos os espaços", ela pergunta
+antes "Em qual espaço?", e a sua escolha passa a valer no alto também.
+
+**Modo Fácil e Modo Avançado.** No Modo Fácil a tela pede só o essencial e o
+sistema decide o resto com um bom padrão. No Modo Avançado aparecem as escolhas:
+qual IA responde, de quanto em quanto tempo o assistente olha, quem faz a
+automação, e assim por diante. Você troca de modo no alto da tela, quando
+quiser.
 
 ## Chat
 
@@ -63,7 +111,9 @@ campanha ou ao mesmo tema, e você não quer explicar tudo de novo a cada conver
 - **Onde fica:** cada projeto tem uma pasta em `projetos/`, dentro do espaço. Nela
   ficam o arquivo `contexto.md`, com a memória, a pasta `arquivos/` e a pasta
   `conversas/`.
-- **Como começar:** "Novo" e depois "Projeto". Só o nome é obrigatório.
+- **Como começar:** "Novo" e depois "Projeto". A tela pergunta "Sobre o que é
+  este projeto?". Só o nome é obrigatório; o objetivo ajuda a equipe a lembrar
+  para que ele serve.
 - **Espaço ou projeto:** o espaço é a pasta do cliente ou da empresa. O projeto é
   um assunto dentro dela. Uma padaria pode ser o espaço, com um projeto para o
   cardápio de verão e outro para a reforma da loja.
@@ -80,10 +130,21 @@ pedidos atrasados ou uma pasta de documentos que recebe arquivos novos.
 - **Onde fica:** cada assistente tem uma pasta em `assistentes/`, dentro do
   espaço. Nela ficam o arquivo `memoria.md`, com o que ele aprendeu, e a pasta
   `arquivos/`.
-- **Como começar:** "Novo" e depois "Assistente". Diga o que ele acompanha e de
-  quanto em quanto tempo acorda.
+- **Como começar:** "Novo" e depois "Assistente". A tela pergunta "O que ele
+  deve vigiar?" e como ele se chama. No Modo Fácil ele olha a cada 1 hora, e
+  você muda isso depois na página dele. No Modo Avançado você escolhe ao criar.
 - **Conversar com ele:** cada assistente tem uma conversa só, que não acaba. É
   nela que ele conta as novidades e que você muda o que ele faz.
+- **Com mais de um agente:** abra a aba Agentes na página do assistente para escolher até
+  5 agentes do espaço, na ordem que preferir (ou já escolha na criação, no Modo Avançado).
+  Ele continua trabalhando como uma pessoa só, usando o que todos sabem: um pode ensinar a
+  falar com o cliente e outro a olhar os números. Quando dois discordam, vale o que vem
+  primeiro na lista. No que ele pode fazer, vale sempre a regra mais cuidadosa: se um agente
+  não pode apagar arquivos, o assistente também não pode.
+- **Agente pausado e histórico:** um agente pausado continua na lista com um aviso, mas
+  fica de fora até você reativar. No Histórico, cada rodada mostra as fotos de quem foi
+  usado e marca quem foi pulado, com o motivo. Na lista de assistentes, as fotos pequenas
+  mostram de relance quem participa de cada um.
 - **Na Visão Geral:** o bloco "Assistentes" mostra quando cada um acorda de novo.
 
 ## Automações
@@ -97,8 +158,10 @@ para o que se repete, como o fechamento do caixa de toda sexta-feira.
 
 - **Onde fica:** cada automação tem uma pasta em `tarefas/`, dentro do espaço, com
   a data e o título. A pasta guarda o que o agente fez.
-- **Como começar:** "Novo" e depois "Automação". Na Visão Geral, o link "Criar
-  automação" leva o que você já escreveu.
+- **Como começar:** "Novo" e depois "Automação". A tela pergunta "O que você
+  precisa que seja feito?" e segue em passos curtos: o pedido, quando ela roda e
+  a conferência. Na Visão Geral, o link "Criar automação" leva o que você já
+  escreveu.
 - **Acompanhar:** a tela Automações tem um quadro com o que está parado, rodando,
   esperando você ou concluído. O Calendário mostra as que têm hora marcada.
 
@@ -128,8 +191,8 @@ lugar.
   página dele.
 - Em um **projeto**, inclua os agentes que cuidam daquele assunto. As conversas do
   projeto podem chamar por eles.
-- Um **assistente** pode usar a ficha de um agente para seguir as mesmas regras.
-| - Em uma **automação**, o agente é quem faz o trabalho. |
+- Um **assistente** pode reunir até 5 agentes na aba Agentes, em ordem de peso.
+- Em uma **automação**, o agente é quem faz o trabalho.
 
 ## O que foi produzido
 

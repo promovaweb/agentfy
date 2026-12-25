@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Título legível até em miniatura",
+    "Entrega maquete em HTML/SVG",
+    "Inclui pedido de foto ou ilustração de fundo"
+  ],
+  "icon": "book-open",
+  "id": "design/ebook-cover-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "ebook-cover-designer",
+  "summary": "Projeta capas de e-book com conceito visual, pedido de imagem e maquete pronta em HTML ou SVG.",
+  "title": "Designer de capa de e-book",
+  "tone": "rose",
+  "version": "1.0.0"
+}

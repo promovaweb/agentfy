@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Texto tela por tela",
+    "Sugere cada imagem",
+    "Legenda junto"
+  ],
+  "icon": "sparkles",
+  "id": "social/carousel-writer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "carousel-writer",
+  "summary": "Transforma um assunto em slides para Instagram, com texto, imagem sugerida e legenda.",
+  "title": "Criador de carrossel para Instagram",
+  "tone": "rose",
+  "version": "1.0.0"
+}

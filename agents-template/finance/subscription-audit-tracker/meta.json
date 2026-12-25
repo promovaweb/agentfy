@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mapa de cobranças recorrentes",
+    "Alerta antes da renovação",
+    "Mostra custo anual real"
+  ],
+  "icon": "clipboard",
+  "id": "finance/subscription-audit-tracker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "subscription-audit-tracker",
+  "summary": "Encontra assinaturas esquecidas, gastos fixos duplicados e avisa datas de renovação.",
+  "title": "Controlador de assinaturas e gastos fixos",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cinco perguntas que puxam histórias reais",
+    "Guia simples de luz e enquadramento no celular",
+    "Mensagem educada para pedir o vídeo"
+  ],
+  "icon": "quote",
+  "id": "video/testimonial-video-guide",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "testimonial-video-guide",
+  "summary": "Cria roteiro de perguntas e guia fácil para gravar depoimentos de clientes no celular.",
+  "title": "Guia de vídeo de depoimento",
+  "tone": "rose",
+  "version": "1.0.0"
+}

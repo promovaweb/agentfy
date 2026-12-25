@@ -1,0 +1,17 @@
+{
+  "area": "success",
+  "author": "Promovaweb",
+  "highlights": [
+    "Entende antes de oferecer",
+    "Saída digna para o cliente",
+    "Motivos que se repetem"
+  ],
+  "icon": "life-buoy",
+  "id": "success/churn-prevention",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "churn-prevention",
+  "summary": "Prepara a conversa com o cliente que quer sair e ajuda a entender o motivo.",
+  "title": "Prevenção de cancelamento",
+  "tone": "orange",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "product",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas que não induzem",
+    "Ouve o que já aconteceu",
+    "Frases dos próprios clientes"
+  ],
+  "icon": "mic",
+  "id": "product/problem-discoverer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "problem-discoverer",
+  "summary": "Prepara conversas com clientes e mostra qual problema vale a pena resolver.",
+  "title": "Descobridor de problemas do cliente",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "integrations",
+  "author": "Promovaweb",
+  "highlights": [
+    "Rascunho e teste antes",
+    "Confere quem recebe",
+    "Resultado sem enrolação"
+  ],
+  "icon": "mail",
+  "id": "integrations/mailchimp-campaign-assistant",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "mailchimp-campaign-assistant",
+  "summary": "Monta a campanha de e-mail em rascunho, confere a lista e envia só com seu aceite.",
+  "title": "Assistente de Mailchimp",
+  "tone": "teal",
+  "version": "1.0.0"
+}

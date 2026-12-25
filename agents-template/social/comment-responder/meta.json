@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Urgentes primeiro",
+    "Respostas sem cara de robô",
+    "Aponta dúvidas repetidas"
+  ],
+  "icon": "message",
+  "id": "social/comment-responder",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "comment-responder",
+  "summary": "Separa os comentários por urgência e escreve uma resposta própria para cada um.",
+  "title": "Respondedor de comentários e mensagens",
+  "tone": "green",
+  "version": "1.0.0"
+}

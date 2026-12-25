@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma tarefa, um programa",
+    "Mostra antes de mudar",
+    "Guarda cópia do original"
+  ],
+  "icon": "sparkles",
+  "id": "code/script-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "script-programmer",
+  "summary": "Cria um programinha que faz em segundos aquela tarefa repetida do computador.",
+  "title": "Criador de pequenos programas",
+  "tone": "amber",
+  "version": "1.0.0"
+}

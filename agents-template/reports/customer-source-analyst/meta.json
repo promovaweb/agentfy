@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Cliente, não curtida",
+    "Inclui a indicação",
+    "Mostra o que não dá para saber"
+  ],
+  "icon": "compass",
+  "id": "reports/customer-source-analyst",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "customer-source-analyst",
+  "summary": "Descobre de onde vêm os clientes que compram e quanto custa trazer cada um.",
+  "title": "Analista de origem dos clientes",
+  "tone": "violet",
+  "version": "1.0.0"
+}

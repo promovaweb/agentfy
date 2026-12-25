@@ -1,0 +1,17 @@
+{
+  "area": "tools",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista exata do que mudou trecho a trecho",
+    "Destaca alterações em números, prazos e regras",
+    "Resumo rápido antes da tabela completa"
+  ],
+  "icon": "clipboard-check",
+  "id": "tools/document-diff-checker",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "document-diff-checker",
+  "summary": "Mostra lado a lado o que entrou, saiu ou mudou entre duas versões de um documento.",
+  "title": "Comparador de versões de documento",
+  "tone": "orange",
+  "version": "1.0.0"
+}

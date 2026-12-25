@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Minuto a minuto",
+    "Perguntas de reserva",
+    "Convite e lembretes"
+  ],
+  "icon": "mic",
+  "id": "content/webinar-scriptwriter",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "webinar-scriptwriter",
+  "summary": "Monta sua aula ao vivo minuto a minuto, com falas, exemplos e convite final.",
+  "title": "Roteirista de webinar",
+  "tone": "teal",
+  "version": "1.0.0"
+}

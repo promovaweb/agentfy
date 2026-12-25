@@ -1,0 +1,17 @@
+{
+  "area": "code",
+  "author": "Promovaweb",
+  "highlights": [
+    "Rápido e enxuto",
+    "Um arquivo para instalar",
+    "Aguenta uso contínuo"
+  ],
+  "icon": "gauge",
+  "id": "code/go-programmer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "go-programmer",
+  "summary": "Cria programas rápidos e serviços que ficam ligados o dia inteiro, feitos em Go.",
+  "title": "Programador Go",
+  "tone": "teal",
+  "version": "1.0.0"
+}

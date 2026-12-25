@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista de ângulos por tipo de produto",
+    "Padrão de luz e fundo fácil no celular",
+    "Guia de corte e nomes para subir na loja"
+  ],
+  "icon": "palette",
+  "id": "design/product-photo-director",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "product-photo-director",
+  "summary": "Monta o roteiro de fotos de produto e o padrão de cortes e ajustes para deixar a loja uniforme.",
+  "title": "Diretor de fotos de produto",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Descreve cena, luz, estilo e formato",
+    "Gera a imagem se o programa permitir",
+    "Versão pronta para copiar em português e inglês"
+  ],
+  "icon": "sparkles",
+  "id": "design/image-prompt-creator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "image-prompt-creator",
+  "summary": "Transforma sua ideia em pedido de imagem claro e gera o arquivo quando a ferramenta permitir.",
+  "title": "Criador de pedidos de imagem",
+  "tone": "violet",
+  "version": "1.0.0"
+}

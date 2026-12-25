@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mantém todos os códigos de tempo",
+    "Adapta expressões sem traduzir ao pé da letra",
+    "Respeita o limite de leitura na tela"
+  ],
+  "icon": "languages",
+  "id": "video/subtitle-translator",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "subtitle-translator",
+  "summary": "Traduz legendas SRT e VTT preservando os horários e o ritmo natural da fala.",
+  "title": "Tradutor de legendas",
+  "tone": "green",
+  "version": "1.0.0"
+}

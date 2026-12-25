@@ -1,0 +1,17 @@
+{
+  "area": "design",
+  "author": "Promovaweb",
+  "highlights": [
+    "Hierarquia visual limpa por blocos",
+    "Entrega arquivo HTML/SVG pronto para exportar",
+    "Texto curto fácil de escanear"
+  ],
+  "icon": "workflow",
+  "id": "design/infographic-designer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "infographic-designer",
+  "summary": "Transforma informações complexas em infográficos fáceis de ler em HTML ou SVG.",
+  "title": "Criador de infográficos",
+  "tone": "teal",
+  "version": "1.0.0"
+}

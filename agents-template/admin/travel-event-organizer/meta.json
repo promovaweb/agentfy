@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Roteiro hora a hora",
+    "Checklist de mala e estande",
+    "Orçamento estimado claro"
+  ],
+  "icon": "compass",
+  "id": "admin/travel-event-organizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "travel-event-organizer",
+  "summary": "Monta o roteiro, a lista de itens e o orçamento de viagens de trabalho e eventos.",
+  "title": "Organizador de viagens e eventos",
+  "tone": "teal",
+  "version": "1.0.0"
+}

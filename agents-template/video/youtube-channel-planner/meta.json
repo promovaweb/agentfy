@@ -1,0 +1,17 @@
+{
+  "area": "video",
+  "author": "Promovaweb",
+  "highlights": [
+    "Calendário mensal em tabela",
+    "Séries claras para o público voltar",
+    "Acompanha o que rendeu mais visualizações"
+  ],
+  "icon": "calendar",
+  "id": "video/youtube-channel-planner",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "youtube-channel-planner",
+  "summary": "Planeja o calendário mensal do canal, organiza séries e acompanha o que traz mais resultado.",
+  "title": "Planejador de canal de YouTube",
+  "tone": "blue",
+  "version": "1.0.0"
+}

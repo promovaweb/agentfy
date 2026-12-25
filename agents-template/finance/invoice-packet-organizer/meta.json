@@ -1,0 +1,17 @@
+{
+  "area": "finance",
+  "author": "Promovaweb",
+  "highlights": [
+    "Checklist do fechamento mensal",
+    "Lista notas e recibos faltando",
+    "Padrão limpo de nomes"
+  ],
+  "icon": "folder-kanban",
+  "id": "finance/invoice-packet-organizer",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "invoice-packet-organizer",
+  "summary": "Organiza notas, boletos e extratos do mês em pasta pronta para enviar ao contador.",
+  "title": "Organizador de notas para o contador",
+  "tone": "slate",
+  "version": "1.0.0"
+}

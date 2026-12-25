@@ -1,0 +1,17 @@
+{
+  "area": "social",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo do dia",
+    "Regras e boas-vindas",
+    "Avisos com jeito"
+  ],
+  "icon": "users",
+  "id": "social/whatsapp-group-manager",
+  "minAgentfyVersion": "0.13.0",
+  "slug": "whatsapp-group-manager",
+  "summary": "Escreve regras, avisos e enquetes do grupo e resume o que foi conversado no dia.",
+  "title": "Gestor de grupos de WhatsApp",
+  "tone": "green",
+  "version": "1.0.0"
+}
