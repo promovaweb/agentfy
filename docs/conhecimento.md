@@ -268,9 +268,11 @@ agentfy knowledge suggest set --space <id> --target-type chat --target-id <chat-
 ## Na interface web
 
 - **Menu Conhecimento (`/knowledge`) com abas (`?tab=`)**: largura total com as
-  abas **Itens**, **Perguntar** e, no Modo Avançado para dono e administrador,
-  **Gerenciar o acervo**. A busca do alto usa a busca local (sem exigir acento) e
-  mostra o trecho encontrado abaixo do item.
+  abas **Itens** e **Perguntar**, além de links **Abrir o Acervo** que levam ao
+  gerenciador dedicado em **`/acervo`** (para dono e administrador). Endereços
+  antigos `/knowledge?tab=manage` redirecionam automaticamente para `/acervo`. A
+  busca do alto usa a busca local (sem exigir acento) e mostra o trecho encontrado
+  abaixo do item.
 - **Lista e marcas**: lista simples com título, resumo em uma linha, etiquetas,
   origem, data, selo **Tem material original**, marca neutra **Arquivo enviado**
   (com a ação **Organizar este item** para abrir o editor nas partes padrão) e,

@@ -3,6 +3,29 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.15.0] - 2026-12-25
+
+O Acervo agora tem uma página só dele, para você ver e cuidar de tudo o que
+está guardado no Google.
+
+### Novidades
+
+- **Página Acervo no menu.** Fica logo depois de Conhecimento. Dono e
+  administrador veem a chave, os repositórios e os documentos no mesmo lugar.
+- **Lista para muitos arquivos.** Busca, filtros, ordenação, colunas que você
+  escolhe, seleção de vários de uma vez e "Baixar a lista".
+- **Tudo sobre cada documento.** Um clique na linha mostra de onde veio, quem
+  enviou, o identificador no Google e todos os metadados, com botão de copiar.
+- **Chave do Google em destaque.** Na primeira vez, a página abre no campo da
+  chave, com os três passos para conseguir uma.
+- **Envio com fila.** Arraste vários arquivos e acompanhe o andamento no canto
+  da tela.
+
+### Mudanças
+
+- A aba "Gerenciar o acervo" saiu de Conhecimento. O endereço antigo leva à
+  página nova.
+
 ## [0.14.0] - 2026-12-25
 
 Esta versão cuida do que a IA sabe sobre a sua empresa: você conta uma vez,

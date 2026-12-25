@@ -164,32 +164,61 @@ tudo de lá, apague o repositório antes de remover a chave.
 
 ## Na interface web
 
-O Acervo vive dentro da página **Conhecimento** (`/knowledge`), organizado em abas
-no alto (`?tab=`):
+O Acervo tem página própria em **`/acervo`** (e **`/acervo/<id-do-espaco>`**), com
+o item **Acervo** no menu lateral no grupo **O que foi produzido**, logo depois de
+**Conhecimento**, visível nos dois modos (Fácil e Avançado) para dono e
+administrador. Quem tem papel de membro não vê o item no menu e recebe aviso de
+acesso restrito ao abrir o endereço diretamente.
 
-- **Itens (`?tab=items`)**: lista os itens do espaço com busca local por conteúdo e
-  trecho encontrado. Quando o Acervo do espaço está ligado, cada item exibe o estado
-  com ícone e palavra (`No acervo`, `Enviando`, `Na fila`, `Falhou`, `Desatualizado`
-  ou `Não enviar`) e oferece **Enviar ao acervo**, **Enviar de novo**, **Não enviar**
-  e **Tirar do acervo**. Ao apagar um item que está no Acervo, a confirmação traz
-  marcada a opção **Apagar também do acervo** (desmarcar é escolha consciente).
-- **Perguntar (`?tab=ask`)**: caixa grande com três exemplos clicáveis tirados dos
-  títulos dos itens, resposta com trechos e links para abrir cada item, e histórico
-  das últimas perguntas. Funciona mesmo sem Acervo (pela busca local), com uma linha
-  discreta convidando dono e administrador a **Ligar o Acervo** num passo a passo em
-  linguagem comum (aviso de privacidade do servidor, campo de senha com link "Onde
-  consigo a chave?" e interruptor **Manter o Conhecimento deste espaço no Acervo**).
-- **Gerenciar o acervo (`?tab=manage`, Modo Avançado para dono e administrador)**:
-  mostra a chave em uso (sem exibir o valor) com troca e remoção, todos os
-  repositórios da conta (do Agentfy e **De fora**) com **Identificador no Google**
-  copiável, os documentos de cada repositório com origem, estado, tamanho, data e
-  metadados, ações de reenviar, apagar documento, **Conferir com o Google** com
-  resumo de divergências, adotar ou ignorar o que é de fora, apagar repositório
-  digitando o nome exato, e o registro de uso com perguntas, quem perguntou e custo
-  estimado. Tudo atualiza ao vivo por `acervo.changed`.
-- **Envio manual fora do Conhecimento**: quando o espaço tem Acervo ligado, a ação
-  **Enviar ao acervo** também aparece em **Arquivos**, em **Mídias** do tipo
-  documento e no visualizador de **Artefatos**.
+No alto da página, a faixa de estado mostra em uma linha só a situação da chave,
+se o Acervo do espaço está ligado, quantos documentos existem, quanto espaço
+ocupam, quando foi a última conferência e alertas clicáveis quando há arquivos com
+falha ou desatualizados, junto dos botões **Enviar arquivos**, **Conferir com o
+Google** e **Ajuda** (que abre as dúvidas comuns num painel lateral).
+
+A página é dividida em três abas (`?tab=`):
+
+- **Documentos (`?tab=documents`, abre aqui quando há chave)**: funciona como um
+  gerenciador de arquivos em largura total. Com dois ou mais repositórios (ou com
+  repositórios **De fora**), a coluna esquerda lista todos os repositórios da conta
+  destacando o nome do espaço, com ações para ver detalhes, adotar, ignorar e
+  apagar; com apenas um repositório e nada de fora, a coluna esquerda se oculta e a
+  tabela ocupa toda a largura. No centro, a lista densa traz linha de resumo do
+  repositório escolhido com **Identificador no Google** copiável, faixa clicável do
+  resultado de **Conferir com o Google**, busca pelo nome, filtros em linha por
+  origem e estado com contagem, ordenação por coluna, **Mostrar colunas** (incluindo
+  cada metadado personalizado), **Baixar a lista** em CSV com todos os metadados,
+  seleção em lote com progresso e confirmações proporcionais para apagar, paginação
+  e envio por arrastar e soltar com fila visível numa bandeja fixa no canto
+  inferior (que segue aberta ao trocar de aba). Clicar numa linha abre o painel da
+  direita com todos os metadados nos dois modos (primeiro os dados locais, depois
+  os dados no Google e por fim todos os metadados personalizados), cada valor
+  copiável e botão **Copiar tudo**, além do link para o documento companheiro quando
+  um item de Conhecimento tem conteúdo principal e original.
+- **Perguntas (`?tab=questions`)**: traz a caixa **Perguntar ao acervo** no alto e,
+  abaixo, o histórico pesquisável e paginado de quem perguntou o quê, quando,
+  quantas fontes e o custo estimado. Clicar numa linha abre à direita o detalhe com
+  a resposta e as fontes clicáveis que levam direto ao documento na aba
+  **Documentos**.
+- **Configuração (`?tab=settings`, abre aqui na primeira vez sem chave)**: reúne em
+  blocos separados **Chave do Google** (estado, origem da chave, campo de senha que
+  nunca revela o valor, guardar/trocar, **Testar chave**, **Remover chave** com
+  confirmação e os três passos de "Onde consigo a chave?"), **Acervo deste espaço**
+  (ligar/desligar, aviso de privacidade com aceite, **Manter o Conhecimento deste
+  espaço no Acervo**, modelo e limite diário), **Quanto ocupa** (com a nota de que o
+  Google conta perto de três vezes o tamanho original) e **Todos os espaços**. Sem
+  chave, exibe uma prévia apagada da tabela indicando que os arquivos aparecerão ali
+  assim que a chave for guardada.
+
+Na página **Conhecimento** (`/knowledge`), continuam as abas **Itens** (com estado
+no Acervo e ações por item quando ligado, além da opção pré-marcada **Apagar
+também do acervo**) e **Perguntar** (que funciona com ou sem Acervo). Links
+**Abrir o Acervo** levam diretamente a `/acervo`, e endereços antigos
+`/knowledge?tab=manage` redirecionam automaticamente para `/acervo`. Em
+**Configurações › Credenciais** (`/admin/credentials`), uma linha **Chave do Google
+(Acervo)** também aponta para `/acervo`. Quando o espaço tem Acervo ligado, a ação
+**Enviar ao acervo** segue disponível em **Arquivos**, em **Mídias** do tipo
+documento e no visualizador de **Artefatos**.
 
 ## Quando algo dá errado
 
