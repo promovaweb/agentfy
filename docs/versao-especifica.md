@@ -11,9 +11,9 @@ Se você acabou de atualizar e quer só desfazer, não precisa baixar nada: use
 
 ## Escolher a versão
 
-A página de [releases](https://github.com/promovaweb/agentfy-core/releases) lista as
+A página de [releases](https://github.com/promovaweb/agentfy/releases) lista as
 versões com os arquivos de cada uma. O
-[CHANGELOG](https://github.com/promovaweb/agentfy-core/blob/main/CHANGELOG.md) conta o
+[CHANGELOG](https://github.com/promovaweb/agentfy/blob/main/CHANGELOG.md) conta o
 que mudou. Para saber qual está instalada, rode `agentfy --version`.
 
 ## Antes de voltar a uma versão mais antiga
@@ -44,7 +44,7 @@ dos dados de agora antes de começar.
    ```bash
    VERSAO="<versão>"
    ARQUIVO="agentfy-linux-amd64"
-   BASE="https://github.com/promovaweb/agentfy-core/releases/download/v${VERSAO}"
+   BASE="https://github.com/promovaweb/agentfy/releases/download/v${VERSAO}"
 
    curl -fLO "${BASE}/${ARQUIVO}"
    curl -fLO "${BASE}/SHA256SUMS"

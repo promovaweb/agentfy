@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Confere no navegador",
+    "Celular e computador",
+    "Acabamento caprichado"
+  ],
+  "icon": "palette",
+  "id": "sites/designer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "designer",
+  "summary": "Ajusta cores, espaçamentos e leitura no computador e no celular.",
+  "title": "Designer de páginas",
+  "tone": "orange",
+  "version": "1.0.0"
+}

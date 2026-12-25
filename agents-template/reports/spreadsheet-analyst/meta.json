@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Acha erros e repetições",
+    "Cruza duas planilhas",
+    "Original preservado em cópia"
+  ],
+  "icon": "table",
+  "id": "reports/spreadsheet-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "spreadsheet-analyst",
+  "summary": "Deixa planilhas limpas, confere as contas e cruza informações.",
+  "title": "Analista de planilhas",
+  "tone": "green",
+  "version": "1.0.0"
+}

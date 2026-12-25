@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Calendário dia a dia",
+    "Lista de peças",
+    "Responsável em cada item"
+  ],
+  "icon": "calendar",
+  "id": "marketing/campaign-planner",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "campaign-planner",
+  "summary": "Organiza a campanha inteira em um plano com datas, peças e responsáveis.",
+  "title": "Planejador de campanhas",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Perguntas e respostas",
+    "Passo a passo numerado",
+    "Palavras do cliente"
+  ],
+  "icon": "life-buoy",
+  "id": "support/help-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "help-writer",
+  "summary": "Transforma dúvidas repetidas em respostas claras e passo a passos fáceis de seguir.",
+  "title": "Redator da central de ajuda",
+  "tone": "teal",
+  "version": "1.0.0"
+}

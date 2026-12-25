@@ -1,0 +1,15 @@
+{
+  "id": "cards",
+  "title": "Galeria de cartões",
+  "description": "Coleção de itens com busca instantânea e filtros por etiquetas.",
+  "icon": "layout-grid",
+  "category": "see",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "lists.js"
+  ]
+}

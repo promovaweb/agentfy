@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Sumário antes de escrever",
+    "Um capítulo por arquivo",
+    "Avisa o que falta de conteúdo"
+  ],
+  "icon": "book-open",
+  "id": "content/ebook-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "ebook-writer",
+  "summary": "Transforma um assunto em e-book: sumário aprovado e capítulos escritos um a um.",
+  "title": "Escritor de e-book",
+  "tone": "amber",
+  "version": "1.0.0"
+}

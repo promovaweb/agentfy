@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Desenho antes de montar",
+    "Teste com dados falsos",
+    "Pergunta antes de ligar"
+  ],
+  "icon": "workflow",
+  "id": "sites/automation-builder",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "automation-builder",
+  "summary": "Desenha, monta e testa automações para a equipe parar de repetir trabalho.",
+  "title": "Automatizador de processos",
+  "tone": "teal",
+  "version": "1.0.0"
+}

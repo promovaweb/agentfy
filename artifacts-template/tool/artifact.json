@@ -1,0 +1,14 @@
+{
+  "id": "tool",
+  "title": "Página interativa",
+  "description": "Simulador ou calculadora com valores de exemplo e resultado atualizado na hora.",
+  "icon": "calculator",
+  "category": "check",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js"
+  ]
+}

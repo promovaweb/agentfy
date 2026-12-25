@@ -1,0 +1,15 @@
+{
+  "id": "email",
+  "title": "Prévia de e-mail",
+  "description": "Cabeçalho de caixa de entrada e corpo do e-mail em computador e celular.",
+  "icon": "mail",
+  "category": "show",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "screens.js"
+  ]
+}

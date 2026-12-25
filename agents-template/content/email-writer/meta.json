@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Assunto e texto prontos",
+    "Sequências com intervalo",
+    "Você confere e envia"
+  ],
+  "icon": "mail",
+  "id": "content/email-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "email-writer",
+  "summary": "Escreve e-mails claros, um por um ou em sequência, prontos para você conferir e enviar.",
+  "title": "Redator de e-mails",
+  "tone": "teal",
+  "version": "1.0.0"
+}

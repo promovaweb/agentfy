@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tom descontraído",
+    "Três opções por post",
+    "Aprovação antes de publicar"
+  ],
+  "icon": "megaphone",
+  "id": "content/social",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "social",
+  "summary": "Cria posts no tom da marca prontos para aprovar e agendar.",
+  "title": "Social media",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Só altera texto",
+    "Lista o que mudou",
+    "Nunca muda preços ou datas"
+  ],
+  "icon": "check-check",
+  "id": "content/reviewer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "reviewer",
+  "summary": "Deixa o texto redondo sem mudar fatos, preços nem datas.",
+  "title": "Revisor de texto",
+  "tone": "violet",
+  "version": "1.0.0"
+}

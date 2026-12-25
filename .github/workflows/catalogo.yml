@@ -1,0 +1,57 @@
+name: Validar catalogo
+
+on:
+  pull_request:
+    paths:
+      - "agents-template/**"
+      - "artifacts-template/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validar pastas alteradas do catalogo
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo do pull request
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Baixar binario mais recente do Agentfy
+        run: |
+          curl -fsSL "https://github.com/promovaweb/agentfy/releases/latest/download/agentfy-linux-amd64" -o /tmp/agentfy
+          chmod +x /tmp/agentfy
+          /tmp/agentfy version
+
+      - name: Identificar e validar pastas alteradas
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            CHANGED=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- agents-template artifacts-template)
+          else
+            CHANGED=$(find agents-template artifacts-template -type f ! -name 'index.json')
+          fi
+
+          FOLDERS=$(printf '%s\n' "$CHANGED" | awk -F/ '
+            $1 == "agents-template" && NF >= 4 { print $1 "/" $2 "/" $3 }
+            $1 == "artifacts-template" && NF >= 3 { print $1 "/" $2 }
+          ' | sort -u)
+
+          if [ -z "$FOLDERS" ]; then
+            echo "Nenhuma pasta de agente ou de tipo de artefato alterada."
+            exit 0
+          fi
+
+          FAIL=0
+          while IFS= read -r folder; do
+            [ -d "$folder" ] || continue
+            echo "::group::Validando $folder"
+            if ! /tmp/agentfy catalog validate "$folder"; then
+              FAIL=1
+            fi
+            echo "::endgroup::"
+          done <<< "$FOLDERS"
+
+          exit "$FAIL"

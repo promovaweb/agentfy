@@ -1,0 +1,15 @@
+{
+  "id": "social",
+  "title": "Prévia de compartilhamento",
+  "description": "Como um link aparece no WhatsApp, LinkedIn, Facebook e X.",
+  "icon": "share-2",
+  "category": "show",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "social.js"
+  ]
+}

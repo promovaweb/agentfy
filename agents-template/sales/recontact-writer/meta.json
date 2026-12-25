@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mensagem por situação",
+    "Curta e sem pressão",
+    "Você confere e envia"
+  ],
+  "icon": "mail",
+  "id": "sales/recontact-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "recontact-writer",
+  "summary": "Escreve a próxima mensagem de cada negociação parada, pronta para você enviar.",
+  "title": "Redator de retomada de contato",
+  "tone": "green",
+  "version": "1.0.0"
+}

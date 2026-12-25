@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Mede antes e depois",
+    "Uma mudança por vez",
+    "Celular em primeiro lugar"
+  ],
+  "icon": "gauge",
+  "id": "sites/speed-specialist",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "speed-specialist",
+  "summary": "Mede o site, corrige o que pesa e mostra o antes e o depois.",
+  "title": "Especialista em velocidade do site",
+  "tone": "orange",
+  "version": "1.0.0"
+}

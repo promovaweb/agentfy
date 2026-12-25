@@ -47,7 +47,7 @@ Rode `uname -m` para saber o processador: `x86_64` usa `agentfy-linux-amd64`;
 
 ```bash
 ARQUIVO="agentfy-linux-amd64"
-BASE="https://github.com/promovaweb/agentfy-core/releases/latest/download"
+BASE="https://github.com/promovaweb/agentfy/releases/latest/download"
 
 curl -fLO "${BASE}/${ARQUIVO}"
 curl -fLO "${BASE}/SHA256SUMS"
@@ -152,7 +152,7 @@ Rode `uname -m`: `arm64` usa `agentfy-darwin-arm64`; `x86_64` usa
 
 ```bash
 ARQUIVO="agentfy-darwin-arm64"
-BASE="https://github.com/promovaweb/agentfy-core/releases/latest/download"
+BASE="https://github.com/promovaweb/agentfy/releases/latest/download"
 
 curl -fLO "${BASE}/${ARQUIVO}"
 curl -fLO "${BASE}/SHA256SUMS"
@@ -296,7 +296,7 @@ repita `--port` no comando.
 
 Quando sai uma versão nova, a barra lateral avisa donos e administradores. Clique
 em **Atualizar agora** e espere: a página volta sozinha em menos de um minuto. As
-tarefas em andamento continuam durante a troca.
+automações em andamento continuam durante a troca.
 
 Em **Configurações › Atualizações** ficam a versão instalada, o botão **Conferir
 agora**, o histórico e a opção de voltar à versão anterior.
@@ -351,5 +351,5 @@ abra-o de novo no fim. Se instalou pelo npm, quando publicado, atualize com
 Rode `agentfy doctor`. Ele confere a pasta de dados, o Herdr e os programas de IA,
 e mostra o que falta. Se não resolver, pergunte no
 [Discord da Promovaweb](https://promovaweb.com/discord) ou abra uma
-[issue](https://github.com/promovaweb/agentfy-core/issues) com a versão, o sistema
+[issue](https://github.com/promovaweb/agentfy/issues) com a versão, o sistema
 e o resultado do `doctor`.

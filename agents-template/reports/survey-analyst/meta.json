@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Frases reais dos clientes",
+    "Temas que se repetem",
+    "Dados ficam no espaço"
+  ],
+  "icon": "quote",
+  "id": "reports/survey-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "survey-analyst",
+  "summary": "Lê todas as respostas e conta, com as palavras dos clientes, o que eles pensam.",
+  "title": "Analista de pesquisas com clientes",
+  "tone": "rose",
+  "version": "1.0.0"
+}

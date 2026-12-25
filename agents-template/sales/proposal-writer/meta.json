@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Escopo bem definido",
+    "Mostra o que não inclui",
+    "Preço vem de você"
+  ],
+  "icon": "briefcase",
+  "id": "sales/proposal-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "proposal-writer",
+  "summary": "Transforma o que foi combinado em uma proposta clara, com escopo, prazo e preço.",
+  "title": "Redator de propostas",
+  "tone": "teal",
+  "version": "1.0.0"
+}

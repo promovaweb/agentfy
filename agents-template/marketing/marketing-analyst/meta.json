@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Junta várias planilhas",
+    "Mostra de onde veio",
+    "Diz o que repetir"
+  ],
+  "icon": "bar-chart",
+  "id": "marketing/marketing-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "marketing-analyst",
+  "summary": "Reúne os números das campanhas em uma página e explica o que valeu a pena.",
+  "title": "Analista de resultados de marketing",
+  "tone": "amber",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pesquisa na web",
+    "Sempre cita fontes",
+    "Resumo por tópicos"
+  ],
+  "icon": "search",
+  "id": "reports/researcher",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "researcher",
+  "summary": "Investiga assuntos na web e traz resumo organizado com links.",
+  "title": "Pesquisador",
+  "tone": "teal",
+  "version": "1.0.0"
+}

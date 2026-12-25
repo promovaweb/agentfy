@@ -1,0 +1,14 @@
+{
+  "id": "compare",
+  "title": "Antes e depois",
+  "description": "Duas versões lado a lado com destaque claro do que mudou e do motivo.",
+  "icon": "columns-2",
+  "category": "check",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js"
+  ]
+}

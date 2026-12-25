@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aponta onde foge da marca",
+    "Mostra a regra usada",
+    "Sugere a correção"
+  ],
+  "icon": "shield-check",
+  "id": "marketing/brand-guardian",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "brand-guardian",
+  "summary": "Lê a peça com o manual da marca ao lado e aponta o que precisa mudar.",
+  "title": "Guardião da marca",
+  "tone": "teal",
+  "version": "1.0.0"
+}

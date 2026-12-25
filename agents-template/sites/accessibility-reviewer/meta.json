@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Do mais grave ao menor",
+    "Diz onde e como corrigir",
+    "Não altera o site"
+  ],
+  "icon": "check-check",
+  "id": "sites/accessibility-reviewer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "accessibility-reviewer",
+  "summary": "Testa as páginas como quem usa teclado ou leitor de tela e lista o que corrigir.",
+  "title": "Revisor de acessibilidade",
+  "tone": "blue",
+  "version": "1.0.0"
+}

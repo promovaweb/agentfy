@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Adapta expressões",
+    "Preserva glossário",
+    "Vários idiomas"
+  ],
+  "icon": "languages",
+  "id": "content/translator",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "translator",
+  "summary": "Adapta conteúdos entre português, inglês e espanhol sem soar robótico.",
+  "title": "Tradutor",
+  "tone": "blue",
+  "version": "1.0.0"
+}

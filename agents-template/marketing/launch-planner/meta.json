@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Linha do tempo por fase",
+    "Lista de peças com dono",
+    "Mostra o que está atrasado"
+  ],
+  "icon": "target",
+  "id": "marketing/launch-planner",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "launch-planner",
+  "summary": "Monta a linha do tempo do lançamento e a lista de tudo o que precisa ficar pronto.",
+  "title": "Planejador de lançamento",
+  "tone": "rose",
+  "version": "1.0.0"
+}

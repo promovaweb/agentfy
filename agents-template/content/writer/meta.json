@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Tom equilibrado",
+    "Lê guias da marca",
+    "Entrega em arquivo pronto"
+  ],
+  "icon": "pen-tool",
+  "id": "content/writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "writer",
+  "summary": "Transforma briefings e anotações em textos claros e prontos para publicar.",
+  "title": "Redator",
+  "tone": "teal",
+  "version": "1.0.0"
+}

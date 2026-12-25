@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pauta do mês em tabela",
+    "Artigo com título e resumo",
+    "Aponta o que falta"
+  ],
+  "icon": "newspaper",
+  "id": "content/blog-editor",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "blog-editor",
+  "summary": "Cuida da pauta do mês e entrega cada artigo revisado e no formato do blog.",
+  "title": "Editor de blog",
+  "tone": "violet",
+  "version": "1.0.0"
+}

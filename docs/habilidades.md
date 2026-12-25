@@ -9,18 +9,21 @@ quando o pedido combina com ela. Em inglês, o nome é *skill*.
 Oito habilidades ensinam os agentes a trabalhar dentro do Agentfy. Elas não podem
 ser removidas.
 
-| Habilidade | O que ensina |
-| --- | --- |
-| `agentfy` | por onde começar: ler o espaço, a tarefa e as outras habilidades |
-| `agentfy-artifacts` | fazer e atualizar as páginas com o resultado da tarefa |
-| `agentfy-collaborators` | criar e ajustar agentes da equipe conversando com você |
-| `agentfy-files` | encontrar os arquivos do espaço, os anexos e os kits |
-| `agentfy-questions` | fazer perguntas claras quando falta uma informação |
-| `agentfy-schedule` | lidar com rotinas e tarefas agendadas |
-| `agentfy-team-chat` | ler e escrever comentários na tarefa |
-| `agentfy-timesheet` | registrar o andamento para a folha de ponto |
+| Habilidade              | O que ensina                                                        |
+| ----------------------- | ------------------------------------------------------------------- |
+| `agentfy`               | por onde começar: ler o espaço, a automação e as outras habilidades |
+| `agentfy-artifacts`     | fazer e atualizar as páginas com o resultado da automação           |
+| `agentfy-collaborators` | criar e ajustar agentes da equipe conversando com você              |
+| `agentfy-files`         | encontrar os arquivos do espaço, os anexos e os kits                |
+| `agentfy-questions`     | fazer perguntas claras quando falta uma informação                  |
+| `agentfy-schedule`      | lidar com rotinas e automações agendadas                            |
+| `agentfy-team-chat`     | ler e escrever comentários na automação                             |
+| `agentfy-timesheet`     | registrar o andamento para a folha de ponto                         |
 
-O Agentfy as coloca na pasta do espaço antes de cada tarefa começar. Você não
+A `agentfy-artifacts` usa os [tipos de artefato](catalogo.md) instalados, também os que
+você acrescentar do catálogo.
+
+O Agentfy as coloca na pasta do espaço antes de cada automação começar. Você não
 precisa fazer nada. Para conferir ou gravar na hora:
 
 ```bash
@@ -122,8 +125,8 @@ habilidades que valem para todos os espaços.
 ## Contribuir
 
 Os textos das habilidades do sistema ficam em
-[agentfy-core/skills](https://github.com/promovaweb/agentfy-core/tree/main/skills).
+[agentfy/skills](https://github.com/promovaweb/agentfy/tree/main/skills).
 Encontrou um erro ou tem uma ideia? Abra uma
-[issue](https://github.com/promovaweb/agentfy-core/issues) com o nome da habilidade, o
+[issue](https://github.com/promovaweb/agentfy/issues) com o nome da habilidade, o
 que você pediu, o que o agente fez e o que esperava que ele fizesse. Você também pode
 propor a mudança no texto por um *pull request*.

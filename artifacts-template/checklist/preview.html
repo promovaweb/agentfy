@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de conferência — Prévia</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="mx-auto max-w-3xl px-6 py-8 space-y-6">
+    <header class="space-y-1">
+      <h1 class="text-2xl font-semibold">Conferência antes de publicar a campanha</h1>
+      <p class="text-sm text-muted-foreground"><span id="done">1</span> de <span id="total">3</span> itens marcados · As marcas somem ao fechar esta página.</p>
+    </header>
+    <section class="rounded-xl border border-border bg-card p-5 space-y-3">
+      <h2 class="text-base font-semibold">Página e oferta</h2>
+      <label class="flex items-start gap-3 text-sm">
+        <input type="checkbox" checked class="mt-1">
+        <span><strong>Preço e prazo conferidos:</strong> comparar o valor da página com a tabela aprovada.</span>
+      </label>
+      <label class="flex items-start gap-3 text-sm">
+        <input type="checkbox" class="mt-1">
+        <span><strong>Teste no celular:</strong> abrir o link em tela estreita e verificar o botão principal.</span>
+      </label>
+      <label class="flex items-start gap-3 text-sm">
+        <input type="checkbox" class="mt-1">
+        <span><strong>Formulário funcionando:</strong> fazer um envio de teste e confirmar o recebimento.</span>
+      </label>
+    </section>
+  </main>
+  <script>
+    const boxes = [...document.querySelectorAll("input[type=checkbox]")];
+    const update = () => {
+      document.getElementById("done").textContent = boxes.filter((b) => b.checked).length;
+      document.getElementById("total").textContent = boxes.length;
+    };
+    boxes.forEach((b) => b.addEventListener("change", update));
+    update();
+  </script>
+</body>
+</html>

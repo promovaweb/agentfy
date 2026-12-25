@@ -1,0 +1,15 @@
+{
+  "id": "panel",
+  "title": "Painel de números",
+  "description": "Indicadores principais com comparação de período e gráficos interativos.",
+  "icon": "bar-chart",
+  "category": "see",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "charts.js"
+  ]
+}

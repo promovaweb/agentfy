@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo de uma página",
+    "Perguntas prontas",
+    "Mostra as fontes"
+  ],
+  "icon": "clipboard",
+  "id": "sales/meeting-prep",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "meeting-prep",
+  "summary": "Entrega um resumo de uma página e boas perguntas antes de cada conversa.",
+  "title": "Preparador de reuniões",
+  "tone": "violet",
+  "version": "1.0.0"
+}

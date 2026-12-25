@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Guias, listas e modelos",
+    "Útil do começo ao fim",
+    "Texto do convite incluído"
+  ],
+  "icon": "gift",
+  "id": "marketing/free-material-creator",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "free-material-creator",
+  "summary": "Cria guias, listas e modelos que resolvem um problema e convidam para a conversa.",
+  "title": "Criador de materiais gratuitos",
+  "tone": "green",
+  "version": "1.0.0"
+}

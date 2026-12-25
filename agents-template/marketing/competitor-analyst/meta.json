@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Comparação em tabela",
+    "Link e data de cada dado",
+    "Só informação pública"
+  ],
+  "icon": "compass",
+  "id": "marketing/competitor-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "competitor-analyst",
+  "summary": "Compara concorrentes lado a lado, com o link e a data de cada informação.",
+  "title": "Analista de concorrentes",
+  "tone": "violet",
+  "version": "1.0.0"
+}

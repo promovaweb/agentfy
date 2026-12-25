@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Entrega em tabela",
+    "Compara meses",
+    "Destaca o que importa"
+  ],
+  "icon": "bar-chart",
+  "id": "reports/analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "analyst",
+  "summary": "Lê planilhas, compara períodos e entrega tabelas e conclusões claras.",
+  "title": "Analista de relatórios",
+  "tone": "amber",
+  "version": "1.0.0"
+}

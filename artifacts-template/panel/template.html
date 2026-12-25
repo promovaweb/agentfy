@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de números</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+  <script src="/artifact-runtime/charts.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="mx-auto max-w-5xl px-6 py-8 space-y-6">
+    <header>
+      <h1 class="text-2xl font-semibold">{{titulo}}</h1>
+      <p class="text-sm text-muted-foreground">Fonte: {{fonte}} · Atualizado em {{data}}</p>
+    </header>
+    <section class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border border-border bg-card p-4">
+        <p class="text-xs text-muted-foreground">{{metrica_1}}</p>
+        <p class="mt-1 text-2xl font-semibold">{{valor_1}}</p>
+      </div>
+    </section>
+    <section class="rounded-xl border border-border bg-card p-5">
+      <h2 class="text-base font-semibold mb-4">{{titulo_grafico}}</h2>
+      <div id="chart-main" class="h-64"></div>
+    </section>
+  </main>
+  <script>
+    if (window.Agentfy && Agentfy.chart) {
+      Agentfy.chart(document.getElementById("chart-main"), {
+        type: "bar",
+        labels: ["Out", "Nov", "Dez"],
+        series: [{ name: "Valor", values: [10, 20, 30] }]
+      });
+    }
+  </script>
+</body>
+</html>

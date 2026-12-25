@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de números — Prévia</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+  <script src="/artifact-runtime/charts.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="mx-auto max-w-5xl px-6 py-8 space-y-6">
+    <header>
+      <h1 class="text-2xl font-semibold">Painel comercial do trimestre</h1>
+      <p class="text-sm text-muted-foreground">Fonte: planilha de vendas · Atualizado em 24/12/2026</p>
+    </header>
+    <section class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border border-border bg-card p-4">
+        <p class="text-xs text-muted-foreground">Receita no trimestre</p>
+        <p class="mt-1 text-2xl font-semibold">R$ 382.400</p>
+        <p class="text-xs text-muted-foreground mt-1">+19% vs. trimestre anterior</p>
+      </div>
+      <div class="rounded-xl border border-border bg-card p-4">
+        <p class="text-xs text-muted-foreground">Novos clientes</p>
+        <p class="mt-1 text-2xl font-semibold">94</p>
+        <p class="text-xs text-muted-foreground mt-1">+12% vs. trimestre anterior</p>
+      </div>
+      <div class="rounded-xl border border-border bg-card p-4">
+        <p class="text-xs text-muted-foreground">Ticket médio</p>
+        <p class="mt-1 text-2xl font-semibold">R$ 4.068</p>
+        <p class="text-xs text-muted-foreground mt-1">+6% vs. trimestre anterior</p>
+      </div>
+    </section>
+    <section class="rounded-xl border border-border bg-card p-5">
+      <h2 class="text-base font-semibold mb-4">Receita mensal em milhares de reais</h2>
+      <div id="chart-main" class="h-64"></div>
+    </section>
+  </main>
+  <script>
+    if (window.Agentfy && Agentfy.chart) {
+      Agentfy.chart(document.getElementById("chart-main"), {
+        type: "bar",
+        labels: ["Outubro", "Novembro", "Dezembro"],
+        series: [{ name: "Receita (R$ mil)", values: [112, 122, 148] }]
+      });
+    }
+  </script>
+</body>
+</html>

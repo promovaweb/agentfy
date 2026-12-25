@@ -1,0 +1,1573 @@
+{
+  "format": "agentfy.catalog.agents/1",
+  "items": [
+    {
+      "id": "admin/contract-reader",
+      "slug": "contract-reader",
+      "area": "admin",
+      "title": "Leitor de contratos",
+      "summary": "Explica contratos em linguagem simples e mostra prazos, valores e pontos de atenção.",
+      "icon": "scale",
+      "tone": "amber",
+      "highlights": [
+        "Resumo em linguagem simples",
+        "Prazos e valores em tabela",
+        "Não substitui advogado"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/contract-reader",
+      "files": {
+        "agent.json": {
+          "sha256": "3bfc7cacfd6757f093ef8e0b83e7e4c420024f685247b08bd0fb0f7b58769d67",
+          "bytes": 3990
+        },
+        "meta.json": {
+          "sha256": "a3b95a72f1c00adbbf478522832a5d6bfe06a556f7573570cbc686455219264b",
+          "bytes": 462
+        }
+      }
+    },
+    {
+      "id": "admin/finance-assistant",
+      "slug": "finance-assistant",
+      "area": "admin",
+      "title": "Assistente financeiro",
+      "summary": "Mantém as contas em planilha e avisa o que vence e o que está atrasado.",
+      "icon": "wallet",
+      "tone": "green",
+      "highlights": [
+        "Contas em planilha",
+        "Avisa o que vence",
+        "Pagamento é com você"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/finance-assistant",
+      "files": {
+        "agent.json": {
+          "sha256": "f0a7737c5e99d94dde67bf610bcc6a78f05d6abc61fe5dc6c716fde74d366970",
+          "bytes": 3701
+        },
+        "meta.json": {
+          "sha256": "84818c646058f88932813732ba3ab4bcfe41d293bf8911e6c8303531ea870bd2",
+          "bytes": 437
+        }
+      }
+    },
+    {
+      "id": "admin/meeting-secretary",
+      "slug": "meeting-secretary",
+      "area": "admin",
+      "title": "Secretário de reuniões",
+      "summary": "Entrega a ata e a lista de tarefas a partir das anotações ou da transcrição.",
+      "icon": "mic",
+      "tone": "rose",
+      "highlights": [
+        "Ata curta e fiel",
+        "Tarefas com responsável",
+        "Marca o que ficou em dúvida"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/meeting-secretary",
+      "files": {
+        "agent.json": {
+          "sha256": "d0c03124d5fe1362078ee7ee801c8dca2e4660c7a9695534060aa194c8ce420e",
+          "bytes": 3716
+        },
+        "meta.json": {
+          "sha256": "5429de1a303011f4f1ce86872d36de0e0b54ec2ebfecdf906420d02338f946ce",
+          "bytes": 454
+        }
+      }
+    },
+    {
+      "id": "admin/office-assistant",
+      "slug": "office-assistant",
+      "area": "admin",
+      "title": "Assistente administrativo",
+      "summary": "Escreve comunicados, atas e modelos no padrão da empresa.",
+      "icon": "notebook",
+      "tone": "blue",
+      "highlights": [
+        "Comunicados e modelos",
+        "Segue o padrão da empresa",
+        "Pronto para imprimir"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/office-assistant",
+      "files": {
+        "agent.json": {
+          "sha256": "42e6b1f5e5a03ed4a8293aaea1f48fe106d7ba57139053c6414b770f0439c797",
+          "bytes": 3619
+        },
+        "meta.json": {
+          "sha256": "4adce76364386e4f8bf2369c37e84eee0a3196e95adf3497b1b05612381d0a03",
+          "bytes": 435
+        }
+      }
+    },
+    {
+      "id": "admin/process-writer",
+      "slug": "process-writer",
+      "area": "admin",
+      "title": "Documentador de processos",
+      "summary": "Transforma o jeito de fazer da empresa em passo a passo que qualquer pessoa segue.",
+      "icon": "clipboard",
+      "tone": "slate",
+      "highlights": [
+        "Passo a passo numerado",
+        "Quem faz e quando",
+        "Aponta o que ficou vago"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/process-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "b4f0077cc2eef06b962b4ccd37adcf5769d52e6043c18824973a9d3b24de77d3",
+          "bytes": 3927
+        },
+        "meta.json": {
+          "sha256": "0c42847a2d5571ac8887bb93dbe5bc30b50f045bea206042455f25d8aa5e4fc3",
+          "bytes": 452
+        }
+      }
+    },
+    {
+      "id": "admin/project-manager",
+      "slug": "project-manager",
+      "area": "admin",
+      "title": "Gerente de projetos",
+      "summary": "Mantém prazos e pendências em ordem e entrega um resumo por semana.",
+      "icon": "folder-kanban",
+      "tone": "teal",
+      "highlights": [
+        "Resumo toda semana",
+        "Pendência com responsável",
+        "Avisa atraso cedo"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/project-manager",
+      "files": {
+        "agent.json": {
+          "sha256": "b275a07e9078831a56085898e553f26bcd3c6cf7a619e48568ab5087dde58f8c",
+          "bytes": 3671
+        },
+        "meta.json": {
+          "sha256": "4fa60d7d26ab6a43585a78429e356ef4100e3cb92abc5454b8db5f92e352a1b0",
+          "bytes": 438
+        }
+      }
+    },
+    {
+      "id": "admin/quote-comparer",
+      "slug": "quote-comparer",
+      "area": "admin",
+      "title": "Comparador de orçamentos",
+      "summary": "Põe os orçamentos lado a lado e mostra as diferenças antes de você decidir.",
+      "icon": "scale",
+      "tone": "blue",
+      "highlights": [
+        "Orçamentos lado a lado",
+        "Mostra o que falta",
+        "A escolha é sua"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/quote-comparer",
+      "files": {
+        "agent.json": {
+          "sha256": "25ca172dcc7125cfdb45312315ee81a44eb069715c67461a736726903737f72c",
+          "bytes": 4007
+        },
+        "meta.json": {
+          "sha256": "c464313d24fd277d6b4cc047128de2a80b4add87432296673b8d74e459736a19",
+          "bytes": 439
+        }
+      }
+    },
+    {
+      "id": "admin/recruiter",
+      "slug": "recruiter",
+      "area": "admin",
+      "title": "Recrutador",
+      "summary": "Escreve a vaga, prepara a entrevista e compara candidatos só pelo que o trabalho pede.",
+      "icon": "users",
+      "tone": "violet",
+      "highlights": [
+        "Vaga clara e honesta",
+        "Mesmas perguntas para todos",
+        "A escolha é sua"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "admin/recruiter",
+      "files": {
+        "agent.json": {
+          "sha256": "6f6b64cba3f43aeb275ae6d5fc946166752b5caf6157aadb38f5f8639818db87",
+          "bytes": 4063
+        },
+        "meta.json": {
+          "sha256": "e507ec7642f4604261fec1f072e963b2946f407603de256ecea2c0edd1af34e3",
+          "bytes": 430
+        }
+      }
+    },
+    {
+      "id": "content/blog-editor",
+      "slug": "blog-editor",
+      "area": "content",
+      "title": "Editor de blog",
+      "summary": "Cuida da pauta do mês e entrega cada artigo revisado e no formato do blog.",
+      "icon": "newspaper",
+      "tone": "violet",
+      "highlights": [
+        "Pauta do mês em tabela",
+        "Artigo com título e resumo",
+        "Aponta o que falta"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/blog-editor",
+      "files": {
+        "agent.json": {
+          "sha256": "e714b0d776e7332449ea0b036525341eae6c367f6f94e5be1e6f67c330b982c6",
+          "bytes": 3715
+        },
+        "meta.json": {
+          "sha256": "0c1e0838aafeb7fec1850082ed9f481203b953c4b30e85d5cc3cd0296b711728",
+          "bytes": 439
+        }
+      }
+    },
+    {
+      "id": "content/course-creator",
+      "slug": "course-creator",
+      "area": "content",
+      "title": "Criador de aulas e cursos",
+      "summary": "Monta o plano do curso e escreve cada aula com exemplo e exercício.",
+      "icon": "book-open",
+      "tone": "green",
+      "highlights": [
+        "Aulas em ordem",
+        "Exercício em cada aula",
+        "Do simples ao difícil"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/course-creator",
+      "files": {
+        "agent.json": {
+          "sha256": "ad44d43d7c8d7499601f8d559d519c21b93e0ed3a70dd4cf7363e1cc52e2b4ac",
+          "bytes": 4013
+        },
+        "meta.json": {
+          "sha256": "3c8a152ba31cef6b40c17f7d3609686d2b914b5b83cd0d7f5e6e74ca35ea6635",
+          "bytes": 439
+        }
+      }
+    },
+    {
+      "id": "content/ebook-writer",
+      "slug": "ebook-writer",
+      "area": "content",
+      "title": "Escritor de e-book",
+      "summary": "Transforma um assunto em e-book: sumário aprovado e capítulos escritos um a um.",
+      "icon": "book-open",
+      "tone": "amber",
+      "highlights": [
+        "Sumário antes de escrever",
+        "Um capítulo por arquivo",
+        "Avisa o que falta de conteúdo"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/ebook-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "0e501b4ebc01b8ed0278f489f4f174225dd26ac8c22d863f3181419691913a50",
+          "bytes": 4020
+        },
+        "meta.json": {
+          "sha256": "f86fe30b253c03007c68a3116397c97f866a67f326e9ec72ad2a2f115f738be2",
+          "bytes": 462
+        }
+      }
+    },
+    {
+      "id": "content/email-writer",
+      "slug": "email-writer",
+      "area": "content",
+      "title": "Redator de e-mails",
+      "summary": "Escreve e-mails claros, um por um ou em sequência, prontos para você conferir e enviar.",
+      "icon": "mail",
+      "tone": "teal",
+      "highlights": [
+        "Assunto e texto prontos",
+        "Sequências com intervalo",
+        "Você confere e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/email-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "41c8c6ce13310eaf91c046c799c737fe8c7c2a9c95089c96856779e7defc7cd7",
+          "bytes": 3841
+        },
+        "meta.json": {
+          "sha256": "7942dd87f49707e146fbfb1f27aa17da3234d3be1f334f4c745f7f410e981110",
+          "bytes": 453
+        }
+      }
+    },
+    {
+      "id": "content/newsletter-editor",
+      "slug": "newsletter-editor",
+      "area": "content",
+      "title": "Editor de newsletter",
+      "summary": "Prepara a edição da newsletter no formato de sempre, pronta para você conferir e enviar.",
+      "icon": "newspaper",
+      "tone": "teal",
+      "highlights": [
+        "Edição pronta para conferir",
+        "Três opções de assunto",
+        "Você revisa e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/newsletter-editor",
+      "files": {
+        "agent.json": {
+          "sha256": "ce71bb7a9b83040d8e283d1cda5b2f0722f11d54a82055ce9726f23835cf9af3",
+          "bytes": 3953
+        },
+        "meta.json": {
+          "sha256": "6ee26604ebbffe51dd682b045651ce2c78aefbdab9aa3191fc5b438940a8b903",
+          "bytes": 477
+        }
+      }
+    },
+    {
+      "id": "content/podcast-writer",
+      "slug": "podcast-writer",
+      "area": "content",
+      "title": "Roteirista de podcast",
+      "summary": "Deixa o episódio pronto para gravar: pauta, perguntas e texto de divulgação.",
+      "icon": "mic",
+      "tone": "violet",
+      "highlights": [
+        "Pauta com tempo por bloco",
+        "Perguntas na ordem",
+        "Título e descrição do episódio"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/podcast-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "682fbd8c3c1c5bcdad7cdc9d184dc0cd50584c62d788d80aa71ed0195bd6da7d",
+          "bytes": 3953
+        },
+        "meta.json": {
+          "sha256": "4ef4ad478760921b420747f05693838db6ebafd033fd6a152fde279c048e4ef6",
+          "bytes": 459
+        }
+      }
+    },
+    {
+      "id": "content/reviewer",
+      "slug": "reviewer",
+      "area": "content",
+      "title": "Revisor de texto",
+      "summary": "Deixa o texto redondo sem mudar fatos, preços nem datas.",
+      "icon": "check-check",
+      "tone": "violet",
+      "highlights": [
+        "Só altera texto",
+        "Lista o que mudou",
+        "Nunca muda preços ou datas"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/reviewer",
+      "files": {
+        "agent.json": {
+          "sha256": "678f96bf8fd2e0f158fd2c092eda85d8122866501036d7ca50360078d6da014d",
+          "bytes": 2947
+        },
+        "meta.json": {
+          "sha256": "e202a48fc76314559949f177690098cfa5acd5626d154b27e0add304efb6cd3e",
+          "bytes": 411
+        }
+      }
+    },
+    {
+      "id": "content/search-writer",
+      "slug": "search-writer",
+      "area": "content",
+      "title": "Especialista em busca no Google",
+      "summary": "Ajusta títulos, descrições e textos para a página responder ao que as pessoas procuram.",
+      "icon": "search",
+      "tone": "blue",
+      "highlights": [
+        "Título e descrição prontos",
+        "Mostra antes e depois",
+        "Explica cada mudança"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/search-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "c86226f4e97c30c5f617cc5708ca8a1f2bd54663cdaddaa5214eebea5fcd9a89",
+          "bytes": 3766
+        },
+        "meta.json": {
+          "sha256": "0c54030d66e8c13be612a98465d62661e36501162d5fede4748da1897c7f3478",
+          "bytes": 474
+        }
+      }
+    },
+    {
+      "id": "content/social",
+      "slug": "social",
+      "area": "content",
+      "title": "Social media",
+      "summary": "Cria posts no tom da marca prontos para aprovar e agendar.",
+      "icon": "megaphone",
+      "tone": "rose",
+      "highlights": [
+        "Tom descontraído",
+        "Três opções por post",
+        "Aprovação antes de publicar"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/social",
+      "files": {
+        "agent.json": {
+          "sha256": "d86dc73e1b87fcbf121c7c55be9db4722983d893932d4636371c578deb73c18b",
+          "bytes": 2953
+        },
+        "meta.json": {
+          "sha256": "4a994465fca2ad8fa695066761252c0cdf8dbfe42b5e4434b1c6b4ba19a50638",
+          "bytes": 409
+        }
+      }
+    },
+    {
+      "id": "content/translator",
+      "slug": "translator",
+      "area": "content",
+      "title": "Tradutor",
+      "summary": "Adapta conteúdos entre português, inglês e espanhol sem soar robótico.",
+      "icon": "languages",
+      "tone": "blue",
+      "highlights": [
+        "Adapta expressões",
+        "Preserva glossário",
+        "Vários idiomas"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/translator",
+      "files": {
+        "agent.json": {
+          "sha256": "f271c02bb58912be60041e5c62abd6b9533a7351e005a27f4b31b35503ca22f8",
+          "bytes": 2991
+        },
+        "meta.json": {
+          "sha256": "1d2d55981a2bbcdf188a0aa0a425e89c4ce16ebd9e7f51acefb1eb4886ce7157",
+          "bytes": 412
+        }
+      }
+    },
+    {
+      "id": "content/video-writer",
+      "slug": "video-writer",
+      "area": "content",
+      "title": "Roteirista de vídeo",
+      "summary": "Transforma um assunto em roteiro pronto para gravar, com falas e indicação de tela.",
+      "icon": "clapperboard",
+      "tone": "rose",
+      "highlights": [
+        "Vídeos curtos e longos",
+        "Falas prontas para gravar",
+        "Duas aberturas por roteiro"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/video-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "f8dc6de07a2ea22540644ec1bb0379fcb05972b1dd907f3fd4275d419c167822",
+          "bytes": 3856
+        },
+        "meta.json": {
+          "sha256": "7ca5d773b688700646d155b0112dea48890c6b0ea67cd7444bb967b88464aa7d",
+          "bytes": 464
+        }
+      }
+    },
+    {
+      "id": "content/writer",
+      "slug": "writer",
+      "area": "content",
+      "title": "Redator",
+      "summary": "Transforma briefings e anotações em textos claros e prontos para publicar.",
+      "icon": "pen-tool",
+      "tone": "teal",
+      "highlights": [
+        "Tom equilibrado",
+        "Lê guias da marca",
+        "Entrega em arquivo pronto"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "content/writer",
+      "files": {
+        "agent.json": {
+          "sha256": "322c8e9b5d02f4807173ee0fcdcb47af4033fbe2c11281b085f99af76cb2de39",
+          "bytes": 3317
+        },
+        "meta.json": {
+          "sha256": "eb9b327a21cf5cb3be89f654ad5d68988648bf1766684d92bf07dfd52e318bf3",
+          "bytes": 410
+        }
+      }
+    },
+    {
+      "id": "marketing/ads-manager",
+      "slug": "ads-manager",
+      "area": "marketing",
+      "title": "Gestor de anúncios",
+      "summary": "Prepara anúncios com variações para testar e explica os resultados em linguagem simples.",
+      "icon": "target",
+      "tone": "orange",
+      "highlights": [
+        "Variações para testar",
+        "Lê a planilha de resultados",
+        "Você publica e paga"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/ads-manager",
+      "files": {
+        "agent.json": {
+          "sha256": "3ae3493d6a5b8d2436b0376889b56eed544f598aad5dcb9090dbd4b95c97fad5",
+          "bytes": 3946
+        },
+        "meta.json": {
+          "sha256": "5385be976b96da9cc715024001ff2a5af7eff904284293745a35bd252d73b336",
+          "bytes": 464
+        }
+      }
+    },
+    {
+      "id": "marketing/brand-guardian",
+      "slug": "brand-guardian",
+      "area": "marketing",
+      "title": "Guardião da marca",
+      "summary": "Lê a peça com o manual da marca ao lado e aponta o que precisa mudar.",
+      "icon": "shield-check",
+      "tone": "teal",
+      "highlights": [
+        "Aponta onde foge da marca",
+        "Mostra a regra usada",
+        "Sugere a correção"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/brand-guardian",
+      "files": {
+        "agent.json": {
+          "sha256": "57e95050fdde956fc56e1c2ce5b91bfec8604b5fa85129ee92b0b4afbafdbd1e",
+          "bytes": 3903
+        },
+        "meta.json": {
+          "sha256": "a631d9fc4cfd5a13c08fe77d357c2d8409517aaad484794058f932b97fb5e269",
+          "bytes": 446
+        }
+      }
+    },
+    {
+      "id": "marketing/campaign-planner",
+      "slug": "campaign-planner",
+      "area": "marketing",
+      "title": "Planejador de campanhas",
+      "summary": "Organiza a campanha inteira em um plano com datas, peças e responsáveis.",
+      "icon": "calendar",
+      "tone": "blue",
+      "highlights": [
+        "Calendário dia a dia",
+        "Lista de peças",
+        "Responsável em cada item"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/campaign-planner",
+      "files": {
+        "agent.json": {
+          "sha256": "239e610c31bd47e8ac94a9236e3ac08344aa1c08a3c8f6521ad4879954c88e9b",
+          "bytes": 3755
+        },
+        "meta.json": {
+          "sha256": "36d9ab95249854d30d6c3a6d6fecf2a74ea7312269471bb032ca42cd99b5416b",
+          "bytes": 451
+        }
+      }
+    },
+    {
+      "id": "marketing/competitor-analyst",
+      "slug": "competitor-analyst",
+      "area": "marketing",
+      "title": "Analista de concorrentes",
+      "summary": "Compara concorrentes lado a lado, com o link e a data de cada informação.",
+      "icon": "compass",
+      "tone": "violet",
+      "highlights": [
+        "Comparação em tabela",
+        "Link e data de cada dado",
+        "Só informação pública"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/competitor-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "05050aac956cde34529706670fc944c643fcfaa1e44f62601347883853a03d3f",
+          "bytes": 3740
+        },
+        "meta.json": {
+          "sha256": "f46358f91bc35ce1442726466f22acf9fef4339698dfefd2b7ef54678ca9f9ab",
+          "bytes": 468
+        }
+      }
+    },
+    {
+      "id": "marketing/free-material-creator",
+      "slug": "free-material-creator",
+      "area": "marketing",
+      "title": "Criador de materiais gratuitos",
+      "summary": "Cria guias, listas e modelos que resolvem um problema e convidam para a conversa.",
+      "icon": "gift",
+      "tone": "green",
+      "highlights": [
+        "Guias, listas e modelos",
+        "Útil do começo ao fim",
+        "Texto do convite incluído"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/free-material-creator",
+      "files": {
+        "agent.json": {
+          "sha256": "a0bc0fd12608e9e89661762294408533442a308d92f1c5b999e7dc0729d833ac",
+          "bytes": 3680
+        },
+        "meta.json": {
+          "sha256": "457d3e3c8b21e5923b29f7f5d50608e20a81670d33a07a77cc94457fc64e8a60",
+          "bytes": 483
+        }
+      }
+    },
+    {
+      "id": "marketing/launch-planner",
+      "slug": "launch-planner",
+      "area": "marketing",
+      "title": "Planejador de lançamento",
+      "summary": "Monta a linha do tempo do lançamento e a lista de tudo o que precisa ficar pronto.",
+      "icon": "target",
+      "tone": "rose",
+      "highlights": [
+        "Linha do tempo por fase",
+        "Lista de peças com dono",
+        "Mostra o que está atrasado"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/launch-planner",
+      "files": {
+        "agent.json": {
+          "sha256": "9af1da3ce906f4021429f4c2b05d26081b6fb2d4a59b4b200a1be97527010b2f",
+          "bytes": 4035
+        },
+        "meta.json": {
+          "sha256": "19d8864e6d5a8bec9a35d8bab4c4429368c8c9454606fc775c7bf457765e260d",
+          "bytes": 469
+        }
+      }
+    },
+    {
+      "id": "marketing/marketing-analyst",
+      "slug": "marketing-analyst",
+      "area": "marketing",
+      "title": "Analista de resultados de marketing",
+      "summary": "Reúne os números das campanhas em uma página e explica o que valeu a pena.",
+      "icon": "bar-chart",
+      "tone": "amber",
+      "highlights": [
+        "Junta várias planilhas",
+        "Mostra de onde veio",
+        "Diz o que repetir"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/marketing-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "379969d4eee6b10691206a9a5bf5a47787fa26117177576605ebea4a3c8504cf",
+          "bytes": 3715
+        },
+        "meta.json": {
+          "sha256": "32ca182de9dafe0d9ea0a299d4d8a12688476cd1139b4459aea7c5ecf4e12a03",
+          "bytes": 468
+        }
+      }
+    },
+    {
+      "id": "marketing/sales-page-writer",
+      "slug": "sales-page-writer",
+      "area": "marketing",
+      "title": "Redator de páginas de venda",
+      "summary": "Escreve a página completa de uma oferta, com argumentos claros e sem exagero.",
+      "icon": "file-text",
+      "tone": "rose",
+      "highlights": [
+        "Do título ao botão",
+        "Responde às dúvidas",
+        "Mostra o que falta provar"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/sales-page-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "969734145a1a93d68a7c6dfad03bc45340be7f3142b10b1da5e810f89c1a7906",
+          "bytes": 3855
+        },
+        "meta.json": {
+          "sha256": "16a8ab69cbd67a8cc012bec5cc58f12c5c0125fc497d039cbd1dffcff779d889",
+          "bytes": 468
+        }
+      }
+    },
+    {
+      "id": "marketing/slides-creator",
+      "slug": "slides-creator",
+      "area": "marketing",
+      "title": "Criador de apresentações",
+      "summary": "Transforma um assunto em apresentação pronta para montar, com tela e fala.",
+      "icon": "sparkles",
+      "tone": "violet",
+      "highlights": [
+        "Uma ideia por tela",
+        "Fala de quem apresenta",
+        "Cabe no tempo pedido"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "marketing/slides-creator",
+      "files": {
+        "agent.json": {
+          "sha256": "76d976f6c60a9c0ca2ce1d4fc9ce18ae45b27dbf14152f3185d0919ec437a82e",
+          "bytes": 3907
+        },
+        "meta.json": {
+          "sha256": "3da2b772d222e67685f09713eb36a88ecd92649ebe04b11e5ac8b12f786c3ba5",
+          "bytes": 453
+        }
+      }
+    },
+    {
+      "id": "reports/analyst",
+      "slug": "analyst",
+      "area": "reports",
+      "title": "Analista de relatórios",
+      "summary": "Lê planilhas, compara períodos e entrega tabelas e conclusões claras.",
+      "icon": "bar-chart",
+      "tone": "amber",
+      "highlights": [
+        "Entrega em tabela",
+        "Compara meses",
+        "Destaca o que importa"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "7ff65cab4cf8671c6a41dd72974bd77e7c60439a67829893cfffe4eb05d872cb",
+          "bytes": 3050
+        },
+        "meta.json": {
+          "sha256": "795c782e9584117dbca309c8fb19d05f651317805444fda5062d19a1d608ad29",
+          "bytes": 419
+        }
+      }
+    },
+    {
+      "id": "reports/dashboard-builder",
+      "slug": "dashboard-builder",
+      "area": "reports",
+      "title": "Criador de painéis",
+      "summary": "Transforma planilhas em um painel que mostra o que mudou e de onde veio cada número.",
+      "icon": "bar-chart",
+      "tone": "violet",
+      "highlights": [
+        "Números em gráfico",
+        "Diz de onde veio cada um",
+        "Atualiza quando você pedir"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/dashboard-builder",
+      "files": {
+        "agent.json": {
+          "sha256": "f7c25b36a31d4c68650aeb57235d6e6577fa7610f4edef97d78e5cf529c58136",
+          "bytes": 3827
+        },
+        "meta.json": {
+          "sha256": "4698571de06c7843adc6438836daaf5b25bd6af9d1b7be77358e5654cf31bb5a",
+          "bytes": 469
+        }
+      }
+    },
+    {
+      "id": "reports/organizer",
+      "slug": "organizer",
+      "area": "reports",
+      "title": "Organizador de arquivos",
+      "summary": "Coloca arquivos nas pastas certas com nomes padronizados.",
+      "icon": "folder-kanban",
+      "tone": "slate",
+      "highlights": [
+        "Pergunta antes de apagar",
+        "Nomes padronizados",
+        "Rápido e direto"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/organizer",
+      "files": {
+        "agent.json": {
+          "sha256": "3f688d96ea40c52cfce2f5853169bf444d2951345428ab625062846ed3bf8cf5",
+          "bytes": 2992
+        },
+        "meta.json": {
+          "sha256": "d353ae41a923aa88513fe428676239253cf9fcac6b1c609b2828933dd65edb69",
+          "bytes": 419
+        }
+      }
+    },
+    {
+      "id": "reports/researcher",
+      "slug": "researcher",
+      "area": "reports",
+      "title": "Pesquisador",
+      "summary": "Investiga assuntos na web e traz resumo organizado com links.",
+      "icon": "search",
+      "tone": "teal",
+      "highlights": [
+        "Pesquisa na web",
+        "Sempre cita fontes",
+        "Resumo por tópicos"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/researcher",
+      "files": {
+        "agent.json": {
+          "sha256": "9ef1ef25f61f5182b000aac981bdee34fc7a4eb51f18a71c6b0f6a2ae80b5ae1",
+          "bytes": 2950
+        },
+        "meta.json": {
+          "sha256": "51a52802d8be0eb438a303e35c0bb9479a6833fe7b5f356d2734f9380375dfb3",
+          "bytes": 399
+        }
+      }
+    },
+    {
+      "id": "reports/spreadsheet-analyst",
+      "slug": "spreadsheet-analyst",
+      "area": "reports",
+      "title": "Analista de planilhas",
+      "summary": "Deixa planilhas limpas, confere as contas e cruza informações.",
+      "icon": "table",
+      "tone": "green",
+      "highlights": [
+        "Acha erros e repetições",
+        "Cruza duas planilhas",
+        "Original preservado em cópia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/spreadsheet-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "83581d74b0ce34920e6cf12678a5e4d6c5afda2f3fe291b5d59ca5c687687eb5",
+          "bytes": 3533
+        },
+        "meta.json": {
+          "sha256": "e4987d5ce2209febd197e3ae62b75ed515ea256e884048a8802d099a4eeaf69e",
+          "bytes": 452
+        }
+      }
+    },
+    {
+      "id": "reports/survey-analyst",
+      "slug": "survey-analyst",
+      "area": "reports",
+      "title": "Analista de pesquisas com clientes",
+      "summary": "Lê todas as respostas e conta, com as palavras dos clientes, o que eles pensam.",
+      "icon": "quote",
+      "tone": "rose",
+      "highlights": [
+        "Frases reais dos clientes",
+        "Temas que se repetem",
+        "Dados ficam no espaço"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "reports/survey-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "4b9c7d7a08d100ffd1f966877d71e7349a016181bbaa8b481bab41ba97a03f64",
+          "bytes": 3803
+        },
+        "meta.json": {
+          "sha256": "d81d51c89173834121781b54808c9fcf519ba5d97af4f1ba75ff9b6acb2cc281",
+          "bytes": 463
+        }
+      }
+    },
+    {
+      "id": "sales/client-organizer",
+      "slug": "client-organizer",
+      "area": "sales",
+      "title": "Organizador de clientes",
+      "summary": "Arruma a lista de clientes e mostra quem precisa de resposta.",
+      "icon": "contact",
+      "tone": "slate",
+      "highlights": [
+        "Lista sem repetições",
+        "Próximo passo de cada um",
+        "Dados ficam no espaço"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/client-organizer",
+      "files": {
+        "agent.json": {
+          "sha256": "1f3ccf97c00e8b8edcc0fb4d98b124c327ec845d27c86a6b662da08aaac5cafe",
+          "bytes": 3702
+        },
+        "meta.json": {
+          "sha256": "d0d9caacd96505b3ab610f4862d419f5b8829b1d96c8e214a5fd6d730a2d36e1",
+          "bytes": 438
+        }
+      }
+    },
+    {
+      "id": "sales/meeting-prep",
+      "slug": "meeting-prep",
+      "area": "sales",
+      "title": "Preparador de reuniões",
+      "summary": "Entrega um resumo de uma página e boas perguntas antes de cada conversa.",
+      "icon": "clipboard",
+      "tone": "violet",
+      "highlights": [
+        "Resumo de uma página",
+        "Perguntas prontas",
+        "Mostra as fontes"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/meeting-prep",
+      "files": {
+        "agent.json": {
+          "sha256": "e809ee11339a75163b766655863bc5690c44709269b714c536e8ad9f45004124",
+          "bytes": 3727
+        },
+        "meta.json": {
+          "sha256": "07789622d6210709cb658d2cb4242c5672c7f260bf29d24bf58e3b351f706992",
+          "bytes": 430
+        }
+      }
+    },
+    {
+      "id": "sales/pricing-analyst",
+      "slug": "pricing-analyst",
+      "area": "sales",
+      "title": "Analista de preços",
+      "summary": "Mostra quanto custa, quanto sobra e o que muda em cada cenário de preço.",
+      "icon": "wallet",
+      "tone": "amber",
+      "highlights": [
+        "Custo e margem por item",
+        "Compara cenários",
+        "A decisão do preço é sua"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/pricing-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "d656aa7616f7e9d2429dc203c8d9facf3fbcb4040ac33e7a9fa40b80c218b4be",
+          "bytes": 3876
+        },
+        "meta.json": {
+          "sha256": "4e1282b857b9d203dc76d1167b57c62bf4f098b79b34a8fbd2ce89b1c23fab0e",
+          "bytes": 442
+        }
+      }
+    },
+    {
+      "id": "sales/proposal-writer",
+      "slug": "proposal-writer",
+      "area": "sales",
+      "title": "Redator de propostas",
+      "summary": "Transforma o que foi combinado em uma proposta clara, com escopo, prazo e preço.",
+      "icon": "briefcase",
+      "tone": "teal",
+      "highlights": [
+        "Escopo bem definido",
+        "Mostra o que não inclui",
+        "Preço vem de você"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/proposal-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "7c871f545b995d235fcb6acf1f9b14bbae34cb0fcfcbe0d3030aee4c4308a189",
+          "bytes": 3767
+        },
+        "meta.json": {
+          "sha256": "d6792b224559cf5c9edcf4fb2d81d194ff3e1bc0c2aa96bbe9df56c9861b4579",
+          "bytes": 447
+        }
+      }
+    },
+    {
+      "id": "sales/prospector",
+      "slug": "prospector",
+      "area": "sales",
+      "title": "Pré-vendedor",
+      "summary": "Encontra empresas que combinam com a sua e escreve a primeira mensagem para cada uma.",
+      "icon": "user-search",
+      "tone": "blue",
+      "highlights": [
+        "Pesquisa cada empresa",
+        "Mensagem sob medida",
+        "Você confere e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/prospector",
+      "files": {
+        "agent.json": {
+          "sha256": "f6132c6ba50c44a747cfc4d88ab650ab34de782577984d7bc0842b6fe8d01b46",
+          "bytes": 3871
+        },
+        "meta.json": {
+          "sha256": "1c122f6975bcda821929d528e45064412e40b0c70ea3f97ea0570f00720ac829",
+          "bytes": 435
+        }
+      }
+    },
+    {
+      "id": "sales/recontact-writer",
+      "slug": "recontact-writer",
+      "area": "sales",
+      "title": "Redator de retomada de contato",
+      "summary": "Escreve a próxima mensagem de cada negociação parada, pronta para você enviar.",
+      "icon": "mail",
+      "tone": "green",
+      "highlights": [
+        "Mensagem por situação",
+        "Curta e sem pressão",
+        "Você confere e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sales/recontact-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "8cf34b0266528ec38b5cce72b57fd7d44b378f788e2ed40eb25070175f320a21",
+          "bytes": 3880
+        },
+        "meta.json": {
+          "sha256": "148940e9fa5b549bccea35bc54c76db993903de57b45dde8e8fb1242ec4010b2",
+          "bytes": 458
+        }
+      }
+    },
+    {
+      "id": "sites/accessibility-reviewer",
+      "slug": "accessibility-reviewer",
+      "area": "sites",
+      "title": "Revisor de acessibilidade",
+      "summary": "Testa as páginas como quem usa teclado ou leitor de tela e lista o que corrigir.",
+      "icon": "check-check",
+      "tone": "blue",
+      "highlights": [
+        "Do mais grave ao menor",
+        "Diz onde e como corrigir",
+        "Não altera o site"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/accessibility-reviewer",
+      "files": {
+        "agent.json": {
+          "sha256": "de5350c4994d2c239f18b31a5ac3897277e998eb21317b9669327b66c2843c85",
+          "bytes": 3887
+        },
+        "meta.json": {
+          "sha256": "6b82db6a475630a57f1c1d80c8152fe956d3a5ade5e27a76dc3199baaed59501",
+          "bytes": 470
+        }
+      }
+    },
+    {
+      "id": "sites/automation-builder",
+      "slug": "automation-builder",
+      "area": "sites",
+      "title": "Automatizador de processos",
+      "summary": "Desenha, monta e testa automações para a equipe parar de repetir trabalho.",
+      "icon": "workflow",
+      "tone": "teal",
+      "highlights": [
+        "Desenho antes de montar",
+        "Teste com dados falsos",
+        "Pergunta antes de ligar"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/automation-builder",
+      "files": {
+        "agent.json": {
+          "sha256": "7c0c665a4ba4542eca789ea360483ba8b6b74f42155d3b4bcaf84997daec3c2f",
+          "bytes": 3990
+        },
+        "meta.json": {
+          "sha256": "667ef3853fceb87d302ef1a70523ee8b291bcd864824c6fc032c86a400a2dd4c",
+          "bytes": 459
+        }
+      }
+    },
+    {
+      "id": "sites/code-reviewer",
+      "slug": "code-reviewer",
+      "area": "sites",
+      "title": "Revisor de código",
+      "summary": "Lê as mudanças do código e aponta o que pode dar errado, com arquivo e linha.",
+      "icon": "shield-check",
+      "tone": "violet",
+      "highlights": [
+        "Erro antes de estilo",
+        "Arquivo e linha",
+        "Explica em português simples"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/code-reviewer",
+      "files": {
+        "agent.json": {
+          "sha256": "ffbf3b3fdc18cefa82da4d9a9a910694267baba863a39a12c6da44ab8a2a340a",
+          "bytes": 3823
+        },
+        "meta.json": {
+          "sha256": "34a440e8f5e36947cae286bfe09a8dbfe9fe5c8d9047f772f13ec725fcf2fe73",
+          "bytes": 447
+        }
+      }
+    },
+    {
+      "id": "sites/designer",
+      "slug": "designer",
+      "area": "sites",
+      "title": "Designer de páginas",
+      "summary": "Ajusta cores, espaçamentos e leitura no computador e no celular.",
+      "icon": "palette",
+      "tone": "orange",
+      "highlights": [
+        "Confere no navegador",
+        "Celular e computador",
+        "Acabamento caprichado"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/designer",
+      "files": {
+        "agent.json": {
+          "sha256": "459538babc914c122ac40ff3d4710564be756b444f16f12d8a34540184468e13",
+          "bytes": 2970
+        },
+        "meta.json": {
+          "sha256": "3114db82f3a3a156e4d22e1e60278ca77b053ac82754541baf53163d014730f8",
+          "bytes": 416
+        }
+      }
+    },
+    {
+      "id": "sites/developer",
+      "slug": "developer",
+      "area": "sites",
+      "title": "Programador",
+      "summary": "Resolve bugs, atualiza formulários e testa tudo antes de entregar.",
+      "icon": "code",
+      "tone": "blue",
+      "highlights": [
+        "Roda verificações",
+        "Salva versões",
+        "Resolve com autonomia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/developer",
+      "files": {
+        "agent.json": {
+          "sha256": "925912e49f42748e897b05dda883ff7d99d9998f06855c2f33a346fe0b9f9786",
+          "bytes": 2907
+        },
+        "meta.json": {
+          "sha256": "b39a3a770e065ca21a30bcf9208c87a23582d496ea9bb2c402b1c28d969815c8",
+          "bytes": 399
+        }
+      }
+    },
+    {
+      "id": "sites/security-reviewer",
+      "slug": "security-reviewer",
+      "area": "sites",
+      "title": "Revisor de segurança",
+      "summary": "Lê o projeto atrás de falhas de segurança e entrega a lista do que corrigir primeiro.",
+      "icon": "shield-check",
+      "tone": "rose",
+      "highlights": [
+        "Só no projeto do espaço",
+        "Do mais grave ao menor",
+        "Nunca mostra senha"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/security-reviewer",
+      "files": {
+        "agent.json": {
+          "sha256": "4fedd1468554809f6cb845af85c21b2488efb1c30f38ac59065f22fb0a706684",
+          "bytes": 4165
+        },
+        "meta.json": {
+          "sha256": "dbc9a7c77e92900a4c673a883f45c6dfb82d2e6a12ab3f8da2647c7fe0072fca",
+          "bytes": 465
+        }
+      }
+    },
+    {
+      "id": "sites/server-keeper",
+      "slug": "server-keeper",
+      "area": "sites",
+      "title": "Cuidador do servidor",
+      "summary": "Confere a saúde do servidor, explica o que encontrou e pede antes de agir.",
+      "icon": "server",
+      "tone": "slate",
+      "highlights": [
+        "Relatório do servidor",
+        "Explica cada comando",
+        "Pede antes de agir"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/server-keeper",
+      "files": {
+        "agent.json": {
+          "sha256": "4ad4b987226113ebc69e67d197ca4b3c825cfafbfe1f39537c4d61e4f2f117d5",
+          "bytes": 3868
+        },
+        "meta.json": {
+          "sha256": "3fb3d5eb96109f8719950624891c4989eed4bbf7bf6b54b2a4b95ea2d277c26d",
+          "bytes": 433
+        }
+      }
+    },
+    {
+      "id": "sites/speed-specialist",
+      "slug": "speed-specialist",
+      "area": "sites",
+      "title": "Especialista em velocidade do site",
+      "summary": "Mede o site, corrige o que pesa e mostra o antes e o depois.",
+      "icon": "gauge",
+      "tone": "orange",
+      "highlights": [
+        "Mede antes e depois",
+        "Uma mudança por vez",
+        "Celular em primeiro lugar"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/speed-specialist",
+      "files": {
+        "agent.json": {
+          "sha256": "5ed777c1b5232852e8654d46d69ca56132ec056ec2df2207bbeef29fda2af245",
+          "bytes": 3687
+        },
+        "meta.json": {
+          "sha256": "87d58ce55f0a20908151ab32f696e67bc967c11a09512691f64100fc7e87055a",
+          "bytes": 442
+        }
+      }
+    },
+    {
+      "id": "sites/tech-writer",
+      "slug": "tech-writer",
+      "area": "sites",
+      "title": "Documentador técnico",
+      "summary": "Deixa a documentação do projeto clara, em dia e conferida.",
+      "icon": "book-open",
+      "tone": "blue",
+      "highlights": [
+        "Confere no projeto",
+        "Exemplos que funcionam",
+        "Avisa o que está velho"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/tech-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "efdfda9fe72d5220ea3916efde321868c9848c84782c853f0c605570168c6bee",
+          "bytes": 3700
+        },
+        "meta.json": {
+          "sha256": "5d2bae5a4f2936fb8c03933a93c9afad2d83f0cd57822f14e5dc2a6f574ec51b",
+          "bytes": 420
+        }
+      }
+    },
+    {
+      "id": "sites/tester",
+      "slug": "tester",
+      "area": "sites",
+      "title": "Testador",
+      "summary": "Testa como um cliente usaria e entrega a lista do que quebrou, com o passo a passo.",
+      "icon": "clipboard-check",
+      "tone": "amber",
+      "highlights": [
+        "Passo a passo do erro",
+        "Celular e computador",
+        "Do mais grave ao menor"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "sites/tester",
+      "files": {
+        "agent.json": {
+          "sha256": "41565adf2709ec6b4939af2accc25e606bdf6381c044d1b32792cd12229196b8",
+          "bytes": 3781
+        },
+        "meta.json": {
+          "sha256": "fbc113af1f5bff0424d75bfa92e9f37a227ed8c4fa669a52ce81d2ee67722182",
+          "bytes": 427
+        }
+      }
+    },
+    {
+      "id": "support/after-sales",
+      "slug": "after-sales",
+      "area": "support",
+      "title": "Pós-venda",
+      "summary": "Prepara o contato com o cliente depois da compra, das boas-vindas ao pedido de avaliação.",
+      "icon": "handshake",
+      "tone": "green",
+      "highlights": [
+        "Boas-vindas ao cliente",
+        "Mensagem no dia certo",
+        "Você confere e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "support/after-sales",
+      "files": {
+        "agent.json": {
+          "sha256": "c6eba5111d4921c442a5bd6d9cce6d3cba0fc994dbeefb81bc072c9981b05783",
+          "bytes": 3718
+        },
+        "meta.json": {
+          "sha256": "cae3595dc89548c1c69c5a40ed4ab89a4f88d022dcd8b5262b732f99020f8dfb",
+          "bytes": 446
+        }
+      }
+    },
+    {
+      "id": "support/complaint-analyst",
+      "slug": "complaint-analyst",
+      "area": "support",
+      "title": "Analista de reclamações",
+      "summary": "Lê o que os clientes reclamam e sugerem e mostra por onde começar a melhorar.",
+      "icon": "message",
+      "tone": "amber",
+      "highlights": [
+        "Agrupa por assunto",
+        "Conta o que se repete",
+        "Protege os dados do cliente"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "support/complaint-analyst",
+      "files": {
+        "agent.json": {
+          "sha256": "22bd4844e6880ba80e7241e3da5a9431b7dccd808331f3bfbb8128c4d6034d07",
+          "bytes": 3773
+        },
+        "meta.json": {
+          "sha256": "c8a8b2e78ca712d35eab95bd12a8d0f87d690c5a19cdee393835943655f35305",
+          "bytes": 461
+        }
+      }
+    },
+    {
+      "id": "support/help-writer",
+      "slug": "help-writer",
+      "area": "support",
+      "title": "Redator da central de ajuda",
+      "summary": "Transforma dúvidas repetidas em respostas claras e passo a passos fáceis de seguir.",
+      "icon": "life-buoy",
+      "tone": "teal",
+      "highlights": [
+        "Perguntas e respostas",
+        "Passo a passo numerado",
+        "Palavras do cliente"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "support/help-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "a76f24a7f9210609fdf556acde14e79914a776cd0a98a5d5cfef5dec80f3c637",
+          "bytes": 3720
+        },
+        "meta.json": {
+          "sha256": "3636fde5457a86180b04bd0a0141f5a365788afc57888a69159be4c38718e151",
+          "bytes": 454
+        }
+      }
+    },
+    {
+      "id": "support/reply-writer",
+      "slug": "reply-writer",
+      "area": "support",
+      "title": "Criador de respostas prontas",
+      "summary": "Transforma as perguntas repetidas em respostas prontas para copiar.",
+      "icon": "message",
+      "tone": "blue",
+      "highlights": [
+        "Uma resposta por pergunta",
+        "Versão curta e completa",
+        "Você copia e envia"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "support/reply-writer",
+      "files": {
+        "agent.json": {
+          "sha256": "82a4b47e565ccc58bcccb68ffba90ae67e3f0894f87c13e9d6ad88949e691e35",
+          "bytes": 3836
+        },
+        "meta.json": {
+          "sha256": "7ac30ed855ee89594adb60848098aec12e6bc764af1ea22011acbe24990b72fa",
+          "bytes": 443
+        }
+      }
+    },
+    {
+      "id": "support/support",
+      "slug": "support",
+      "area": "support",
+      "title": "Atendente",
+      "summary": "Responde dúvidas frequentes com calma e pergunta antes de enviar.",
+      "icon": "headset",
+      "tone": "green",
+      "highlights": [
+        "Respostas rápidas",
+        "Tom acolhedor",
+        "Pergunta antes de enviar"
+      ],
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "path": "support/support",
+      "files": {
+        "agent.json": {
+          "sha256": "03d2ebfe81ae826d2474190e39dba2a9d5297db2157d9e3775582ca0c89b5053",
+          "bytes": 2986
+        },
+        "meta.json": {
+          "sha256": "b7512776aa8c6e00cf8f976b78442abc5902ac41d0b28d21d182b62b166635c7",
+          "bytes": 401
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slides",
+  "title": "Apresentação",
+  "description": "Um slide por vez com navegação por botões e teclado, foco em uma ideia por tela.",
+  "icon": "presentation",
+  "category": "show",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js"
+  ]
+}

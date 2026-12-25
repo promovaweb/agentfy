@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Ata curta e fiel",
+    "Tarefas com responsável",
+    "Marca o que ficou em dúvida"
+  ],
+  "icon": "mic",
+  "id": "admin/meeting-secretary",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "meeting-secretary",
+  "summary": "Entrega a ata e a lista de tarefas a partir das anotações ou da transcrição.",
+  "title": "Secretário de reuniões",
+  "tone": "rose",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Passo a passo do erro",
+    "Celular e computador",
+    "Do mais grave ao menor"
+  ],
+  "icon": "clipboard-check",
+  "id": "sites/tester",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "tester",
+  "summary": "Testa como um cliente usaria e entrega a lista do que quebrou, com o passo a passo.",
+  "title": "Testador",
+  "tone": "amber",
+  "version": "1.0.0"
+}

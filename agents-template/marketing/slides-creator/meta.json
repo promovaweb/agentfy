@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma ideia por tela",
+    "Fala de quem apresenta",
+    "Cabe no tempo pedido"
+  ],
+  "icon": "sparkles",
+  "id": "marketing/slides-creator",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "slides-creator",
+  "summary": "Transforma um assunto em apresentação pronta para montar, com tela e fala.",
+  "title": "Criador de apresentações",
+  "tone": "violet",
+  "version": "1.0.0"
+}

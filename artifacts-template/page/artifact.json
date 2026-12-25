@@ -1,0 +1,15 @@
+{
+  "id": "page",
+  "title": "Prévia de página",
+  "description": "Visualização de uma página web completa em computador, tablet e celular.",
+  "icon": "monitor",
+  "category": "show",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "screens.js"
+  ]
+}

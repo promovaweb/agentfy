@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página interativa — Prévia</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="mx-auto max-w-4xl px-6 py-8 space-y-6">
+    <header class="space-y-1">
+      <h1 class="text-2xl font-semibold">Simulador de retorno de campanha</h1>
+      <p class="text-sm text-muted-foreground">Multiplica o número estimado de pedidos pelo valor médio e subtrai o investimento informado.</p>
+    </header>
+    <div class="grid gap-6 md:grid-cols-2">
+      <section class="rounded-xl border border-border bg-card p-5 space-y-4">
+        <label class="block text-sm space-y-1">
+          <span>Investimento (R$)</span>
+          <input id="inv" type="number" value="2000" class="w-full rounded-lg border border-border bg-background px-3 py-2">
+        </label>
+        <label class="block text-sm space-y-1">
+          <span>Pedidos estimados</span>
+          <input id="qty" type="number" value="45" class="w-full rounded-lg border border-border bg-background px-3 py-2">
+        </label>
+        <label class="block text-sm space-y-1">
+          <span>Valor médio por pedido (R$)</span>
+          <input id="ticket" type="number" value="180" class="w-full rounded-lg border border-border bg-background px-3 py-2">
+        </label>
+      </section>
+      <section class="rounded-xl border border-border bg-card p-5 flex flex-col justify-center space-y-2">
+        <p class="text-xs text-muted-foreground">Saldo estimado</p>
+        <p id="out" class="text-3xl font-semibold">R$ 6.100,00</p>
+      </section>
+    </div>
+  </main>
+  <script>
+    const fmt = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+    const inv = document.getElementById("inv");
+    const qty = document.getElementById("qty");
+    const ticket = document.getElementById("ticket");
+    const out = document.getElementById("out");
+    const calc = () => {
+      const total = Number(qty.value || 0) * Number(ticket.value || 0) - Number(inv.value || 0);
+      out.textContent = fmt.format(total);
+    };
+    [inv, qty, ticket].forEach((el) => el.addEventListener("input", calc));
+    calc();
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pesquisa cada empresa",
+    "Mensagem sob medida",
+    "Você confere e envia"
+  ],
+  "icon": "user-search",
+  "id": "sales/prospector",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "prospector",
+  "summary": "Encontra empresas que combinam com a sua e escreve a primeira mensagem para cada uma.",
+  "title": "Pré-vendedor",
+  "tone": "blue",
+  "version": "1.0.0"
+}

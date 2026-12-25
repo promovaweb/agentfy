@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Custo e margem por item",
+    "Compara cenários",
+    "A decisão do preço é sua"
+  ],
+  "icon": "wallet",
+  "id": "sales/pricing-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "pricing-analyst",
+  "summary": "Mostra quanto custa, quanto sobra e o que muda em cada cenário de preço.",
+  "title": "Analista de preços",
+  "tone": "amber",
+  "version": "1.0.0"
+}

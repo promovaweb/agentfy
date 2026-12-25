@@ -1,0 +1,15 @@
+{
+  "id": "print",
+  "title": "Documento para impressão",
+  "description": "Folhas A4 com margens, cabeçalho, rodapé, numeração e botão de imprimir ou PDF.",
+  "icon": "printer",
+  "category": "read",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "print.js"
+  ]
+}

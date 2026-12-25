@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Edição pronta para conferir",
+    "Três opções de assunto",
+    "Você revisa e envia"
+  ],
+  "icon": "newspaper",
+  "id": "content/newsletter-editor",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "newsletter-editor",
+  "summary": "Prepara a edição da newsletter no formato de sempre, pronta para você conferir e enviar.",
+  "title": "Editor de newsletter",
+  "tone": "teal",
+  "version": "1.0.0"
+}

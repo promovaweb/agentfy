@@ -6,7 +6,7 @@ description: Orienta como formular perguntas claras quando faltar definição da
 
 # Perguntas para a pessoa no Agentfy
 
-Use esta skill sempre que uma tarefa tiver ambiguidade relevante que mude o resultado esperado e exija escolha da pessoa.
+Use esta skill sempre que um pedido tiver ambiguidade relevante que mude o resultado esperado e exija escolha da pessoa.
 
 ## Como formular boas perguntas
 
@@ -21,7 +21,7 @@ Para consultar perguntas abertas e acompanhar a conversa:
 
 - CLI: `agentfy questions list --space <space-id> --json`
 - CLI: `agentfy questions show <question-id> --json`
-- CLI: `agentfy tasks comments add <task-id> --text "<pergunta objetiva>" --json`
+- CLI: `agentfy automations comments add <task-id> --text "<pergunta objetiva>" --json`
 - MCP: `questions_list`, `questions_show`, `tasks_comments_add`
 
 Nunca responda uma pergunta aberta em nome da pessoa sem instrução explícita.

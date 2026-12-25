@@ -23,7 +23,7 @@
 </p>
 
 O Agentfy é um aplicativo que roda no seu computador ou servidor e transforma
-pedidos em tarefas para agentes. Cada agente trabalha com um programa de IA, como
+pedidos em automações para agentes. Cada agente trabalha com um programa de IA, como
 o Claude Code ou o Codex. Você escreve o que precisa, acompanha a conversa, responde
 às perguntas do agente e recebe os arquivos e as páginas que ele fez.
 
@@ -31,13 +31,18 @@ o Claude Code ou o Codex. Você escreve o que precisa, acompanha a conversa, res
 
 ## O que dá para fazer
 
-- **Pedir e acompanhar.** Cada pedido vira uma tarefa, com conversa, arquivos e
-  o que mudou. O quadro mostra o que está parado, rodando ou à sua espera.
+- **Trabalhar de quatro jeitos.** Converse no Chat, junte um assunto em um
+  Projeto, deixe um Assistente de olho em algo ou peça uma Automação. O guia
+  [Jeitos de trabalhar](docs/jeitos-de-trabalhar.md) mostra quando usar cada um.
+- **Pedir e acompanhar.** Um pedido solto abre uma conversa. Um trabalho com
+  entrega vira uma automação, com conversa, arquivos e o que mudou. O quadro
+  mostra o que está parado, rodando ou à sua espera.
 - **Escolher o formato do resultado.** Além da conversa, o agente pode entregar
-  um de quinze tipos de página: relatório, tabela, apresentação, galeria e outros.
-- **Montar uma equipe.** Contrate agentes a partir de 56 vagas prontas ou do
-  zero. Cada um tem a própria ficha e lembra o que você anotou.
-- **Agendar.** Uma tarefa roda na hora marcada, uma vez ou com repetição,
+  um de quinze tipos de página: relatório, tabela, apresentação, galeria e outros. O
+  [catálogo](docs/catalogo.md) traz mais tipos para instalar.
+- **Montar uma equipe.** Contrate agentes a partir de 56 vagas prontas, do
+  [catálogo](docs/catalogo.md) ou do zero. Cada um tem a própria ficha e lembra o que você anotou.
+- **Agendar.** Uma automação roda na hora marcada, uma vez ou com repetição,
   enquanto o Agentfy estiver ligado.
 - **Separar por cliente ou projeto.** Cada espaço tem a sua pasta, as suas pessoas
   e uma pasta `conhecimento/`, com o que os agentes devem consultar.
@@ -46,15 +51,15 @@ o Claude Code ou o Codex. Você escreve o que precisa, acompanha a conversa, res
 
 ![Menu com os formatos de resultado que podem ser pedidos ao agente](docs/assets/formatos-de-resultado.png)
 
-![Tarefa em execução, com a conversa à esquerda e a apresentação pedida à direita](docs/assets/tarefa-em-execucao.png)
+![Automação em execução, com a conversa à esquerda e a apresentação pedida à direita](docs/assets/tarefa-em-execucao.png)
 
 ## Antes de instalar
 
-| Você precisa de | Para quê |
-| --- | --- |
-| [Herdr Core](https://herdr.dev/) (`hc`) 0.1.23 ou mais novo | abrir os terminais onde os agentes trabalham |
-| Um programa de IA, como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Codex](https://github.com/openai/codex), [OpenCode](https://opencode.ai/) ou Antigravity CLI | fazer o trabalho pedido |
-| [Git](https://git-scm.com/downloads) 2.45 ou mais novo, opcional | guardar versões das pastas |
+| Você precisa de                                                                                                                                                                      | Para quê                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- |
+| [Herdr Core](https://herdr.dev/) (`hc`) 0.1.23 ou mais novo                                                                                                                          | abrir os terminais onde os agentes trabalham |
+| Um programa de IA, como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Codex](https://github.com/openai/codex), [OpenCode](https://opencode.ai/) ou Antigravity CLI | fazer o trabalho pedido                      |
+| [Git](https://git-scm.com/downloads) 2.45 ou mais novo, opcional                                                                                                                     | guardar versões das pastas                   |
 
 Depois de instalar o Agentfy, rode `agentfy herdr install` para ele instalar o Herdr
 Core. O Agentfy funciona em Linux e macOS. No Windows, ele roda dentro do
@@ -63,7 +68,7 @@ Core. O Agentfy funciona em Linux e macOS. No Windows, ele roda dentro do
 ## Instalação
 
 Baixe o arquivo do seu sistema na
-[versão mais nova](https://github.com/promovaweb/agentfy-core/releases/latest).
+[versão mais nova](https://github.com/promovaweb/agentfy/releases/latest).
 
 | Sistema | Arquivo | Onde colocar |
 | --- | --- | --- |
@@ -139,8 +144,8 @@ Agentfy a ajusta e mostra o que mudou.
 ```bash
 agentfy spaces create --name "Padaria" --path /srv/clientes/padaria
 agentfy spaces list
-agentfy tasks create --space <id> --text "Resuma as vendas de dezembro" --run
-agentfy tasks list
+agentfy automations create --space <id> --text "Resuma as vendas de dezembro" --run
+agentfy automations list
 ```
 
 Todo comando aceita `--help` e `--json`. O [guia de comandos](docs/comandos.md) mostra
@@ -149,7 +154,7 @@ os mais usados e os [códigos de saída](docs/comandos.md#códigos-de-saída), p
 ## Ligar a outros programas de IA
 
 O Agentfy tem um servidor MCP, a ligação que deixa outro programa de IA consultar
-e criar tarefas. Para um programa na mesma máquina, acrescente à configuração
+e criar automações. Para um programa na mesma máquina, acrescente à configuração
 dele:
 
 ```json
@@ -176,7 +181,7 @@ acrescenta outras em **Configurações › Habilidades**. Veja o
 
 ## Onde ficam os seus dados
 
-Usuários, tarefas, anexos e configurações ficam em `~/.agentfy/`, na máquina
+Usuários, automações, anexos e configurações ficam em `~/.agentfy/`, na máquina
 onde o Agentfy roda. A variável `AGENTFY_HOME` troca essa pasta. Os arquivos dos
 espaços continuam nas pastas que você escolheu.
 
@@ -192,7 +197,7 @@ passo e a lista do que há em cada pasta estão em
 
 - **Dúvidas:** [Discord da Promovaweb](https://promovaweb.com/discord).
 - **Problemas e pedidos:** abra uma
-  [issue](https://github.com/promovaweb/agentfy-core/issues). Inclua a versão, o
+  [issue](https://github.com/promovaweb/agentfy/issues). Inclua a versão, o
   sistema e o resultado de `agentfy doctor`.
 - **Novidades:** [CHANGELOG.md](CHANGELOG.md).
 

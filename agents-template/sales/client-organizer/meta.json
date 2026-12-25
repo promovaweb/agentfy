@@ -1,0 +1,17 @@
+{
+  "area": "sales",
+  "author": "Promovaweb",
+  "highlights": [
+    "Lista sem repetições",
+    "Próximo passo de cada um",
+    "Dados ficam no espaço"
+  ],
+  "icon": "contact",
+  "id": "sales/client-organizer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "client-organizer",
+  "summary": "Arruma a lista de clientes e mostra quem precisa de resposta.",
+  "title": "Organizador de clientes",
+  "tone": "slate",
+  "version": "1.0.0"
+}

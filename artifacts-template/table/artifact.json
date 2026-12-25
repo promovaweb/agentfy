@@ -1,0 +1,15 @@
+{
+  "id": "table",
+  "title": "Tabela",
+  "description": "Tabela com busca, ordenação por coluna e soma automática no rodapé.",
+  "icon": "table",
+  "category": "see",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "lists.js"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Vaga clara e honesta",
+    "Mesmas perguntas para todos",
+    "A escolha é sua"
+  ],
+  "icon": "users",
+  "id": "admin/recruiter",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "recruiter",
+  "summary": "Escreve a vaga, prepara a entrevista e compara candidatos só pelo que o trabalho pede.",
+  "title": "Recrutador",
+  "tone": "violet",
+  "version": "1.0.0"
+}

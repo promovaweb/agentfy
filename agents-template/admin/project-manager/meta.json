@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo toda semana",
+    "Pendência com responsável",
+    "Avisa atraso cedo"
+  ],
+  "icon": "folder-kanban",
+  "id": "admin/project-manager",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "project-manager",
+  "summary": "Mantém prazos e pendências em ordem e entrega um resumo por semana.",
+  "title": "Gerente de projetos",
+  "tone": "teal",
+  "version": "1.0.0"
+}

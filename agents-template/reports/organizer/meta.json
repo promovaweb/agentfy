@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pergunta antes de apagar",
+    "Nomes padronizados",
+    "Rápido e direto"
+  ],
+  "icon": "folder-kanban",
+  "id": "reports/organizer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "organizer",
+  "summary": "Coloca arquivos nas pastas certas com nomes padronizados.",
+  "title": "Organizador de arquivos",
+  "tone": "slate",
+  "version": "1.0.0"
+}

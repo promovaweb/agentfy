@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Relatório do servidor",
+    "Explica cada comando",
+    "Pede antes de agir"
+  ],
+  "icon": "server",
+  "id": "sites/server-keeper",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "server-keeper",
+  "summary": "Confere a saúde do servidor, explica o que encontrou e pede antes de agir.",
+  "title": "Cuidador do servidor",
+  "tone": "slate",
+  "version": "1.0.0"
+}

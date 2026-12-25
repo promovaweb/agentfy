@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Boas-vindas ao cliente",
+    "Mensagem no dia certo",
+    "Você confere e envia"
+  ],
+  "icon": "handshake",
+  "id": "support/after-sales",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "after-sales",
+  "summary": "Prepara o contato com o cliente depois da compra, das boas-vindas ao pedido de avaliação.",
+  "title": "Pós-venda",
+  "tone": "green",
+  "version": "1.0.0"
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apresentação</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="min-h-screen flex flex-col justify-between p-8">
+    <div id="slide-stage" class="flex-1 flex items-center justify-center">
+      <section data-slide class="max-w-3xl text-center space-y-4">
+        <h1 class="text-3xl font-semibold">{{titulo}}</h1>
+        <p class="text-lg text-muted-foreground">{{subtitulo}}</p>
+      </section>
+      <section data-slide class="hidden max-w-3xl space-y-4">
+        <h2 class="text-2xl font-semibold">{{proximo_passo}}</h2>
+        <p class="text-base text-muted-foreground">{{detalhe}}</p>
+      </section>
+    </div>
+    <footer class="flex items-center justify-between border-t border-border pt-4 text-sm">
+      <button id="prev" class="rounded-lg border border-border px-3 py-1.5">Anterior</button>
+      <span id="counter" class="text-muted-foreground">1 / 2</span>
+      <button id="next" class="rounded-lg bg-primary text-primary-foreground px-3 py-1.5">Próximo</button>
+    </footer>
+  </main>
+  <script>
+    const slides = [...document.querySelectorAll("[data-slide]")];
+    let idx = 0;
+    const render = () => {
+      slides.forEach((s, i) => s.classList.toggle("hidden", i !== idx));
+      document.getElementById("counter").textContent = (idx + 1) + " / " + slides.length;
+    };
+    document.getElementById("prev").onclick = () => { idx = Math.max(0, idx - 1); render(); };
+    document.getElementById("next").onclick = () => { idx = Math.min(slides.length - 1, idx + 1); render(); };
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { idx = Math.min(slides.length - 1, idx + 1); render(); }
+      if (e.key === "ArrowLeft") { idx = Math.max(0, idx - 1); render(); }
+    });
+  </script>
+</body>
+</html>

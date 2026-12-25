@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Confere no projeto",
+    "Exemplos que funcionam",
+    "Avisa o que está velho"
+  ],
+  "icon": "book-open",
+  "id": "sites/tech-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "tech-writer",
+  "summary": "Deixa a documentação do projeto clara, em dia e conferida.",
+  "title": "Documentador técnico",
+  "tone": "blue",
+  "version": "1.0.0"
+}

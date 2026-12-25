@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Uma resposta por pergunta",
+    "Versão curta e completa",
+    "Você copia e envia"
+  ],
+  "icon": "message",
+  "id": "support/reply-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "reply-writer",
+  "summary": "Transforma as perguntas repetidas em respostas prontas para copiar.",
+  "title": "Criador de respostas prontas",
+  "tone": "blue",
+  "version": "1.0.0"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "report",
+  "title": "Relatório",
+  "description": "Resumo executivo com conclusão no topo, números em destaque, seções claras e próximos passos.",
+  "icon": "file-text",
+  "category": "read",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "icons.js"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Respostas rápidas",
+    "Tom acolhedor",
+    "Pergunta antes de enviar"
+  ],
+  "icon": "headset",
+  "id": "support/support",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "support",
+  "summary": "Responde dúvidas frequentes com calma e pergunta antes de enviar.",
+  "title": "Atendente",
+  "tone": "green",
+  "version": "1.0.0"
+}

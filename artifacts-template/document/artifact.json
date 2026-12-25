@@ -1,0 +1,14 @@
+{
+  "id": "document",
+  "title": "Documento",
+  "description": "Leitura longa com coluna confortável, hierarquia de títulos e sumário.",
+  "icon": "book-open",
+  "category": "read",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js"
+  ]
+}

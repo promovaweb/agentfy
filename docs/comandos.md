@@ -1,7 +1,7 @@
 # Guia de comandos
 
 Tudo o que você faz no dia a dia está nas telas do Agentfy. Este guia é para quem
-também quer usar o terminal: ligar o programa, criar tarefas por lá ou montar
+também quer usar o terminal: ligar o programa, criar automações por lá ou montar
 rotinas.
 
 Aqui estão os comandos mais usados, na ordem em que costumam aparecer. Para ver o
@@ -9,15 +9,15 @@ resto, acrescente `--help` a qualquer um:
 
 ```bash
 agentfy --help
-agentfy tasks --help
-agentfy tasks create --help
+agentfy automations --help
+agentfy automations create --help
 ```
 
 As mensagens dos comandos são em inglês.
 
 ## Antes de começar
 
-- **`<id>` é um código.** Espaços, tarefas e perguntas têm um código longo, que
+- **`<id>` é um código.** Espaços, automações e perguntas têm um código longo, que
   aparece na primeira coluna das listas. Copie-o no lugar de `<id>`.
 - **Quem está agindo.** O terminal não pede senha: age em nome do primeiro dono da
   instalação. Nos comandos que mexem nos seus dados, `--as <usuário>` age em nome
@@ -84,31 +84,58 @@ agentfy spaces members <id> --set ana,bia
 - `agentfy spaces archive <id>` tira o espaço de uso sem apagar a pasta.
   `agentfy spaces restore <id>` traz de volta.
 
-## Tarefas
+## Chat, projetos e assistentes
+
+O Agentfy tem quatro [jeitos de trabalhar](jeitos-de-trabalhar.md). Cada um tem o
+seu comando. As automações estão na seção seguinte.
 
 ```bash
-agentfy tasks create --space <id> --text "Resuma as vendas de dezembro" --run
-agentfy tasks list
-agentfy tasks show <id>
+agentfy chat create --space <id> --message "Quanto cobrar pelo pão de queijo?"
+agentfy chat list
+agentfy chat send <id> --text "E no atacado?"
+agentfy projects create --space <id> --name "Cardápio de verão"
+agentfy projects conversations create <id> --message "Sugira três sobremesas geladas"
+agentfy assistants create --space <id> --name "Vigia do estoque" --interval 60
+agentfy assistants run-now <id>
 ```
 
-Com `--run`, o agente começa na hora. Sem ele, a tarefa fica parada, à espera.
-Para um pedido longo, escreva o texto num arquivo e use `--text-file pedido.txt`.
+- `chat create` abre uma conversa e já envia a primeira mensagem. `chat send`
+  continua a mesma conversa.
+- `projects conversations create` abre uma conversa dentro do projeto, que começa
+  com a memória dele.
+- `assistants create` cria um assistente que acorda a cada 60 minutos.
+  `assistants run-now` faz uma rodada na hora, sem esperar.
 
-| Comando | O que faz |
-| --- | --- |
-| `agentfy tasks board` | mostra o quadro, com uma coluna por estado |
-| `agentfy tasks run <id>` | põe o agente para trabalhar numa tarefa parada |
-| `agentfy tasks stop <id>` | pede ao agente que pare |
-| `agentfy tasks adjust <id> --text "..."` | pede um ajuste no que ele entregou |
-| `agentfy tasks complete <id>` | marca como concluída |
-| `agentfy tasks reopen <id>` | volta uma tarefa concluída para parada |
-| `agentfy tasks archive <id>` | tira das listas, sem apagar |
-
-Para mandar um arquivo junto com a tarefa:
+## Automações
 
 ```bash
-agentfy attachments add <id-da-tarefa> ./vendas.xlsx
+agentfy automations create --space <id> --text "Resuma as vendas de dezembro" --run
+agentfy automations list
+agentfy automations show <id>
+```
+
+O grupo `agentfy automations` também atende por `agentfy tasks`, o nome
+antigo: os dois fazem a mesma coisa.
+
+Com `--run`, o agente começa na hora. Sem ele, a automação fica parada, à espera.
+Para um pedido longo, escreva o texto num arquivo e use `--text-file pedido.txt`.
+
+| Comando                                           | O que faz                                         |
+| ------------------------------------------------- | ------------------------------------------------- |
+| `agentfy automations board`                       | mostra o quadro, com uma coluna por estado        |
+| `agentfy automations run <id>`                    | põe o agente para trabalhar numa automação parada |
+| `agentfy automations stop <id>`                   | pede ao agente que pare                           |
+| `agentfy automations adjust <id> --text "..."`    | pede um ajuste no que ele entregou                |
+| `agentfy automations agents set <id> --agent ...` | escolhe até 5 agentes para trabalhar juntos       |
+| `agentfy automations usage <id>`                  | mostra o uso e o tempo de cada agente             |
+| `agentfy automations complete <id>`               | marca como concluída                              |
+| `agentfy automations reopen <id>`                 | volta uma automação concluída para parada         |
+| `agentfy automations archive <id>`                | tira das listas, sem apagar                       |
+
+Para mandar um arquivo junto com a automação:
+
+```bash
+agentfy attachments add <id-da-automação> ./vendas.xlsx
 ```
 
 ## Perguntas
@@ -129,7 +156,7 @@ comando diz qual dos dois aconteceu.
 
 ## Artefatos
 
-Um artefato é uma página com o resultado da tarefa: relatório, tabela,
+Um artefato é uma página com o resultado da automação: relatório, tabela,
 apresentação e outros formatos.
 
 ```bash
@@ -138,7 +165,9 @@ agentfy artifacts list --task <id>
 agentfy artifacts export <id-do-artefato> --out ./vendas.html
 ```
 
-- `request` pede a página ao agente da tarefa. Sem `--kind`, ele escolhe o formato.
+- `request` pede a página ao agente da automação. Sem `--kind`, ele escolhe o formato.
+- `agentfy artifacts kinds` lista os tipos que podem ir em `--kind`. Para instalar
+  outros, veja [Agentes prontos e tipos de artefato](catalogo.md).
 - `export` salva um arquivo que abre em qualquer navegador, mesmo sem o Agentfy.
 - `agentfy artifacts versions <id-do-artefato>` lista as versões. As antigas ficam
   guardadas.
@@ -151,16 +180,20 @@ trabalhar. O Claude Code, o Codex e os outros são os programas de IA que eles u
 ```bash
 agentfy agents openings
 agentfy agents create --opening writer --name "Marina"
-agentfy tasks create --space <id> --text "Escreva o post da semana" --collaborator marina --run
+agentfy automations create --space <id> --text "Escreva o post da semana" --collaborator marina --run
 ```
 
 `openings` lista as vagas prontas. O código da primeira coluna vai em `--opening`.
-Depois de contratar, use o nome curto do agente, como `marina`. Na tarefa, ele vai em
+Depois de contratar, use o nome curto do agente, como `marina`. Na automação, ele vai em
 `--collaborator`.
+
+Para contratar do catálogo na internet, use `agentfy catalog agents list` e
+`agentfy catalog agents install <área>/<nome>`. O
+[guia do catálogo](catalogo.md) explica a atualização.
 
 `agentfy collaborators` é o nome antigo do mesmo comando e continua funcionando.
 
-Para ele se lembrar de algo nas próximas tarefas:
+Para ele se lembrar de algo nas próximas automações:
 
 ```bash
 agentfy agents notes add marina --text "Trate o cliente por você"
@@ -168,14 +201,14 @@ agentfy agents notes add marina --text "Trate o cliente por você"
 
 ## Agenda
 
-Uma tarefa pode rodar sozinha, uma vez ou com repetição. O Agentfy precisa estar
+Uma automação pode rodar sozinha, uma vez ou com repetição. O Agentfy precisa estar
 ligado na hora marcada.
 
 ```bash
-agentfy tasks schedule set <id> --at "2027-01-15 08:00"
-agentfy tasks schedule set <id> --daily 08:00
-agentfy tasks schedule set <id> --weekdays mon,wed --time 08:30
-agentfy tasks schedule set <id> --monthly last --time 18:00
+agentfy automations schedule set <id> --at "2027-01-15 08:00"
+agentfy automations schedule set <id> --daily 08:00
+agentfy automations schedule set <id> --weekdays mon,wed --time 08:30
+agentfy automations schedule set <id> --monthly last --time 18:00
 ```
 
 Os dias da semana são em inglês: `mon`, `tue`, `wed`, `thu`, `fri`, `sat` e `sun`.
@@ -184,12 +217,12 @@ usar outro, acrescente `--timezone America/Sao_Paulo`.
 
 | Comando | O que faz |
 | --- | --- |
-| `agentfy tasks schedule list` | lista o que está agendado |
-| `agentfy tasks schedule preview --daily 08:00` | mostra as próximas datas, sem salvar |
-| `agentfy tasks schedule pause <id>` | pausa uma repetição |
-| `agentfy tasks schedule resume <id>` | retoma |
-| `agentfy tasks schedule run-now <id>` | roda agora, sem esperar a hora |
-| `agentfy tasks schedule remove <id>` | tira da agenda |
+| `agentfy automations schedule list` | lista o que está agendado |
+| `agentfy automations schedule preview --daily 08:00` | mostra as próximas datas, sem salvar |
+| `agentfy automations schedule pause <id>` | pausa uma repetição |
+| `agentfy automations schedule resume <id>` | retoma |
+| `agentfy automations schedule run-now <id>` | roda agora, sem esperar a hora |
+| `agentfy automations schedule remove <id>` | tira da agenda |
 
 ## Habilidades
 

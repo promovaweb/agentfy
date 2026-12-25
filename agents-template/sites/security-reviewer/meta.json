@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Só no projeto do espaço",
+    "Do mais grave ao menor",
+    "Nunca mostra senha"
+  ],
+  "icon": "shield-check",
+  "id": "sites/security-reviewer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "security-reviewer",
+  "summary": "Lê o projeto atrás de falhas de segurança e entrega a lista do que corrigir primeiro.",
+  "title": "Revisor de segurança",
+  "tone": "rose",
+  "version": "1.0.0"
+}

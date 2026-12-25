@@ -3,6 +3,45 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.12.0] - 2026-12-24
+
+O Agentfy ganha quatro jeitos de trabalhar com IA, e você escolhe o que
+combina com cada trabalho. O guia
+[Jeitos de trabalhar](docs/jeitos-de-trabalhar.md) explica quando usar cada um.
+
+- **Chat.** Conversas avulsas, como num aplicativo de conversa com IA. Cada
+  uma guarda o histórico, os arquivos e os artefatos numa pasta própria, e
+  você volta a ela quando quiser. Os anexos que você envia chegam ao
+  programa de IA. Numa pasta nova, a pergunta "confia nesta pasta?" do
+  programa aparece na tela para você responder.
+- **Projetos.** Para um assunto que dura. Um projeto reúne arquivos, várias
+  conversas que dividem a mesma memória, agentes e automações.
+- **Assistentes.** Um assistente acorda de tempos em tempos, faz as
+  verificações que você definiu e conta o que achou, sempre na mesma
+  conversa. Cada verificação começa em "só avisar"; você libera "pode agir
+  sozinho" uma a uma. "Só avisar" é uma orientação firme à IA, não uma trava
+  do sistema.
+- **Automações.** É o novo nome das tarefas: trabalhos com etapas, agenda e
+  entrega. O comando `agentfy automations` faz o mesmo que `agentfy tasks`,
+  que continua funcionando.
+- **Vários agentes juntos.** Uma automação, ou uma etapa dela, pode ter até
+  cinco agentes trabalhando ao mesmo tempo, com o gasto de cada um. Em
+  Configurações você define quantos agentes podem rodar juntos no
+  computador; o padrão é quatro.
+- **Biblioteca de conhecimento.** Bases com textos, imagens e PDFs que você
+  liga a uma conversa, um projeto, um assistente, uma automação ou um agente.
+- **Aprendizados da semana.** A IA anota o que aprendeu nos trabalhos. Você
+  revisa, corrige ou descarta, e só o que foi revisado orienta os próximos.
+- **Catálogo de agentes e de tipos de artefato.** Este repositório passa a
+  ter 56 agentes prontos e 15 tipos de artefato, que você instala pela tela.
+  O guia [Catálogo](docs/catalogo.md) mostra como usar, e o
+  [CONTRIBUTING](CONTRIBUTING.md) ensina a enviar o seu por pull request.
+- **Menu novo.** O menu agrupa os quatro jeitos, o botão "Novo" abre
+  qualquer um deles e a Visão Geral mostra o que está acontecendo em cada um.
+- **Endereço novo.** Este repositório passou a se chamar
+  `promovaweb/agentfy`. O endereço antigo redireciona, e quem já instalou
+  continua recebendo as atualizações.
+
 ## [0.11.0] - 2026-12-24
 
 Os membros da equipe com ficha passam a se chamar **agentes**, no lugar de

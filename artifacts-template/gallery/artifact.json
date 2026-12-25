@@ -1,0 +1,15 @@
+{
+  "id": "gallery",
+  "title": "Galeria de imagens",
+  "description": "Grade de imagens embutidas com legendas e visualização em tamanho grande.",
+  "icon": "images",
+  "category": "see",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "gallery.js"
+  ]
+}

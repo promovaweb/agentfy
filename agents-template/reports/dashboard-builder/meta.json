@@ -1,0 +1,17 @@
+{
+  "area": "reports",
+  "author": "Promovaweb",
+  "highlights": [
+    "Números em gráfico",
+    "Diz de onde veio cada um",
+    "Atualiza quando você pedir"
+  ],
+  "icon": "bar-chart",
+  "id": "reports/dashboard-builder",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "dashboard-builder",
+  "summary": "Transforma planilhas em um painel que mostra o que mudou e de onde veio cada número.",
+  "title": "Criador de painéis",
+  "tone": "violet",
+  "version": "1.0.0"
+}

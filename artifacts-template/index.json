@@ -1,0 +1,525 @@
+{
+  "format": "agentfy.catalog.artifacts/1",
+  "items": [
+    {
+      "id": "cards",
+      "slug": "cards",
+      "title": "Galeria de cartões",
+      "description": "Coleção de itens com busca instantânea e filtros por etiquetas.",
+      "icon": "layout-grid",
+      "category": "see",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "lists.js"
+      ],
+      "path": "cards",
+      "files": {
+        "artifact.json": {
+          "sha256": "425ba080634b4c832e54c794b593552b635a47ec91abac4319715866599dee27",
+          "bytes": 345
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "6780a9f155c7e9cc37a34d882a6ac9cca21987b54080019f301ead9388f84556",
+          "bytes": 295
+        },
+        "template.html": {
+          "sha256": "e92982294c1b6e33d8aa7a9fa0fb8f9e9c5494f5e6d4021299d4b7550c6bac52",
+          "bytes": 1299
+        },
+        "preview.html": {
+          "sha256": "6cf41728f2ed199f71c57d87c33a3cde5586df09b383fa462592d52e87491daa",
+          "bytes": 2336
+        }
+      }
+    },
+    {
+      "id": "checklist",
+      "slug": "checklist",
+      "title": "Lista de conferência",
+      "description": "Itens marcáveis agrupados por etapa com contador de progresso.",
+      "icon": "check-square",
+      "category": "check",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js"
+      ],
+      "path": "checklist",
+      "files": {
+        "artifact.json": {
+          "sha256": "e095d8619e54c2c3dd85f7d1ddaa046da29da3f0967013faf1efb1a7e07c5814",
+          "bytes": 335
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "7060edb115380a5a8ed88d1aa8308cb439b543038d51c41d2af51389fdbc5e3f",
+          "bytes": 248
+        },
+        "template.html": {
+          "sha256": "2651c0a1093e58636ebc2c27bf8e7dbd6e942d3bb38341174c57f9ad47145734",
+          "bytes": 1369
+        },
+        "preview.html": {
+          "sha256": "3eeca437d983092330179271ea66e055326d7b46437b0062eddc4819c5d485b9",
+          "bytes": 1967
+        }
+      }
+    },
+    {
+      "id": "compare",
+      "slug": "compare",
+      "title": "Antes e depois",
+      "description": "Duas versões lado a lado com destaque claro do que mudou e do motivo.",
+      "icon": "columns-2",
+      "category": "check",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js"
+      ],
+      "path": "compare",
+      "files": {
+        "artifact.json": {
+          "sha256": "8fab63852865d6bf89a2b1e957479e35c4be8a3a8aab80f3b58464ffbe0b3d9c",
+          "bytes": 330
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "9d096856f95e46c3f46dcb7c8442c91f9d72f75301545e5a84827d0b001f51a7",
+          "bytes": 222
+        },
+        "template.html": {
+          "sha256": "8c39731b2f019a4a932e63b2370218f7977fdbf3a9e4dbe9cfc02432d59fb165",
+          "bytes": 1140
+        },
+        "preview.html": {
+          "sha256": "e5b06bdca30d430ed0507e36d6b8ca78db04720660e1c7b0ef1467ef2f3562de",
+          "bytes": 1701
+        }
+      }
+    },
+    {
+      "id": "document",
+      "slug": "document",
+      "title": "Documento",
+      "description": "Leitura longa com coluna confortável, hierarquia de títulos e sumário.",
+      "icon": "book-open",
+      "category": "read",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js"
+      ],
+      "path": "document",
+      "files": {
+        "artifact.json": {
+          "sha256": "729fe2741a525124a89f5f70aca7f83e5dbcc794e0135e46fa76443e10c21ba8",
+          "bytes": 328
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "2797af8a894e81cc0385a86616afdfc16fd66b5286fecf6921ec683012cf91ee",
+          "bytes": 317
+        },
+        "template.html": {
+          "sha256": "f0b62edcf9125b16eb2750b570086b8f6ceb461a853e4303a9454eb7177c705b",
+          "bytes": 973
+        },
+        "preview.html": {
+          "sha256": "7d3ad9d3429645c13b0d413e6515a42b4276b1d03c67263100f48ea1cc92dae1",
+          "bytes": 1588
+        }
+      }
+    },
+    {
+      "id": "email",
+      "slug": "email",
+      "title": "Prévia de e-mail",
+      "description": "Cabeçalho de caixa de entrada e corpo do e-mail em computador e celular.",
+      "icon": "mail",
+      "category": "show",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "screens.js"
+      ],
+      "path": "email",
+      "files": {
+        "artifact.json": {
+          "sha256": "b35318035a687c0f3e47bc46d89a05e69b6a084256a656fc79d18f3dec729854",
+          "bytes": 346
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "24f6b22e86a3ee816be9d448e23befbb34bcc5a87a07fa562050c075d52221dd",
+          "bytes": 337
+        },
+        "template.html": {
+          "sha256": "f50f80b89c0580a7b77693154b8c0cf1d27cdb0b5e7607711ee9c69e6a3e19cd",
+          "bytes": 1358
+        },
+        "preview.html": {
+          "sha256": "059e12e0381c394e5cefc9eb4bcba2681a6ecaff0e4361dad92682f27d04c9ab",
+          "bytes": 1734
+        }
+      }
+    },
+    {
+      "id": "gallery",
+      "slug": "gallery",
+      "title": "Galeria de imagens",
+      "description": "Grade de imagens embutidas com legendas e visualização em tamanho grande.",
+      "icon": "images",
+      "category": "see",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "gallery.js"
+      ],
+      "path": "gallery",
+      "files": {
+        "artifact.json": {
+          "sha256": "ec6ab6493669a385da9083b782e373d0b89437a502b1957aff7516fce13ee8c4",
+          "bytes": 352
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "e662989e8467e1758842742cf65e5a9dd5faed0cf7c31422e24cb90b4d0b7c8f",
+          "bytes": 289
+        },
+        "template.html": {
+          "sha256": "a267465dbad5ed00c7d0e63124e6f2d628c46ccf733876b86587ca1797f2cdae",
+          "bytes": 1253
+        },
+        "preview.html": {
+          "sha256": "99e2b6659e220cab1853834326f094de51c7895d7066e9ac7cba528c2d4051b4",
+          "bytes": 2151
+        }
+      }
+    },
+    {
+      "id": "page",
+      "slug": "page",
+      "title": "Prévia de página",
+      "description": "Visualização de uma página web completa em computador, tablet e celular.",
+      "icon": "monitor",
+      "category": "show",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "screens.js"
+      ],
+      "path": "page",
+      "files": {
+        "artifact.json": {
+          "sha256": "074c0c32fe350c5ae62949bd5b8e6953389d30dc6950773f545de707c1e7af62",
+          "bytes": 351
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "b04493fd3e0438d0bb5ca468f2e4d9de43be83e66130c13afd052c870767ffbe",
+          "bytes": 306
+        },
+        "template.html": {
+          "sha256": "666b894ef60979a9bacf8f7ddef5d797d7fd77d9347608999ca33d18dae5bb24",
+          "bytes": 1157
+        },
+        "preview.html": {
+          "sha256": "5082a6fe2dd4ada0d1ede030a0b1cf8232e668cf5e5c06f25512fadfb2b63c4a",
+          "bytes": 1562
+        }
+      }
+    },
+    {
+      "id": "panel",
+      "slug": "panel",
+      "title": "Painel de números",
+      "description": "Indicadores principais com comparação de período e gráficos interativos.",
+      "icon": "bar-chart",
+      "category": "see",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "charts.js"
+      ],
+      "path": "panel",
+      "files": {
+        "artifact.json": {
+          "sha256": "0916f3597b7ea8a105597957126bf70d79f025fa54569c197959750a6e05950a",
+          "bytes": 353
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "bbceb6d5debff8ffa68ec6e21395a01a8f36504e02a42be277301ae37a546e18",
+          "bytes": 301
+        },
+        "template.html": {
+          "sha256": "16d0421ab3b14817ffc154780fdf903ce4b9fe033970a645319de930dc9c7a90",
+          "bytes": 1401
+        },
+        "preview.html": {
+          "sha256": "61e9408712d18075e3c1608468cb9de9a00aabe53b346fe2c684502111c9a9a4",
+          "bytes": 2154
+        }
+      }
+    },
+    {
+      "id": "print",
+      "slug": "print",
+      "title": "Documento para impressão",
+      "description": "Folhas A4 com margens, cabeçalho, rodapé, numeração e botão de imprimir ou PDF.",
+      "icon": "printer",
+      "category": "read",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "print.js"
+      ],
+      "path": "print",
+      "files": {
+        "artifact.json": {
+          "sha256": "26d918b705cc796917f6a0d96a562c0affd9c409e16c310f79678dc18604cc79",
+          "bytes": 366
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "79009acf5d0a02b6503f5ebe4c0d571b13d8067b43f3334a2b99e15057f742c5",
+          "bytes": 398
+        },
+        "template.html": {
+          "sha256": "ea4176cadd1726554507163bc11ccfdbed34255f509ded6681de1008940121fe",
+          "bytes": 618
+        },
+        "preview.html": {
+          "sha256": "b8bf3916b1656fb19eb7b6a0bcd64ef768e3de6b72c186a33c948648d68df5be",
+          "bytes": 1160
+        }
+      }
+    },
+    {
+      "id": "report",
+      "slug": "report",
+      "title": "Relatório",
+      "description": "Resumo executivo com conclusão no topo, números em destaque, seções claras e próximos passos.",
+      "icon": "file-text",
+      "category": "read",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "icons.js"
+      ],
+      "path": "report",
+      "files": {
+        "artifact.json": {
+          "sha256": "605fc1c084a622044ef35cdcc420c00a335c8c33c60770893b10f654e5cca658",
+          "bytes": 368
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "284a3de8448e0ed20a5e6dc516c9d99b12ddc80e5901d17f64483b2303ab53af",
+          "bytes": 452
+        },
+        "template.html": {
+          "sha256": "eed6c9023c9160ad0217a0da325e4b66395587be792658831bb2a21737709290",
+          "bytes": 1416
+        },
+        "preview.html": {
+          "sha256": "fed58ab95e6f2738eab7fb18ba3092054e12e7f55b40eed5ac390baf0eacc18a",
+          "bytes": 2684
+        }
+      }
+    },
+    {
+      "id": "slides",
+      "slug": "slides",
+      "title": "Apresentação",
+      "description": "Um slide por vez com navegação por botões e teclado, foco em uma ideia por tela.",
+      "icon": "presentation",
+      "category": "show",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js"
+      ],
+      "path": "slides",
+      "files": {
+        "artifact.json": {
+          "sha256": "ff53b02076e34c9e3951a5e4cf34c6380eeb5bc976cd195374d774d5a49cfca3",
+          "bytes": 344
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "30454ef0c78eef217965f31a2788e9afca7e5a3991ba42868cc0bc651a337157",
+          "bytes": 246
+        },
+        "template.html": {
+          "sha256": "97b78fb0cb4b38840427b5cdea0015203b3d2021e0835fc653a3744031ab2fa4",
+          "bytes": 2060
+        },
+        "preview.html": {
+          "sha256": "1f906344eb2e39b695f1da1558adb3d6b0cca291fde30aa5cdd55c8cfbe2d37b",
+          "bytes": 2597
+        }
+      }
+    },
+    {
+      "id": "social",
+      "slug": "social",
+      "title": "Prévia de compartilhamento",
+      "description": "Como um link aparece no WhatsApp, LinkedIn, Facebook e X.",
+      "icon": "share-2",
+      "category": "show",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "social.js"
+      ],
+      "path": "social",
+      "files": {
+        "artifact.json": {
+          "sha256": "f42c6add3b477c95f181f440f955c7615ceb1813cfb9761de3970d756ba88004",
+          "bytes": 343
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "0bf760cf8beeb2e7480ae5330979afe1cf2a97ba68e16939256aa5a1226a33fd",
+          "bytes": 290
+        },
+        "template.html": {
+          "sha256": "2ea4e861ac39c604bbce1b521bc3a097b5a56cf01e824ea719c671f216159577",
+          "bytes": 1442
+        },
+        "preview.html": {
+          "sha256": "544052a95eb07908279636ca6c742a87963e4e1d97e1ab9a0100a659de9ad176",
+          "bytes": 1684
+        }
+      }
+    },
+    {
+      "id": "table",
+      "slug": "table",
+      "title": "Tabela",
+      "description": "Tabela com busca, ordenação por coluna e soma automática no rodapé.",
+      "icon": "table",
+      "category": "see",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "lists.js"
+      ],
+      "path": "table",
+      "files": {
+        "artifact.json": {
+          "sha256": "b04d5c6e06bcb421eac9adb39f346b89be431eb14e7e87c95515e09b73b7150b",
+          "bytes": 331
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "572b5f8e29ebd949cb5606f5fa8b2d9a2470a08a673d49d4aa8b616fea495712",
+          "bytes": 304
+        },
+        "template.html": {
+          "sha256": "ee6ec4284dff3fca7fa0f324a5ec75df08ec67f4ce759e77070e6ac375383362",
+          "bytes": 887
+        },
+        "preview.html": {
+          "sha256": "b76d7309b100b032c695c229bf2a4d021b7fb3370e29f374063838f876d6c10d",
+          "bytes": 1329
+        }
+      }
+    },
+    {
+      "id": "timeline",
+      "slug": "timeline",
+      "title": "Linha do tempo",
+      "description": "Sequência ordenada de marcos com datas, descrições e estado visual claro.",
+      "icon": "clock",
+      "category": "read",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js",
+        "icons.js"
+      ],
+      "path": "timeline",
+      "files": {
+        "artifact.json": {
+          "sha256": "0048a33dbb337b0b5a87aaae3ce5b932cd3918b155d822e92bd5e3b368bf7ce1",
+          "bytes": 348
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "e0cfed44d9de2580b1fbd503a600f4fa7a6d9ae131f7054a622bc9d28ffa3417",
+          "bytes": 263
+        },
+        "template.html": {
+          "sha256": "9f2d0f3a705910d4a29dafd704f1f51bda4f5e3bba47509a32a0f514713c2d9f",
+          "bytes": 881
+        },
+        "preview.html": {
+          "sha256": "9389142fc6fba308a000d8025ec114407744319ea28913fc26ab2361cc1d0ca3",
+          "bytes": 1793
+        }
+      }
+    },
+    {
+      "id": "tool",
+      "slug": "tool",
+      "title": "Página interativa",
+      "description": "Simulador ou calculadora com valores de exemplo e resultado atualizado na hora.",
+      "icon": "calculator",
+      "category": "check",
+      "version": "1.0.0",
+      "minAgentfyVersion": "0.12.0",
+      "author": "Promovaweb",
+      "runtimeFiles": [
+        "tokens.css",
+        "tailwind.js"
+      ],
+      "path": "tool",
+      "files": {
+        "artifact.json": {
+          "sha256": "995530576c2a2471bcf309778d9f08227fef47795656b720a97aae198595a7d5",
+          "bytes": 341
+        },
+        "INSTRUCTIONS.md": {
+          "sha256": "6f433c42d1b52eff8d371d2837e01513ea3fec68b2f7539a8defa7f0e830ca62",
+          "bytes": 230
+        },
+        "template.html": {
+          "sha256": "2e52402c6440804267eab8791ed05a33269002fe45a8b5e30f6a499f5d9931c5",
+          "bytes": 1447
+        },
+        "preview.html": {
+          "sha256": "2df82e904b2703123beca6c95f72a6c7cd08fa012cb3a9d3a458323b89b5b3c1",
+          "bytes": 2403
+        }
+      }
+    }
+  ]
+}

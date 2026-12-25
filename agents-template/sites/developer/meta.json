@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Roda verificações",
+    "Salva versões",
+    "Resolve com autonomia"
+  ],
+  "icon": "code",
+  "id": "sites/developer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "developer",
+  "summary": "Resolve bugs, atualiza formulários e testa tudo antes de entregar.",
+  "title": "Programador",
+  "tone": "blue",
+  "version": "1.0.0"
+}

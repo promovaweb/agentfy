@@ -1,0 +1,17 @@
+{
+  "area": "sites",
+  "author": "Promovaweb",
+  "highlights": [
+    "Erro antes de estilo",
+    "Arquivo e linha",
+    "Explica em português simples"
+  ],
+  "icon": "shield-check",
+  "id": "sites/code-reviewer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "code-reviewer",
+  "summary": "Lê as mudanças do código e aponta o que pode dar errado, com arquivo e linha.",
+  "title": "Revisor de código",
+  "tone": "violet",
+  "version": "1.0.0"
+}

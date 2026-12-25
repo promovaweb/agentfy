@@ -1,0 +1,15 @@
+{
+  "id": "timeline",
+  "title": "Linha do tempo",
+  "description": "Sequência ordenada de marcos com datas, descrições e estado visual claro.",
+  "icon": "clock",
+  "category": "read",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js",
+    "icons.js"
+  ]
+}

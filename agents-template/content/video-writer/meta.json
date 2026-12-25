@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Vídeos curtos e longos",
+    "Falas prontas para gravar",
+    "Duas aberturas por roteiro"
+  ],
+  "icon": "clapperboard",
+  "id": "content/video-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "video-writer",
+  "summary": "Transforma um assunto em roteiro pronto para gravar, com falas e indicação de tela.",
+  "title": "Roteirista de vídeo",
+  "tone": "rose",
+  "version": "1.0.0"
+}

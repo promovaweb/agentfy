@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Variações para testar",
+    "Lê a planilha de resultados",
+    "Você publica e paga"
+  ],
+  "icon": "target",
+  "id": "marketing/ads-manager",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "ads-manager",
+  "summary": "Prepara anúncios com variações para testar e explica os resultados em linguagem simples.",
+  "title": "Gestor de anúncios",
+  "tone": "orange",
+  "version": "1.0.0"
+}

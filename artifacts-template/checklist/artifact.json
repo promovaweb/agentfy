@@ -1,0 +1,14 @@
+{
+  "id": "checklist",
+  "title": "Lista de conferência",
+  "description": "Itens marcáveis agrupados por etapa com contador de progresso.",
+  "icon": "check-square",
+  "category": "check",
+  "version": "1.0.0",
+  "minAgentfyVersion": "0.12.0",
+  "author": "Promovaweb",
+  "runtimeFiles": [
+    "tokens.css",
+    "tailwind.js"
+  ]
+}

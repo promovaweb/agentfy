@@ -1,0 +1,17 @@
+{
+  "area": "marketing",
+  "author": "Promovaweb",
+  "highlights": [
+    "Do título ao botão",
+    "Responde às dúvidas",
+    "Mostra o que falta provar"
+  ],
+  "icon": "file-text",
+  "id": "marketing/sales-page-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "sales-page-writer",
+  "summary": "Escreve a página completa de uma oferta, com argumentos claros e sem exagero.",
+  "title": "Redator de páginas de venda",
+  "tone": "rose",
+  "version": "1.0.0"
+}

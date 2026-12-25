@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Aulas em ordem",
+    "Exercício em cada aula",
+    "Do simples ao difícil"
+  ],
+  "icon": "book-open",
+  "id": "content/course-creator",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "course-creator",
+  "summary": "Monta o plano do curso e escreve cada aula com exemplo e exercício.",
+  "title": "Criador de aulas e cursos",
+  "tone": "green",
+  "version": "1.0.0"
+}

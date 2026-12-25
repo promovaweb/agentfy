@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de conferência</title>
+  <link rel="stylesheet" href="/artifact-runtime/tokens.css">
+  <script src="/artifact-runtime/tailwind.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased">
+  <main class="mx-auto max-w-3xl px-6 py-8 space-y-6">
+    <header class="space-y-1">
+      <h1 class="text-2xl font-semibold">{{titulo}}</h1>
+      <p class="text-sm text-muted-foreground"><span id="done">0</span> de <span id="total">1</span> itens marcados · As marcas somem ao fechar esta página.</p>
+    </header>
+    <section class="rounded-xl border border-border bg-card p-5 space-y-3">
+      <h2 class="text-base font-semibold">{{etapa_1}}</h2>
+      <label class="flex items-start gap-3 text-sm">
+        <input type="checkbox" class="mt-1">
+        <span>{{item_1}}</span>
+      </label>
+    </section>
+  </main>
+  <script>
+    const boxes = [...document.querySelectorAll("input[type=checkbox]")];
+    const update = () => {
+      document.getElementById("done").textContent = boxes.filter((b) => b.checked).length;
+      document.getElementById("total").textContent = boxes.length;
+    };
+    boxes.forEach((b) => b.addEventListener("change", update));
+    update();
+  </script>
+</body>
+</html>

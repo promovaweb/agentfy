@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Orçamentos lado a lado",
+    "Mostra o que falta",
+    "A escolha é sua"
+  ],
+  "icon": "scale",
+  "id": "admin/quote-comparer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "quote-comparer",
+  "summary": "Põe os orçamentos lado a lado e mostra as diferenças antes de você decidir.",
+  "title": "Comparador de orçamentos",
+  "tone": "blue",
+  "version": "1.0.0"
+}

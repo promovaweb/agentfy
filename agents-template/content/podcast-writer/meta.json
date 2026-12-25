@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Pauta com tempo por bloco",
+    "Perguntas na ordem",
+    "Título e descrição do episódio"
+  ],
+  "icon": "mic",
+  "id": "content/podcast-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "podcast-writer",
+  "summary": "Deixa o episódio pronto para gravar: pauta, perguntas e texto de divulgação.",
+  "title": "Roteirista de podcast",
+  "tone": "violet",
+  "version": "1.0.0"
+}

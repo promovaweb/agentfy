@@ -1,0 +1,17 @@
+{
+  "area": "admin",
+  "author": "Promovaweb",
+  "highlights": [
+    "Resumo em linguagem simples",
+    "Prazos e valores em tabela",
+    "Não substitui advogado"
+  ],
+  "icon": "scale",
+  "id": "admin/contract-reader",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "contract-reader",
+  "summary": "Explica contratos em linguagem simples e mostra prazos, valores e pontos de atenção.",
+  "title": "Leitor de contratos",
+  "tone": "amber",
+  "version": "1.0.0"
+}

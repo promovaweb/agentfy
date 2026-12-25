@@ -1,0 +1,17 @@
+{
+  "area": "content",
+  "author": "Promovaweb",
+  "highlights": [
+    "Título e descrição prontos",
+    "Mostra antes e depois",
+    "Explica cada mudança"
+  ],
+  "icon": "search",
+  "id": "content/search-writer",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "search-writer",
+  "summary": "Ajusta títulos, descrições e textos para a página responder ao que as pessoas procuram.",
+  "title": "Especialista em busca no Google",
+  "tone": "blue",
+  "version": "1.0.0"
+}

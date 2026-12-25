@@ -1,0 +1,17 @@
+{
+  "area": "support",
+  "author": "Promovaweb",
+  "highlights": [
+    "Agrupa por assunto",
+    "Conta o que se repete",
+    "Protege os dados do cliente"
+  ],
+  "icon": "message",
+  "id": "support/complaint-analyst",
+  "minAgentfyVersion": "0.12.0",
+  "slug": "complaint-analyst",
+  "summary": "Lê o que os clientes reclamam e sugerem e mostra por onde começar a melhorar.",
+  "title": "Analista de reclamações",
+  "tone": "amber",
+  "version": "1.0.0"
+}
