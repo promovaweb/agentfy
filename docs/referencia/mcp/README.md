@@ -2,7 +2,7 @@
 
 Esta referência lista todos os prefixos, tools e parâmetros registrados no servidor MCP do `agentfy`, gerados diretamente do registro de tools e da política HTTP. Títulos e rótulos estão em português do Brasil; nomes, tipos e descrições vêm do binário, em inglês, como ele anuncia.
 
-Total: **46** namespaces, **382** tools.
+Total: **46** namespaces, **383** tools.
 
 ## Namespaces
 
@@ -13,7 +13,7 @@ Total: **46** namespaces, **382** tools.
 | [`agents`](agents.md) | Return how many agents may work at the same time in this server, how many work and wait now, and the memory and the disk in bytes. | 2 |
 | [`apps`](apps.md) | List and disconnect the apps that people authorized, such as ChatGPT and Claude | 2 |
 | [`artifacts`](artifacts.md) | Manage the pages that agents make to show the result of a task | 11 |
-| [`assistants`](assistants.md) | Manage proactive assistants and their periodic checks | 34 |
+| [`assistants`](assistants.md) | Manage proactive assistants and their periodic checks | 35 |
 | [`attachments`](attachments.md) | Manage the files attached to a task | 5 |
 | [`brand`](brand.md) | Show or change the name, the images and the colors of the installation | 5 |
 | [`calendar`](calendar.md) | Inspect and reorganize scheduled tasks, repetitions and past runs | 3 |

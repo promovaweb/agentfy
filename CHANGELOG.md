@@ -3,6 +3,35 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.20.1] - 2026-12-26
+
+### Novidades
+
+- Dá para parar um assistente que está conferindo: o botão Parar aparece na
+  tela dele e no cartão da lista. Pausar também para a conferência em
+  andamento.
+- Uma conferência que trava é encerrada sozinha depois de 30 minutos, com
+  aviso no sino, e as próximas voltam a rodar.
+- A lista de assistentes virou cartões, com a última novidade de cada um em
+  destaque.
+
+### Melhorias
+
+- Em telas grandes, o Chat ocupa melhor o espaço: conversa centralizada e
+  os arquivos da conversa ao lado.
+- Letras um pouco maiores em todo o sistema.
+- A barra lateral das listas ficou um pouco mais larga, igual em todas as
+  telas.
+
+### Correções
+
+- O sino recebe um aviso só quando há habilidades para atualizar, com a
+  contagem, em vez de um aviso por habilidade.
+- A ficha das habilidades do sistema mostra as instruções.
+- Colar o nome de uma habilidade não mostra mais um item falso na prévia.
+- Links quebrados no gerenciador do espaço, página não encontrada em
+  português e vários textos que apareciam cortados.
+
 ## [0.20.0] - 2026-12-26
 
 ### Novidades

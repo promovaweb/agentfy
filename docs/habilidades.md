@@ -89,8 +89,10 @@ tanto em `preview` quanto em `install`. Caminhos locais nunca são aceitos.
 
 O servidor confere periodicamente se há versão nova para as habilidades de
 terceiros instaladas (em pasta temporária isolada, sem alterar os arquivos em
-uso) e envia um aviso no sino (`skill-update`) para donos e administradores
-quando surge atualização. O intervalo é configurado em `settings.toml`:
+uso) e envia um único aviso consolidado no sino (`skill-update`) por lugar
+(o espaço ou todos os espaços) com a contagem de habilidades com atualização,
+que se atualiza no lugar em vez de somar novas entradas. O intervalo é
+configurado em `settings.toml`:
 
 ```toml
 [skills]
@@ -106,8 +108,10 @@ agentfy skills history --space <id>
 agentfy skills show hallmark --content --space <id>
 ```
 
-> A nova tela do Gerenciador do espaço com menu lateral interno e catálogo visual
-> está planejada para o próximo lote de interface (S2).
+Na interface web, o Gerenciador do espaço (`/admin/spaces/:id/skills`) e a tela
+global (`/admin/skills`) trazem abas de Instaladas, Recomendadas e Colar nome,
+leitura das instruções (`SKILL.md`, inclusive das habilidades embutidas do
+sistema) e conferência manual de atualizações.
 
 ## Pelo terminal
 

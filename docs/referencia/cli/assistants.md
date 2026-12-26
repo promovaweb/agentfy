@@ -4,7 +4,7 @@
 
 Manage proactive assistants and their periodic checks
 
-Commands neste namespace: **40** (**34** executáveis finais).
+Commands neste namespace: **41** (**35** executáveis finais).
 
 ## Lista de commands
 
@@ -48,6 +48,7 @@ Commands neste namespace: **40** (**34** executáveis finais).
 | `agentfy assistants runs` | List check rounds of an assistant |
 | `agentfy assistants send` | Send a message to an assistant in its conversation |
 | `agentfy assistants show` | Show assistant details |
+| `agentfy assistants stop` | Stop the currently running check round of an assistant |
 | `agentfy assistants unarchive` | Restore an archived assistant |
 | `agentfy assistants update` | Update an assistant |
 
@@ -682,6 +683,12 @@ Pause an assistant
 
 **Argumentos posicionais:** `<id>`
 
+### Options
+
+| Option | Atalho | Tipo | Padrão | Obrigatória | Descrição |
+| --- | --- | --- | --- | --- | --- |
+| `--stop-run` | - | `bool` | `false` | não | also stop any verification round currently running |
+
 ### Options herdadas do grupo
 
 | Option | Atalho | Tipo | Padrão | Obrigatória | Descrição |
@@ -975,6 +982,28 @@ agentfy assistants show <id> [flags]
 ```
 
 Show assistant details
+
+**Argumentos posicionais:** `<id>`
+
+### Options herdadas do grupo
+
+| Option | Atalho | Tipo | Padrão | Obrigatória | Descrição |
+| --- | --- | --- | --- | --- | --- |
+| `--as` | - | `string` | - | não | act as the given username instead of the first active owner |
+
+### Options globais
+
+| Option | Atalho | Tipo | Padrão | Obrigatória | Descrição |
+| --- | --- | --- | --- | --- | --- |
+| `--json` | - | `bool` | `false` | não | write the result, or the error, as JSON on stdout |
+
+## `agentfy assistants stop`
+
+```text
+agentfy assistants stop <id> [flags]
+```
+
+Stop the currently running check round of an assistant
 
 **Argumentos posicionais:** `<id>`
 

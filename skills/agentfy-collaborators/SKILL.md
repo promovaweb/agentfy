@@ -1,7 +1,7 @@
 ---
 name: agentfy-collaborators
 min_agentfy_version: 0.8.2
-description: Orienta a criar ou ajustar fichas dos agentes da equipe no Agentfy conversando com a pessoa, conferindo com dry-run antes de gravar. Use quando o pedido for montar ou ajustar um agente, exportar ou importar ficha, ou consultar o formato da ficha.
+description: Orienta a criar ou ajustar fichas dos agentes da equipe no Agentfy conversando com a pessoa, conferindo uma prévia antes de gravar. Use quando o pedido for montar ou ajustar um agente, exportar ou importar ficha, ou consultar o formato da ficha.
 ---
 
 # Configurar agentes da equipe no Agentfy

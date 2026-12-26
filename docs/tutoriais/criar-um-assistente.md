@@ -67,8 +67,30 @@ pasta do espaço e quer ser avisada se algum pedido passar do prazo.
   **Verificar agora**.
 - A aba **Histórico** registra a rodada e o status do assistente está
   como **Ligado**.
+- A tela **Assistentes** mostra o cartão do assistente com nome, o que ele
+  vigia, última novidade (quando houver), estado, frequência, próxima
+  conferência e o botão de **Pausar** ou **Ligar** direto no cartão.
 - O bloco **Assistentes**, na **Visão Geral**, mostra quando ele acorda
   da próxima vez.
+
+## Como parar uma conferência
+
+- **Enquanto o assistente está conferindo:** na página do assistente,
+  clique em **Parar**, ao lado de **Conferindo agora** (que mostra há
+  quanto tempo ela começou). A conferência para na hora, sem janela de
+  confirmação, e o assistente continua ligado para o próximo horário.
+- **Pela lista de assistentes:** no cartão do assistente que está
+  conferindo, aparece **Conferindo agora** com o tempo decorrido no lugar
+  da próxima conferência e um botão **Parar** direto (sem confirmação) no
+  lugar de **Pausar**; a ação **Parar conferência** também fica disponível
+  no menu do cartão.
+- **Ao pausar:** clicar em **Pausar** no cartão ou na tela do assistente
+  também para a conferência que estiver em andamento.
+- **Se uma conferência travar:** se o programa de IA ficar sem responder
+  por 30 minutos (configurável em `settings.toml` com
+  `[assistants] run_timeout_minutes`) ou se a conversa encerrar no meio,
+  o Agentfy encerra a conferência automaticamente, registra o motivo na
+  conversa e no **Histórico**, avisa no sino e agenda a próxima.
 
 ## Se não funcionou
 

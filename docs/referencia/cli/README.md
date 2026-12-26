@@ -2,7 +2,7 @@
 
 Esta referência lista todos os grupos, commands e options visíveis do binário `agentfy`, gerados diretamente da árvore de commands. Títulos e rótulos estão em português do Brasil; nomes, tipos e descrições vêm do binário, em inglês, como ele imprime.
 
-Total: **49** namespaces, **500** commands (**419** executáveis finais).
+Total: **49** namespaces, **501** commands (**420** executáveis finais).
 
 ## Uso da raiz
 
@@ -33,7 +33,7 @@ Valem para todos os commands do CLI.
 | [`acervo`](acervo.md) | Keep files at Google that answer questions, one acervo by space | 37 | 30 |
 | [`apps`](apps.md) | List and disconnect the apps that people authorized, such as ChatGPT and Claude | 3 | 2 |
 | [`artifacts`](artifacts.md) | Manage the pages that agents make to show the result of a task | 13 | 12 |
-| [`assistants`](assistants.md) | Manage proactive assistants and their periodic checks | 40 | 34 |
+| [`assistants`](assistants.md) | Manage proactive assistants and their periodic checks | 41 | 35 |
 | [`attachments`](attachments.md) | Manage the files attached to a task | 7 | 6 |
 | [`brand`](brand.md) | Show or change the name, the images and the colors of the installation | 8 | 6 |
 | [`calendar`](calendar.md) | Inspect and reorganize scheduled tasks, repetitions and past runs | 4 | 3 |

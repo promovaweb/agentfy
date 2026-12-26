@@ -1,7 +1,7 @@
 ---
 name: agentfy-files
 min_agentfy_version: 0.8.2
-description: Orienta a leitura de arquivos do espaço, anexos da automação e kits de referência no Agentfy sem sair da pasta permitida.
+description: Orienta a leitura de arquivos do espaço, anexos da automação e grupos de arquivos de referência no Agentfy sem sair da pasta permitida.
 ---
 
 # Arquivos, anexos e kits de referência

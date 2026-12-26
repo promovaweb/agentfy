@@ -1,7 +1,7 @@
 ---
 name: agentfy
-min_agentfy_version: 0.20.0
-description: Porta de entrada do agente no Agentfy. Explica como ler o contexto do espaço, de projetos, de automações e de conversas avulsas (Chat) e qual skill do sistema consultar em cada etapa.
+min_agentfy_version: 0.20.1
+description: Porta de entrada do agente no Agentfy. Explica como ler o contexto do espaço, de projetos, de automações e de conversas avulsas (Chat) e qual habilidade do sistema consultar em cada etapa.
 ---
 
 # Agentfy: guia de trabalho do agente

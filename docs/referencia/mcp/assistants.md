@@ -2,7 +2,7 @@
 
 [Voltar ao índice do MCP](README.md)
 
-Tools neste namespace: **34**.
+Tools neste namespace: **35**.
 
 ## Lista de tools
 
@@ -27,7 +27,7 @@ Tools neste namespace: **34**.
 | `assistants_memory_show` | HTTP (`tasks:read`) e stdio | Read the current memoria.md of an assistant. |
 | `assistants_memory_update` | HTTP (`tasks:write`) e stdio | Update memoria.md of an assistant using optimistic version control. |
 | `assistants_memory_versions` | HTTP (`tasks:read`) e stdio | List saved historical versions of memoria.md. |
-| `assistants_pause` | HTTP (`tasks:write`) e stdio | Pause periodic checks for an assistant. |
+| `assistants_pause` | HTTP (`tasks:write`) e stdio | Pause periodic checks for an assistant, optionally stopping a running round. |
 | `assistants_prompt_preview` | HTTP (`tasks:read`) e stdio | Return the prompt context of an assistant, including chosen knowledge, always-read items, automatic suggestions and linked media. |
 | `assistants_purge` | HTTP (`tasks:write`) e stdio | Preview (dryRun=true) or execute cleanup of old assistant runs, messages, attachments, and memory versions while preserving protected items. |
 | `assistants_recreate_folder` | HTTP (`tasks:write`) e stdio | Recreate a missing assistant folder and restore memoria.md. |
@@ -39,6 +39,7 @@ Tools neste namespace: **34**.
 | `assistants_runs` | HTTP (`tasks:read`) e stdio | List recent verification rounds of an assistant. |
 | `assistants_send` | HTTP (`tasks:write`) e stdio | Send a message to an assistant in its endless conversation. |
 | `assistants_show` | HTTP (`tasks:read`) e stdio | Show details of an assistant including checks, runs, memory and conversation. |
+| `assistants_stop` | HTTP (`tasks:write`) e stdio | Stop the currently running verification round of an assistant without pausing it. |
 | `assistants_unarchive` | HTTP (`tasks:write`) e stdio | Restore an archived assistant in paused state. |
 | `assistants_unfollow` | HTTP (`tasks:write`) e stdio | Stop following an assistant's notifications. |
 | `assistants_update` | HTTP (`tasks:write`) e stdio | Update an assistant's name, description, icon or interval. |
@@ -371,7 +372,7 @@ List saved historical versions of memoria.md.
 
 ## `assistants_pause`
 
-Pause periodic checks for an assistant.
+Pause periodic checks for an assistant, optionally stopping a running round.
 
 **Acesso:** responde por HTTP com permissão `tasks:write` e por stdio na máquina.
 
@@ -383,6 +384,7 @@ Pause periodic checks for an assistant.
 | --- | --- | --- | --- | --- | --- |
 | `as` | `string` | não | - | - | username to act as |
 | `assistantId` | `string` | sim | - | - | assistant id |
+| `stopRun` | `boolean` | não | - | - | also stop any verification round currently running |
 
 ## `assistants_prompt_preview`
 
@@ -557,6 +559,21 @@ Show details of an assistant including checks, runs, memory and conversation.
 **Acesso:** responde por HTTP com permissão `tasks:read` e por stdio na máquina.
 
 **Efeito:** somente leitura.
+
+### Parâmetros
+
+| Parâmetro | Tipo | Obrigatório | Valores aceitos | Padrão | Descrição |
+| --- | --- | --- | --- | --- | --- |
+| `as` | `string` | não | - | - | username to act as |
+| `assistantId` | `string` | sim | - | - | assistant id |
+
+## `assistants_stop`
+
+Stop the currently running verification round of an assistant without pausing it.
+
+**Acesso:** responde por HTTP com permissão `tasks:write` e por stdio na máquina.
+
+**Efeito:** altera dados ou estado.
 
 ### Parâmetros
 
