@@ -3,6 +3,12 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.19.1] - 2026-12-26
+
+### Correções
+
+- Quando o campo de mensagem está travado, o motivo aparece uma vez só.
+
 ## [0.19.0] - 2026-12-25
 
 ### Melhorias
