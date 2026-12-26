@@ -3,6 +3,13 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.17.1] - 2026-12-25
+
+### Correções
+
+- **"Nova conversa" sempre aparece no Chat**, também no celular e quando você
+  está vendo todos os espaços.
+
 ## [0.17.0] - 2026-12-25
 
 Conhecimento e Mídias ganharam a mesma tabela do Acervo, o Acervo ficou mais
