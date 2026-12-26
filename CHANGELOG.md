@@ -3,6 +3,22 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.18.0] - 2026-12-25
+
+### Novidades
+
+- **Visual novo**, em azul cobalto, com letras e botões mais nítidos.
+- **Imagens e arquivos criados aparecem dentro da conversa**, com abrir em
+  tela cheia, guardar em Mídias e baixar.
+- **Limpeza do histórico dos assistentes**: escolha por quantos dias guardar
+  (7 por padrão) ou use "Limpar agora".
+
+### Melhorias
+
+- Listas de Assistentes, Agentes e Projetos em linhas, com o nome inteiro.
+- Telas revisadas no celular e no tablet, e telas vazias com um botão para
+  começar.
+
 ## [0.17.2] - 2026-12-25
 
 ### Correções

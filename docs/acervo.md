@@ -17,7 +17,8 @@ desta máquina e ficam guardados no Google**, na conta da sua chave, até você 
 - Com cobrança ativa, o conteúdo não é usado para isso.
 - Não envie senhas, dados pessoais nem material confidencial numa conta gratuita.
 
-Quem administra lê e aceita este aviso uma vez por espaço. Sem o aceite, nada sai. O
+Quem administra lê e aceita este aviso uma vez por espaço. Sem o aceite, nada é
+criado na conta do Google e nada sai. O
 Agentfy também recusa arquivo que parece ter senha ou chave. Confira mesmo assim,
 porque nenhuma verificação pega tudo.
 
@@ -41,11 +42,11 @@ Quem faz estes passos é dono ou administrador da instalação.
    nenhuma tela, comando ou registro. `agentfy acervo key test` verifica se a
    chave guardada continua valendo, com resposta clara para chave recusada, sem
    permissão ou sem rede.
-4. Ligue o Acervo do espaço e aceite o aviso:
+4. Aceite o aviso de privacidade e ligue o Acervo do espaço (nada é criado no Google antes do aceite):
 
    ```bash
-   agentfy acervo enable <space-id>
    agentfy acervo accept-notice <space-id>
+   agentfy acervo enable <space-id>
    ```
 
 `agentfy spaces list` mostra o `<space-id>`. Um espaço pode ter a chave dele, com
@@ -290,9 +291,9 @@ A página é dividida em três abas (`?tab=`):
   perguntas em 24 horas**: essas escolhas ficam no Modo Avançado. No painel de um
   documento, o código que confere o conteúdo se chama
   **Código de conferência do arquivo**. Quando vários documentos mudam em seguida, a lista da aba aberta
-  recarrega no máximo uma vez por segundo, e só com a página à vista. O aviso que
-  aparece no canto reserva o próprio espaço no fim da página, para a última linha
-  das tabelas continuar à vista. Sem
+  recarrega no máximo uma vez por segundo, e só com a página à vista. O aviso
+  temporário fica ancorado no topo e reserva o próprio espaço, empurrando o
+  conteúdo para baixo para nunca cobrir a última linha das tabelas nem botões. Sem
   chave, exibe uma prévia apagada da tabela indicando que os arquivos aparecerão ali
   assim que a chave for guardada.
 

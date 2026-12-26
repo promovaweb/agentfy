@@ -53,8 +53,11 @@ encomenda de salgados para um evento.
    ```
 
 7. Confira se o novo texto ficou pronto para copiar e enviar ao cliente.
-   Se a IA tiver criado algum arquivo durante a conversa, clique em
-   **Artefatos e arquivos**, no alto da conversa, para abrir ou baixar.
+   Quando a IA criar imagens ou arquivos (PDF, planilha, texto ou página),
+   eles já aparecem dentro da própria resposta: toque numa imagem para abrir
+   em tela cheia, baixar ou guardar em Mídias, ou toque num cartão de arquivo
+   para visualizar. Você também encontra tudo reunido no painel
+   **Artefatos e arquivos**, no alto da conversa.
 
 8. Clique no título da conversa, no alto, para renomear com algo fácil
    de achar depois, como "Orçamento 200 salgados sábado".

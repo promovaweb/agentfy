@@ -47,6 +47,8 @@ Passo a passo de uma tarefa, do começo ao resultado.
   limites de tamanho e de quantidade, privacidade e segurança.
 - [Onde ficam os arquivos](arquivos.md): a pasta de dados, as pastas dos espaços e as
   cópias de segurança.
+- [Histórico dos assistentes](historico-assistentes.md): prazo para guardar o histórico,
+  o que nunca é apagado e como limpar manualmente.
 
 ## Instalação em detalhe
 
