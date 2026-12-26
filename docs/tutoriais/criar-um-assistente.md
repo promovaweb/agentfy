@@ -67,25 +67,31 @@ pasta do espaço e quer ser avisada se algum pedido passar do prazo.
   **Verificar agora**.
 - A aba **Histórico** registra a rodada e o status do assistente está
   como **Ligado**.
-- A tela **Assistentes** mostra o cartão do assistente com nome, o que ele
-  vigia, última novidade (quando houver), estado, frequência, próxima
-  conferência e o botão de **Pausar** ou **Ligar** direto no cartão.
+- A tela **Assistentes** mostra o assistente na lista do lado, com o nome,
+  o estado ou a próxima conferência e a chave de **Ligado** ou **Pausado**.
+  Ao lado ficam as **Novidades**: o que cada assistente achou, com o texto
+  inteiro.
 - O bloco **Assistentes**, na **Visão Geral**, mostra quando ele acorda
   da próxima vez.
+
+![Tela Assistentes com a lista do lado, um assistente conferindo agora com o botão Parar e, ao lado, as novidades que eles acharam](../assets/assistentes-lista.png)
 
 ## Como parar uma conferência
 
 - **Enquanto o assistente está conferindo:** na página do assistente,
-  clique em **Parar**, ao lado de **Conferindo agora** (que mostra há
+  clique em **Parar**, ao lado de **Conferindo** (que mostra há
   quanto tempo ela começou). A conferência para na hora, sem janela de
   confirmação, e o assistente continua ligado para o próximo horário.
-- **Pela lista de assistentes:** no cartão do assistente que está
-  conferindo, aparece **Conferindo agora** com o tempo decorrido no lugar
-  da próxima conferência e um botão **Parar** direto (sem confirmação) no
-  lugar de **Pausar**; a ação **Parar conferência** também fica disponível
-  no menu do cartão.
-- **Ao pausar:** clicar em **Pausar** no cartão ou na tela do assistente
-  também para a conferência que estiver em andamento.
+
+![Página do assistente Radar de mensagens de clientes durante uma conferência, com o aviso Conferindo e o botão Parar no topo](../assets/assistente-parar-conferencia.png)
+
+- **Pela tela Assistentes:** o assistente que está conferindo mostra
+  **Conferindo** com o tempo decorrido e um botão **Parar** direto, sem
+  confirmação, na lista do lado e no bloco **Conferindo agora** das
+  novidades.
+- **Ao pausar:** desligar a chave do assistente na lista, ou clicar em
+  **Pausar** na tela dele, também para a conferência que estiver em
+  andamento.
 - **Se uma conferência travar:** se o programa de IA ficar sem responder
   por 30 minutos (configurável em `settings.toml` com
   `[assistants] run_timeout_minutes`) ou se a conversa encerrar no meio,

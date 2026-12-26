@@ -3,6 +3,20 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.20.3] - 2026-12-26
+
+### Melhorias
+
+- Tela de Assistentes refeita: a lista fica ao lado e a área principal mostra
+  as Novidades, com o texto inteiro do que cada assistente achou e os links
+  clicáveis. Pausar, ligar e parar a um clique. Com um assistente só, ele já
+  abre.
+- Sem nenhum assistente, a tela explica o que é e traz exemplos prontos.
+
+### Correções
+
+- "Conferindo agora, agora" virou "Conferindo agora".
+
 ## [0.20.2] - 2026-12-26
 
 ### Correções
