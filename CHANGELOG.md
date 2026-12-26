@@ -3,6 +3,13 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.17.2] - 2026-12-25
+
+### Correções
+
+- **O topo da conversa não corta mais o título.** Os botões do alto mostram só
+  o ícone quando falta espaço.
+
 ## [0.17.1] - 2026-12-25
 
 ### Correções
