@@ -9,6 +9,7 @@ espaço.
 | Tutorial | Tempo | O que você tem no fim |
 | --- | --- | --- |
 | [Conversar com a IA](conversar-com-a-ia.md) | 10 min | Uma conversa no Chat com arquivo anexado e texto ajustado |
+| [Configurar um espaço](configurar-um-espaco.md) | 10 min | Nome, pasta, equipe e habilidades ajustados no gerenciador do espaço |
 | [Organizar um trabalho em projeto](organizar-um-trabalho-em-projeto.md) | 15 min | Um projeto com memória, arquivos e primeira conversa |
 | [Criar um assistente](criar-um-assistente.md) | 15 min | Um assistente que confere algo sozinho e avisa você |
 | [Agendar uma automação](agendar-uma-automacao.md) | 15 min | Uma automação semanal marcada no Calendário |

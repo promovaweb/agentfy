@@ -8,7 +8,7 @@ manter cada negócio isolado no próprio canto.
 
 Um espaço junta três coisas:
 
-- **Um nome**, como "Padaria da Ana" ou "Cliente Alfa".
+- **Um nome**, como "Padaria" ou "Cafeteria do Centro".
 - **Uma pasta no computador**, onde ficam os arquivos daquele negócio e
   tudo o que a IA produz ali.
 - **Um grupo de pessoas**, definindo quais membros da equipe podem entrar.
@@ -18,7 +18,31 @@ Tudo o que você faz no dia a dia acontece dentro de um espaço: conversas do
 **Mídias** do espaço e **Artefatos**. O item **Sobre a empresa** também vale
 só dentro do espaço onde foi preenchido.
 
-<!-- imagem: seletor de espaços no alto da tela mostrando a lista de espaços e a opção Todos os espaços (Só para ver) -->
+![Seletor de espaço no alto do menu lateral com o botão de engrenagem ao lado para abrir o gerenciador do espaço](../assets/seletor-de-espaco-engrenagem.png)
+
+## O gerenciador do espaço
+
+Para ajustar qualquer detalhe de um espaço sem misturar com os outros, clique
+na **engrenagem** ao lado do seletor de espaço no alto do menu lateral. Você
+também pode abrir **Configurações › Lista de espaços** e clicar no nome do
+espaço.
+
+![Gerenciador do espaço Padaria na seção Geral, com o menu lateral interno organizado em quatro grupos](../assets/gerenciador-do-espaco-geral.png)
+
+O menu lateral do gerenciador reúne tudo o que pertence àquele espaço em quatro
+grupos:
+
+- **O espaço:** **Geral** (nome, pasta no computador e como novas automações
+  começam), **Pessoas** (quem entra no espaço) e **Sobre a empresa** (o resumo
+  fixo que a IA sempre lê).
+- **Quem trabalha:** **Agentes** (equipe que atua ali), **Habilidades**
+  (instruções instaladas só para esse espaço), **Conexões** (ferramentas
+  ligadas só a ele) e **Grupos de arquivos** (atalhos de arquivos de referência).
+- **O que a IA sabe:** **Conhecimento**, **Acervo** (visível para dono e
+  administrador), **Mídias** e **Aprendizados**.
+- **Cuidado:** **Histórico de versões** (registro local de alterações na pasta)
+  e **Avançado** (sugestão automática de conhecimento, arquivar ou restaurar o
+  espaço).
 
 ## Espaço ou Projeto: qual a diferença
 
@@ -50,26 +74,35 @@ criar uma conversa ou alterar um arquivo no cliente errado:
 - O botão **Novo** continua disponível. Ele só pede para você escolher o
   espaço antes de começar.
 
+Quando você tem apenas um espaço cadastrado, o Agentfy já abre direto dentro
+dele, sem deixar a tela parada em **Todos os espaços**.
+
 ## Quem vê quais espaços
 
-- **Dono** e **Administrador** veem e gerenciam todos os espaços.
-- **Membro** vê apenas os espaços em que foi incluído. Para liberar ou
-  tirar alguém, um dono ou administrador abre **Configurações › Lista de
-  espaços**, entra no espaço e usa os interruptores em **Quem usa este
-  espaço**.
+- **Dono** e **Administrador** veem e gerenciam todos os espaços em
+  **Configurações › Lista de espaços**.
+- **Membro** vê apenas os espaços em que foi incluído e pode consultar as
+  seções liberadas no gerenciador sem alterar as configurações. Para liberar ou
+  tirar alguém, um dono ou administrador abre o gerenciador do espaço e vai na
+  seção **Pessoas**.
+
+![Lista de todos os espaços cadastrados em Configurações, mostrando nome, pasta e acesso rápido ao gerenciador](../assets/lista-de-espacos.png)
 
 ## Arquivar e restaurar
 
 Quando um cliente encerra o contrato, você não precisa apagar os arquivos.
-Em **Configurações › Lista de espaços**, abra o espaço, clique no menu de
-mais ações e escolha **Arquivar o espaço**.
+Abra o gerenciador do espaço, entre na seção **Avançado** e clique em
+**Arquivar o espaço**.
 
 O espaço sai da lista do dia a dia, mas a pasta no computador continua
-intacta. Donos e administradores ainda veem o espaço em **Arquivados**, no fim da
-lista. Eles podem clicar em **Restaurar** quando quiserem voltar a usar.
+intacta. Donos e administradores ainda veem o espaço em **Arquivados**, na
+**Lista de espaços**, e podem clicar em **Restaurar** quando quiserem voltar a
+usar.
 
 ## Próximo passo
 
+- Quer configurar seu espaço passo a passo? Siga o tutorial
+  [Configurar um espaço](../tutoriais/configurar-um-espaco.md).
 - Ainda não criou o seu primeiro espaço? Siga
   [Criar o primeiro espaço e apresentar a empresa](../comecar/06-primeiro-espaco.md).
 - Veja como uma agência organiza vários clientes em

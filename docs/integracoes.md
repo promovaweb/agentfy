@@ -24,8 +24,9 @@ Você precisa de:
 
 ## 1. Ligue o Composio ao Agentfy
 
-1. Abra **Configurações › Conexões**. Em **Vale para**, a tela mostra se você está
-   cuidando de todos os espaços ou de um só. Para começar, use **Todos os espaços**.
+1. Para ligar em todos os espaços, abra **Configurações › Conexões**. Se preferir ligar
+   só para um cliente, clique na engrenagem ao lado do espaço no alto da tela e abra
+   **Conexões** no menu lateral do espaço.
 2. Abra a aba **Acrescentar**.
 3. Na lista de sugestões prontas, clique em **Ligar Composio**.
 4. Clique em **Aplicar agora**.

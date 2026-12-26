@@ -3,6 +3,23 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.20.2] - 2026-12-26
+
+### Correções
+
+- Em Arquivos, entrar numa pasta e abrir Versões levam ao endereço certo.
+- O aviso de ação concluída não cobre mais a caixa de escrever.
+- Atualizar logo depois de uma versão sair não falha mais com "lista de
+  versões não assinada": o Agentfy tenta de novo sozinho.
+- O guia dentro do sistema fala em Automações; a tela de agentes se chama
+  Agentes em todo lugar.
+
+### Melhorias
+
+- Tela de Automações vazia mais simples e aviso de versão nova menor.
+- Guias com imagens do gerenciador do espaço e das habilidades, e um
+  tutorial novo: configurar um espaço.
+
 ## [0.20.1] - 2026-12-26
 
 ### Novidades

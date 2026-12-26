@@ -62,21 +62,26 @@ O botão **Contratar agente** é da gestão. O Membro vê **Ver catálogo**, só
 
 - **Novo** cria uma conversa, um projeto, um assistente ou uma automação. O atalho é
   `Ctrl+K`, ou `Cmd+K` no Mac.
-- **O espaço**, no alto da tela, escolhe onde você está trabalhando. **Todos os espaços**
-  serve para ver tudo junto. Para criar algo, a tela pede um espaço.
+- **O espaço**, no alto da tela, escolhe onde você está trabalhando. Ao lado
+  dele fica o ícone de **engrenagem**, que abre direto o gerenciador daquele
+  espaço. **Todos os espaços** serve para ver tudo junto. Para criar algo, a
+  tela pede um espaço.
 
 <!-- imagem: menu de trabalho no Modo Fácil e no Modo Avançado, lado a lado -->
 
 ## Configurações
 
-O que é do espaço e o que vale para todos ficam separados. Para a gestão, um seletor no alto do
-menu troca entre **Espaço atual** e **Todos os espaços**.
+O menu de **Configurações** cuida do que vale para toda a instalação e dá acesso
+à lista de espaços. Para ajustar um espaço específico, clique na engrenagem ao
+lado do seletor de espaço ou abra o espaço em **Lista de espaços**: o
+gerenciador abre com um menu lateral próprio dividido em quatro grupos (**O
+espaço**, **Quem trabalha**, **O que a IA sabe** e **Cuidado**).
 
 ### Espaços
 
 | Item | O que é | Modo | Quem vê |
 | --- | --- | --- | --- |
-| **Lista de espaços** | Os espaços, com pasta, pessoas e aparência | Os dois | Todos |
+| **Lista de espaços** | Todos os espaços cadastrados; clicar em um abre o gerenciador dele | Os dois | Todos |
 | **Novo espaço** | Cria um espaço ligado a uma pasta | Os dois | Gestão |
 | **Biblioteca** | Coleções de conhecimento que servem a mais de um espaço | Os dois | Todos |
 
@@ -86,10 +91,12 @@ menu troca entre **Espaço atual** e **Todos os espaços**.
 | --- | --- | --- | --- |
 | **Agentes** | A equipe, para contratar e ajustar | Os dois | Gestão |
 | **Programas de IA** | Os programas que fazem o trabalho por trás de cada agente | Avançado | Todos |
-| **Habilidades** | Instruções extras que ensinam um jeito de trabalhar | Avançado | Gestão |
-| **Conexões** | Ligações com outras ferramentas, como o Composio | Avançado | Gestão |
+| **Habilidades** | Instruções extras que valem para todos os espaços | Os dois | Gestão |
+| **Conexões** | Ligações com outras ferramentas para todos os espaços, como o Composio | Os dois | Gestão |
 
-O Membro lê os Programas de IA e não muda nada neles.
+O Membro lê os Programas de IA e não muda nada neles. Dentro do gerenciador de
+um espaço, o Membro consulta as seções liberadas em modo leitura e não vê o
+**Acervo**.
 
 ### Pessoas
 

@@ -26,7 +26,7 @@ prontos para os detalhes técnicos e mantém o menu mais curto.
 | Onde | Modo Fácil | Modo Avançado |
 | --- | --- | --- |
 | Menu de trabalho | Mostra os quatro jeitos, Agentes, Artefatos, Arquivos, Mídias, Conhecimento, Acervo (para gestão) e Calendário | Acrescenta Aprendizados, Terminais, Folha de ponto, Números e Automações recentes |
-| Menu de Configurações | Mostra Espaços, Biblioteca, Agentes, Usuários, Convidar pessoa, Dados deste computador, Atualizações, Configurações, Aparência e Documentação | Acrescenta Programas de IA, Habilidades, Conexões, Ligar ao ChatGPT e ao Claude, Instalação, Visão técnica e Credenciais |
+| Menu de Configurações | Mostra Espaços, Biblioteca, Agentes, Habilidades, Conexões, Usuários, Convidar pessoa, Dados deste computador, Atualizações, Configurações, Aparência e Documentação | Acrescenta Programas de IA, Ligar ao ChatGPT e ao Claude, Instalação, Visão técnica e Credenciais |
 | Criar conversa, projeto, assistente ou automação | Pede só o essencial e usa os padrões do sistema | Mostra escolhas como programa de IA, inteligência, capricho, frequência do assistente na criação e opções extras |
 | Editor de agentes | Uma tela única com três níveis prontos de autonomia | Sete assuntos com todos os campos da ficha |
 | Visão Geral | Mostra o que espera você e o resumo dos quatro jeitos | Acrescenta horas dos agentes e terminais |
@@ -52,8 +52,6 @@ Fique no **Modo Fácil** no uso comum do dia a dia. Troque para o **Modo
 Avançado** quando precisar:
 
 - conferir ou cadastrar **Programas de IA**;
-- instalar **Habilidades** ou ligar **Conexões** (como o Composio para
-  Gmail e agenda);
 - revisar **Aprendizados** da semana;
 - acompanhar **Folha de ponto**, **Números** ou abrir **Terminais**;
 - escolher manualmente qual programa de IA ou nível de capricho usar em uma

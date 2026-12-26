@@ -83,7 +83,8 @@ ordem alfabética.
 
 - **Habilidade:** texto de instruções que ensina o agente a executar um tipo
   específico de trabalho. Oito habilidades do sistema já vêm prontas. Outras
-  podem ser instaladas em **Configurações › Habilidades**.
+  podem ser instaladas no gerenciador do espaço (seção **Habilidades**) ou em
+  **Configurações › Habilidades** para todos os espaços.
 - **Herdr:** serviço (Herdr Core) que roda nos bastidores do computador ou
   servidor para abrir e controlar os terminais onde os agentes de IA
   trabalham.
@@ -105,7 +106,7 @@ ordem alfabética.
   áudios com a frase **Para que serve**, prontos para reutilizar em qualquer
   trabalho.
 - **Modo Avançado:** visão completa do Agentfy que libera todas as telas do
-  menu (como Programas de IA, Habilidades, Conexões, Aprendizados, Terminais
+  menu (como Programas de IA, Aprendizados, Terminais, Folha de ponto
   e Números) e todos os campos de ajuste.
 - **Modo Fácil:** visão inicial e mais limpa do Agentfy, que esconde telas
   técnicas e usa os padrões da instalação para escolhas de IA.

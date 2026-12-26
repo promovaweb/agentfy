@@ -154,14 +154,15 @@ ou abrir em tela cheia.
 
 Uma **Habilidade** é um texto de instruções que ensina o agente a executar
 um tipo específico de trabalho. Oito habilidades do sistema já vêm prontas.
-Donos e administradores podem acrescentar outras no Modo Avançado, em
-**Configurações › Habilidades**.
+Donos e administradores podem acrescentar outras no gerenciador do espaço
+(seção **Habilidades**) ou em **Configurações › Habilidades** para todos os
+espaços.
 
 ### 23. Posso ligar o Agentfy ao meu Gmail, Google Agenda ou Instagram?
 
 Sim, usando os agentes da área **Integrações** junto com o **Composio**. A
-ligação fica em **Configurações › Conexões** (no Modo Avançado) e usa o
-Claude Code. Veja o passo a passo em
+ligação fica em **Configurações › Conexões** (ou na seção **Conexões** do
+gerenciador de um espaço) e usa o Claude Code. Veja o passo a passo em
 [Ligar o Gmail, a agenda e outras ferramentas](../integracoes.md).
 
 ## Conhecimento, Mídias e Acervo

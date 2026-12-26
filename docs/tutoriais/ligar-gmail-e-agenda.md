@@ -26,12 +26,13 @@ do dia e os compromissos da semana antes de começar o expediente.
 
 ## Passo a passo
 
-1. Ligue o **Modo Avançado** no alto da tela, abra **Configurações** e
-   clique em **Conexões**.
+1. Abra **Configurações › Conexões** para começar ligando o Composio em
+   todos os espaços. Se você atende vários clientes e quer manter as contas
+   separadas, clique na engrenagem ao lado do nome do espaço no alto da tela
+   e abra **Conexões** no menu do espaço.
 
-2. Em **Vale para**, escolha **Todos os espaços** para começar. Se você
-   atende vários clientes, prefira escolher apenas o espaço daquele
-   cliente para manter as contas separadas.
+2. Confira se você está no espaço certo no título da página antes de
+   seguir.
 
 3. Abra a aba **Acrescentar**, encontre a sugestão pronta **Ligar
    Composio** e clique nela.
