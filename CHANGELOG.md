@@ -3,6 +3,16 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.19.0] - 2026-12-25
+
+### Melhorias
+
+- Telas mais limpas: sem sombras nem relevo, menos caixas e menos cor.
+- Na conversa de um assistente, as verificações sem novidade ficam
+  agrupadas numa linha só.
+- Textos mais curtos e diretos em todo o sistema, com avisos de erro que
+  dizem o que fazer.
+
 ## [0.18.2] - 2026-12-25
 
 ### Correções
