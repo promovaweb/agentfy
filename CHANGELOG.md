@@ -3,6 +3,13 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.18.2] - 2026-12-25
+
+### Correções
+
+- A atualização não falha mais quando cruza a limpeza automática. Se a sua
+  falhar saindo da 0.18.0 ou da 0.18.1, repita uma vez.
+
 ## [0.18.1] - 2026-12-25
 
 ### Melhorias
