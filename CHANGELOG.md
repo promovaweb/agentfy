@@ -3,6 +3,12 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.18.1] - 2026-12-25
+
+### Melhorias
+
+- Botões e abas mais leves, sem relevo nem sombra.
+
 ## [0.18.0] - 2026-12-25
 
 ### Novidades
