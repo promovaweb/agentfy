@@ -3,6 +3,28 @@
 As novidades de cada versão do Agentfy, para quem usa. As versões seguem o
 [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.20.0] - 2026-12-26
+
+### Novidades
+
+- Cada espaço ganhou um gerenciador próprio, com menu lateral e uma seção
+  para cada assunto: pessoas, agentes, habilidades, conexões, arquivos,
+  conhecimento, acervo, mídias e mais. A engrenagem ao lado do nome do
+  espaço abre direto nele.
+- Habilidades recomendadas: escolha várias numa lista de 51 e instale de
+  uma vez, acompanhando o andamento de cada uma.
+- Dá para instalar uma habilidade colando o nome ou o endereço dela.
+- O Agentfy confere sozinho se há atualização para as suas habilidades e
+  avisa no sino.
+- Cada habilidade tem uma ficha com origem, versão, tamanho e histórico.
+- A documentação traz a referência completa dos comandos do terminal e das
+  ações disponíveis para outros programas, com todos os parâmetros.
+
+### Melhorias
+
+- Botões, menus e abas respondem mais rápido e sem saltos na tela.
+- Telas mais limpas, sem as linhas coloridas de destaque na lateral.
+
 ## [0.19.1] - 2026-12-26
 
 ### Correções

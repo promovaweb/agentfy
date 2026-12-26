@@ -4,8 +4,10 @@ Tudo o que você faz no dia a dia está nas telas do Agentfy. Este guia é para 
 também quer usar o terminal: ligar o programa, criar automações por lá ou montar
 rotinas.
 
-Aqui estão os comandos mais usados, na ordem em que costumam aparecer. Para ver o
-resto, acrescente `--help` a qualquer um:
+Aqui estão os comandos mais usados, na ordem em que costumam aparecer. Para ver
+todos os grupos, commands e options sem sair da documentação, abra a
+[referência completa do CLI](referencia/cli/README.md). No terminal, você também
+pode acrescentar `--help` a qualquer comando:
 
 ```bash
 agentfy --help

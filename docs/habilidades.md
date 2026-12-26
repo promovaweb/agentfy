@@ -70,10 +70,51 @@ só consultam.
 Na lista do que já está instalado ficam os botões para atualizar e remover. Ao
 escrever um pedido, digite `/` para ver as habilidades disponíveis.
 
+## Catálogo de habilidades recomendadas
+
+O Agentfy traz um catálogo embutido de habilidades recomendadas para documentos,
+páginas, acabamento visual, textos e marketing, vendas, apresentações, pesquisa
+e ferramentas da Promovaweb. Pelo terminal:
+
+```bash
+agentfy skills catalog --recommended
+agentfy skills install --from-catalog hallmark --from-catalog docx --space <id> --yes
+```
+
+Você também pode colar direto o endereço do repositório (`dono/repo`,
+`dono/repo@skill`, URL do GitHub ou o comando completo `npx skills add ...`)
+tanto em `preview` quanto em `install`. Caminhos locais nunca são aceitos.
+
+## Conferência de atualizações e avisos
+
+O servidor confere periodicamente se há versão nova para as habilidades de
+terceiros instaladas (em pasta temporária isolada, sem alterar os arquivos em
+uso) e envia um aviso no sino (`skill-update`) para donos e administradores
+quando surge atualização. O intervalo é configurado em `settings.toml`:
+
+```toml
+[skills]
+check_hours = 6 # padrão: 6 horas (1 a 720); 0 desliga a conferência automática
+```
+
+Para conferir na hora ou ver o histórico de operações:
+
+```bash
+agentfy skills check --space <id>
+agentfy skills check --status --space <id>
+agentfy skills history --space <id>
+agentfy skills show hallmark --content --space <id>
+```
+
+> A nova tela do Gerenciador do espaço com menu lateral interno e catálogo visual
+> está planejada para o próximo lote de interface (S2).
+
 ## Pelo terminal
 
 A instalação, a atualização e a remoção usam o `npx`, que vem com o
-[Node.js](https://nodejs.org/). Instale-o antes, se ainda não tem.
+[Node.js](https://nodejs.org/). O Agentfy procura o `npx` no `PATH` e nos
+caminhos usuais de Node (`mise`, `nvm`, `volta`, `/usr/local/bin`,
+`/opt/homebrew/bin`). Instale o Node.js antes, se ainda não tem.
 
 Ver o que há num repositório, sem instalar:
 

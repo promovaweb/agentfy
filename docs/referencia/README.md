@@ -15,6 +15,8 @@ usar, comece pelos [tutoriais](../tutoriais/README.md).
 | [Papéis e permissões](papeis-e-permissoes.md) | O que Dono, Administrador e Membro podem fazer |
 | [Limites](limites.md) | Tamanhos, formatos e quantidades |
 | [Privacidade e segurança](privacidade-e-seguranca.md) | Onde ficam os dados e o que sai do computador |
+| [Referência do CLI](cli/README.md) | Todos os grupos, commands e options do terminal |
+| [Referência do MCP](mcp/README.md) | Todas as tools MCP, permissões HTTP e parâmetros |
 
 ## Outros guias de consulta
 

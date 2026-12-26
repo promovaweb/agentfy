@@ -1,0 +1,526 @@
+{
+  "format": "agentfy.catalog.skills/1",
+  "version": "1.0.0",
+  "categories": [
+    "Documentos e planilhas",
+    "Páginas e artefatos",
+    "Visual e acabamento",
+    "Textos e marketing",
+    "Vendas e clientes",
+    "Apresentações e diagramas",
+    "Pesquisa e leitura",
+    "Promovaweb"
+  ],
+  "items": [
+    {
+      "id": "docx",
+      "source": "anthropics/skills",
+      "skill": "docx",
+      "title": "Documentos do Word",
+      "summary": "Cria, lê e edita arquivos do Word com títulos, tabelas, sumário e formatação pronta.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["artifacts", "content", "work"],
+      "recommended": true
+    },
+    {
+      "id": "xlsx",
+      "source": "anthropics/skills",
+      "skill": "xlsx",
+      "title": "Planilhas do Excel",
+      "summary": "Monta, corrige e analisa planilhas com fórmulas, tabelas organizadas e gráficos.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": true
+    },
+    {
+      "id": "pptx",
+      "source": "anthropics/skills",
+      "skill": "pptx",
+      "title": "Apresentações em PowerPoint",
+      "summary": "Cria e edita apresentações em slides prontas para reuniões e propostas.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": true
+    },
+    {
+      "id": "pdf",
+      "source": "anthropics/skills",
+      "skill": "pdf",
+      "title": "Arquivos PDF",
+      "summary": "Lê textos e tabelas de PDFs, junta ou separa páginas e gera documentos prontos.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": true
+    },
+    {
+      "id": "convert-documents-to-markdown",
+      "source": "firecrawl/anydoc",
+      "skill": "convert-documents-to-markdown",
+      "title": "Converter documentos para texto limpo",
+      "summary": "Transforma arquivos do Word, Excel, PowerPoint e PDF em texto organizado para leitura e uso.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["content", "work"],
+      "recommended": true
+    },
+    {
+      "id": "doc-coauthoring",
+      "source": "anthropics/skills",
+      "skill": "doc-coauthoring",
+      "title": "Escrita guiada de documentos",
+      "summary": "Conduz a escrita de propostas, manuais e documentos longos passo a passo com revisão.",
+      "category": "Documentos e planilhas",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "web-artifacts-builder",
+      "source": "anthropics/skills",
+      "skill": "web-artifacts-builder",
+      "title": "Artefatos interativos",
+      "summary": "Constrói páginas e ferramentas interativas completas para exibir resultados e painéis.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["artifacts"],
+      "recommended": true
+    },
+    {
+      "id": "frontend-design",
+      "source": "anthropics/skills",
+      "skill": "frontend-design",
+      "title": "Desenho de páginas",
+      "summary": "Cria interfaces originais com boa tipografia e hierarquia visual sem aparência genérica.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["artifacts"],
+      "recommended": true
+    },
+    {
+      "id": "canvas-design",
+      "source": "anthropics/skills",
+      "skill": "canvas-design",
+      "title": "Peças visuais e pôsteres",
+      "summary": "Gera peças gráficas estáticas em imagem ou PDF com composição cuidada.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": false
+    },
+    {
+      "id": "astrofy-seo",
+      "source": "promovaweb/astrofy",
+      "skill": "astrofy-seo",
+      "title": "Aparecer no Google",
+      "summary": "Ajusta títulos e descrições das páginas do site.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["content", "work"],
+      "recommended": true
+    },
+    {
+      "id": "pagespeedfy-otimizar-pagina",
+      "source": "promovaweb/pagespeedfy",
+      "skill": "pagespeedfy-otimizar-pagina",
+      "title": "Site mais rápido",
+      "summary": "Mede uma página e corrige o que a deixa lenta.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["work"],
+      "recommended": true
+    },
+    {
+      "id": "astrofy",
+      "source": "promovaweb/astrofy",
+      "skill": "astrofy",
+      "title": "Criação e gestão de sites Astro",
+      "summary": "Organiza páginas, conteúdo, tema e publicação de sites no padrão Astrofy.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": false
+    },
+    {
+      "id": "astrofy-landings",
+      "source": "promovaweb/astrofy",
+      "skill": "astrofy-landings",
+      "title": "Páginas de campanha",
+      "summary": "Planeja e estrutura páginas de venda e captura com foco em conversão.",
+      "category": "Páginas e artefatos",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": false
+    },
+    {
+      "id": "hallmark",
+      "source": "nutlope/hallmark",
+      "skill": "hallmark",
+      "title": "Visual autoral (Hallmark)",
+      "summary": "Evita o visual genérico de IA e entrega páginas com acabamento de estúdio.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts"],
+      "recommended": true
+    },
+    {
+      "id": "emil-design-eng",
+      "source": "emilkowalski/skills",
+      "skill": "emil-design-eng",
+      "title": "Acabamento e microinterações",
+      "summary": "Refina transições, respostas ao clique e detalhes que deixam a interface natural.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts"],
+      "recommended": true
+    },
+    {
+      "id": "impeccable",
+      "source": "pbakaus/impeccable",
+      "skill": "impeccable",
+      "title": "Revisão e polimento de telas",
+      "summary": "Critica, simplifica e melhora a clareza visual de painéis, sites e telas de produto.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": false
+    },
+    {
+      "id": "designfy",
+      "source": "promovaweb/designfy",
+      "skill": "designfy",
+      "title": "Telas bem desenhadas",
+      "summary": "Cuida de cores, espaços e movimento nas telas.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts"],
+      "recommended": true
+    },
+    {
+      "id": "designfy-review",
+      "source": "promovaweb/designfy",
+      "skill": "designfy-review",
+      "title": "Revisão visual em vários tamanhos",
+      "summary": "Confere páginas em celular, tablet e computador nos modos claro e escuro.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": false
+    },
+    {
+      "id": "brandfy",
+      "source": "promovaweb/brandfy",
+      "skill": "brandfy",
+      "title": "Identidade completa da marca",
+      "summary": "Conduz posicionamento, tom de voz, cores e ativos visuais da marca do começo ao fim.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["content", "work"],
+      "recommended": true
+    },
+    {
+      "id": "brandfy-identidade-visual",
+      "source": "promovaweb/brandfy",
+      "skill": "brandfy-identidade-visual",
+      "title": "Sistema visual da marca",
+      "summary": "Define paleta de cores, tipografia, estilo de fotos e direção visual consistente.",
+      "category": "Visual e acabamento",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": false
+    },
+    {
+      "id": "copywriting",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "copywriting",
+      "title": "Textos persuasivos para páginas",
+      "summary": "Escreve títulos, promessas e argumentos claros para páginas de venda e apresentação.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": true
+    },
+    {
+      "id": "copy-editing",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "copy-editing",
+      "title": "Revisão e corte de excessos",
+      "summary": "Enxuga e revisa textos prontos mantendo a voz da marca sem reescrever do zero.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": false
+    },
+    {
+      "id": "content-strategy",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "content-strategy",
+      "title": "Planejamento de conteúdo",
+      "summary": "Organiza pautas, calendário editorial e temas ligados ao que traz clientes.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "marketing-psychology",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "marketing-psychology",
+      "title": "Psicologia aplicada ao marketing",
+      "summary": "Usa princípios reais de comportamento para tornar ofertas e provas mais convincentes.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "seo-audit",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "seo-audit",
+      "title": "Auditoria de buscas no Google",
+      "summary": "Identifica o que impede páginas de ranquear e aponta correções práticas de SEO.",
+      "category": "Textos e marketing",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "ai-seo",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "ai-seo",
+      "title": "Aparecer nas respostas de IA",
+      "summary": "Estrutura conteúdos para que ferramentas de IA recomendem e citem a sua empresa.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "emails",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "emails",
+      "title": "Sequências de e-mail",
+      "summary": "Escreve e-mails de boas-vindas, nutrição e recuperação com linguagem natural.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": false
+    },
+    {
+      "id": "unslop",
+      "source": "theclaymethod/unslop",
+      "skill": "unslop",
+      "title": "Texto com voz humana",
+      "summary": "Remove clichês e frases artificiais de IA para deixar o texto direto e natural.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": true
+    },
+    {
+      "id": "inboundfy-especialista-instagram",
+      "source": "promovaweb/inboundfy",
+      "skill": "inboundfy-especialista-instagram",
+      "title": "Posts para o Instagram",
+      "summary": "Escreve legendas e carrosséis no tom da marca.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": true
+    },
+    {
+      "id": "inboundfy-especialista-blog",
+      "source": "promovaweb/inboundfy",
+      "skill": "inboundfy-especialista-blog",
+      "title": "Artigos para blog",
+      "summary": "Redige e revisa artigos completos com fontes, título chamativo e foco em busca.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": false
+    },
+    {
+      "id": "inboundfy-especialista-linkedin",
+      "source": "promovaweb/inboundfy",
+      "skill": "inboundfy-especialista-linkedin",
+      "title": "Posts para o LinkedIn",
+      "summary": "Produz publicações e artigos profissionais prontos para publicar no LinkedIn.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": false
+    },
+    {
+      "id": "inboundfy-anti-slop",
+      "source": "promovaweb/inboundfy",
+      "skill": "inboundfy-anti-slop",
+      "title": "Revisão editorial em português",
+      "summary": "Tira generalidades e fórmulas prontas de textos de marketing mantendo a voz da empresa.",
+      "category": "Textos e marketing",
+      "helpsWith": ["content"],
+      "recommended": false
+    },
+    {
+      "id": "customer-research",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "customer-research",
+      "title": "Pesquisa com clientes",
+      "summary": "Organiza entrevistas, avaliações e falas de clientes em conclusões práticas.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "competitor-profiling",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "competitor-profiling",
+      "title": "Análise de concorrentes",
+      "summary": "Mapeia preços, promessas e pontos fortes dos concorrentes em fichas organizadas.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "sales-enablement",
+      "source": "coreyhaines31/marketingskills",
+      "skill": "sales-enablement",
+      "title": "Materiais de apoio a vendas",
+      "summary": "Cria resumos comerciais, respostas a objeções e roteiros de demonstração.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "sales-icp-definition",
+      "source": "mbfinotti/sales-skills",
+      "skill": "sales-icp-definition",
+      "title": "Perfil de cliente ideal",
+      "summary": "Define com clareza quem é o melhor cliente para a empresa e quem não vale priorizar.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "sales-discovery-questions",
+      "source": "mbfinotti/sales-skills",
+      "skill": "sales-discovery-questions",
+      "title": "Perguntas de descoberta comercial",
+      "summary": "Monta roteiros de perguntas para reuniões de vendas descobrirem dor e urgência.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "sales-objection-handling",
+      "source": "mbfinotti/sales-skills",
+      "skill": "sales-objection-handling",
+      "title": "Respostas para objeções de venda",
+      "summary": "Prepara respostas diretas para dúvidas sobre preço, prazo e comparação com concorrentes.",
+      "category": "Vendas e clientes",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "diagram-design",
+      "source": "cathrynlavery/diagram-design",
+      "skill": "diagram-design",
+      "title": "Diagramas visuais de processos",
+      "summary": "Desenha fluxogramas, linhas do tempo e mapas visuais limpos para apresentações.",
+      "category": "Apresentações e diagramas",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": false
+    },
+    {
+      "id": "design-doc-mermaid",
+      "source": "spillwavesolutions/design-doc-mermaid",
+      "skill": "design-doc-mermaid",
+      "title": "Diagramas em texto (Mermaid)",
+      "summary": "Transforma processos e arquiteturas em diagramas fáceis de manter em documentos.",
+      "category": "Apresentações e diagramas",
+      "helpsWith": ["artifacts", "work"],
+      "recommended": false
+    },
+    {
+      "id": "slideshow",
+      "source": "heygen-com/hyperframes",
+      "skill": "slideshow",
+      "title": "Apresentações interativas ao vivo",
+      "summary": "Monta apresentações na web com notas do apresentador e revelação por etapas.",
+      "category": "Apresentações e diagramas",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": false
+    },
+    {
+      "id": "slidesfy",
+      "source": "promovaweb/slidesfy",
+      "skill": "slidesfy",
+      "title": "Slides de aulas e cursos",
+      "summary": "Cria, revisa e exporta apresentações completas no padrão Slidesfy.",
+      "category": "Apresentações e diagramas",
+      "helpsWith": ["artifacts", "content"],
+      "recommended": true
+    },
+    {
+      "id": "slidesfy-layout",
+      "source": "promovaweb/slidesfy",
+      "skill": "slidesfy-layout",
+      "title": "Layouts sob medida para slides",
+      "summary": "Adapta ou cria novos formatos de slide quando o conteúdo precisa de outra disposição.",
+      "category": "Apresentações e diagramas",
+      "helpsWith": ["artifacts"],
+      "recommended": false
+    },
+    {
+      "id": "agent-browser",
+      "source": "vercel-labs/agent-browser",
+      "skill": "agent-browser",
+      "title": "Navegação e automação na web",
+      "summary": "Abre sites, preenche formulários, captura telas e coleta informações de páginas.",
+      "category": "Pesquisa e leitura",
+      "helpsWith": ["work"],
+      "recommended": true
+    },
+    {
+      "id": "internal-comms",
+      "source": "anthropics/skills",
+      "skill": "internal-comms",
+      "title": "Comunicados internos da equipe",
+      "summary": "Escreve atualizações semanais, avisos de liderança e comunicados internos claros.",
+      "category": "Pesquisa e leitura",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "webapp-testing",
+      "source": "anthropics/skills",
+      "skill": "webapp-testing",
+      "title": "Testes e conferência de telas na web",
+      "summary": "Verifica botões, fluxos e capturas de aplicações web para detectar problemas cedo.",
+      "category": "Pesquisa e leitura",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "inboundfy",
+      "source": "promovaweb/inboundfy",
+      "skill": "inboundfy",
+      "title": "Central de marketing de conteúdo",
+      "summary": "Coordena estratégia, acervo e produção de peças em vários canais pelo método Inboundfy.",
+      "category": "Promovaweb",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "companify-builder",
+      "source": "promovaweb/companify",
+      "skill": "companify-builder",
+      "title": "Plano completo da empresa",
+      "summary": "Coordena a criação ou revisão do plano de negócio integrando mercado e estratégia.",
+      "category": "Promovaweb",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "companify-business-model",
+      "source": "promovaweb/companify",
+      "skill": "companify-business-model",
+      "title": "Modelo de negócio",
+      "summary": "Estrutura como a empresa cria, entrega e captura valor de forma clara.",
+      "category": "Promovaweb",
+      "helpsWith": ["work"],
+      "recommended": false
+    },
+    {
+      "id": "companify-business-plan",
+      "source": "promovaweb/companify",
+      "skill": "companify-business-plan",
+      "title": "Plano de negócio e roteiro",
+      "summary": "Consolida o plano executivo e o roteiro de prioridades da empresa em documentos prontos.",
+      "category": "Promovaweb",
+      "helpsWith": ["content", "work"],
+      "recommended": false
+    },
+    {
+      "id": "companify-market",
+      "source": "promovaweb/companify",
+      "skill": "companify-market",
+      "title": "Estudo de mercado e concorrência",
+      "summary": "Analisa mercado, segmentos, público ideal e concorrentes para embasar escolhas.",
+      "category": "Promovaweb",
+      "helpsWith": ["work"],
+      "recommended": false
+    }
+  ]
+}
